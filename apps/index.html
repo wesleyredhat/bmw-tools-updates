@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apps e funções · BMW Tools Store</title>
+<meta name="description" content="Tudo o que cada app da BMW Tools Store instala e faz, app por app.">
+<style>
+:root{
+  --bg:#0a0d12; --bg-top:#101826; --card:#121822; --card-hi:#16202d; --line:#1f2a38; --line-hi:#2f3f54;
+  --text:#eef2f7; --muted:#93a1b3; --faint:#5d6b7d; --warn:#e3b341; --accent:#2f81f7;
+  --s1:#4fb4ff; --s2:#1f4fb5; --s3:#e22a1d;
+  --app:#3b8eea; --app-deep:#0b3a8c;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:86px}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Segoe UI",system-ui,-apple-system,Roboto,sans-serif;
+  -webkit-font-smoothing:antialiased;min-height:100vh}
+body::before{content:"";position:fixed;inset:0 0 auto 0;height:520px;pointer-events:none;z-index:0;
+  background:radial-gradient(900px 380px at 18% -10%,rgba(47,129,247,.16),transparent 70%),
+             radial-gradient(700px 320px at 92% -8%,color-mix(in srgb,var(--app) 22%,transparent),transparent 70%)}
+a{color:inherit}
+.wrap{position:relative;z-index:1;max-width:1440px;margin:0 auto;padding:0 28px}
+
+/* top bar */
+.top{position:sticky;top:0;z-index:20;background:rgba(10,13,18,.82);backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:18px;height:68px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;flex:none}
+.logo .mark{width:38px;height:38px;border-radius:10px;background:linear-gradient(135deg,#1b2635,#0e141d);
+  border:1px solid var(--line-hi);display:grid;place-items:center}
+.stripes{display:flex;gap:3px;transform:skewX(-18deg)}
+.stripes i{display:block;width:5px;height:16px;border-radius:1px}
+.stripes i:nth-child(1){background:var(--s1)}.stripes i:nth-child(2){background:var(--s2)}.stripes i:nth-child(3){background:var(--s3)}
+.logo b{display:block;font-size:15px;font-weight:800;letter-spacing:2.6px}
+.logo small{display:block;font-size:11px;color:var(--muted);letter-spacing:.6px;margin-top:1px}
+.apps{display:flex;gap:8px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.apps::-webkit-scrollbar{display:none}
+.apps button{flex:none;display:flex;align-items:center;gap:8px;height:36px;padding:0 16px;border-radius:18px;cursor:pointer;
+  background:#141c27;color:var(--muted);border:1px solid var(--line-hi);font-family:inherit;font-size:12.5px;font-weight:700;letter-spacing:.4px}
+.apps button .dot{width:9px;height:9px;border-radius:50%}
+.apps button:hover{color:var(--text);border-color:#4a5d77}
+.apps button[aria-pressed=true]{color:#fff;background:color-mix(in srgb,var(--c) 26%,#141c27);border-color:var(--c)}
+
+/* hero */
+.hero{position:relative;margin:26px 0 22px;border-radius:22px;overflow:hidden;min-height:230px;
+  background:linear-gradient(135deg,var(--app),var(--app-deep));box-shadow:0 22px 60px -28px var(--app)}
+.hero::before{content:"";position:absolute;inset:0;background:
+  radial-gradient(600px 300px at 12% 0%,rgba(255,255,255,.28),transparent 60%),
+  repeating-radial-gradient(circle at 100% 100%,transparent 0 46px,rgba(255,255,255,.06) 47px 48px)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(0,0,0,.45))}
+.hero .glyph{position:absolute;right:46px;bottom:-14px;font-size:clamp(90px,14vw,190px);font-weight:900;
+  color:rgba(255,255,255,.12);letter-spacing:-2px;line-height:1;user-select:none}
+.hero .stripes{position:absolute;right:34px;top:28px;gap:5px}
+.hero .stripes i{width:9px;height:24px}
+.hero .in{position:relative;z-index:2;padding:40px 44px 34px;max-width:860px}
+.units{font-size:12px;font-weight:700;letter-spacing:1.8px;color:rgba(255,255,255,.82);text-transform:uppercase}
+.hero h1{margin:8px 0 6px;font-size:clamp(30px,4vw,44px);font-weight:800;letter-spacing:-.3px;display:flex;
+  align-items:center;gap:14px;flex-wrap:wrap}
+.pill{font-size:13px;font-weight:700;padding:5px 13px;border-radius:14px;background:rgba(255,255,255,.16);
+  border:1px solid rgba(255,255,255,.3);letter-spacing:.2px}
+.hero p{margin:0;color:rgba(255,255,255,.9);font-size:15px;line-height:1.55}
+.hero .line{margin-top:6px;color:rgba(255,255,255,.75);font-size:13.5px}
+
+/* layout */
+.grid{display:grid;grid-template-columns:270px minmax(0,1fr);gap:30px;align-items:start;padding-bottom:70px}
+.grid>*{min-width:0}
+.side{position:sticky;top:90px;display:flex;flex-direction:column;gap:14px;max-height:calc(100vh - 110px)}
+.search{position:relative}
+.search input{width:100%;height:42px;border-radius:21px;background:#101722;border:1px solid var(--line-hi);color:var(--text);
+  padding:0 16px 0 40px;font:13.5px inherit;outline:none;transition:border-color .15s}
+.search input:focus{border-color:var(--accent)}
+.search svg{position:absolute;left:14px;top:12px;width:18px;height:18px;stroke:var(--muted)}
+.nav{overflow:auto;display:flex;flex-direction:column;gap:2px;padding-right:4px;scrollbar-width:thin;scrollbar-color:#263345 transparent}
+.nav a{display:flex;align-items:center;gap:10px;padding:9px 12px;border-radius:10px;text-decoration:none;color:var(--muted);
+  font-size:13.5px;font-weight:600;border-left:3px solid transparent}
+.nav a span{flex:1;min-width:0}
+.nav a em{font-style:normal;font-size:11.5px;font-weight:700;color:var(--faint);background:#141c27;border:1px solid var(--line);
+  border-radius:9px;padding:1px 8px}
+.nav a:hover{background:#111925;color:var(--text)}
+.nav a.on{background:#121c29;color:var(--text);border-left-color:var(--app)}
+.nav a.off{opacity:.38;pointer-events:none}
+.nav .new span{color:#7ee787}
+
+section{margin-bottom:38px}
+section h2{display:flex;align-items:center;gap:12px;margin:0 0 14px;font-size:13.5px;font-weight:800;letter-spacing:2px;
+  text-transform:uppercase}
+section h2::before{content:"";width:4px;height:20px;border-radius:2px;background:var(--app)}
+section h2 em{font-style:normal;font-size:11.5px;letter-spacing:0;font-weight:700;color:var(--muted);background:#172130;
+  border:1px solid var(--line);border-radius:10px;padding:2px 9px}
+section h2 small{font-size:12.5px;letter-spacing:0;text-transform:none;font-weight:500;color:var(--faint)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px 16px;display:flex;
+  flex-direction:column;gap:8px;transition:transform .15s,border-color .15s,background .15s}
+.card:hover{transform:translateY(-2px);border-color:var(--line-hi);background:var(--card-hi)}
+.card .h{display:flex;align-items:flex-start;gap:10px}
+.card .h i{flex:none;width:9px;height:9px;border-radius:50%;background:var(--app);margin-top:7px;box-shadow:0 0 12px var(--app)}
+.card .h b{flex:1;font-size:15.5px;font-weight:700;line-height:1.35}
+.card .h small{flex:none;font-size:11.5px;color:var(--faint);font-weight:600;margin-top:3px;max-width:45%;text-align:right}
+.card p{margin:0;color:var(--muted);font-size:13.5px;line-height:1.55}
+.card .w{color:var(--warn);font-weight:600;font-size:13px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
+.tag{font-size:10px;font-weight:800;letter-spacing:.9px;text-transform:uppercase;padding:3px 9px;border-radius:9px;
+  color:#c9d4e3;background:#1a2330}
+.t-altera{color:#f2cc60;background:#3a2c0c}.t-internet{color:#79c0ff;background:#0f2742}
+.t-exp{color:#d2a8ff;background:#2a1846}.t-dev{color:#93a1b3;background:#1b2433}.t-parado{color:#7ee2b8;background:#0d2e24}
+.t-id8{color:#56d4dd;background:#0c2c30}.t-novo{color:#56d364;background:#0f2e17}
+mark{background:color-mix(in srgb,var(--app) 45%,transparent);color:#fff;border-radius:3px;padding:0 1px}
+.empty{display:none;text-align:center;color:var(--muted);padding:70px 20px;font-size:15px}
+.foot{border-top:1px solid var(--line);color:var(--faint);font-size:12px}
+.foot .wrap{display:flex;justify-content:space-between;gap:12px;padding-top:18px;padding-bottom:26px;flex-wrap:wrap}
+.loading{color:var(--muted);padding:80px 0;text-align:center}
+
+@media (max-width:860px){
+  .wrap{padding:0 16px}
+  .top .wrap{height:auto;padding-top:10px;padding-bottom:10px;flex-wrap:wrap}
+  .apps{margin-left:0;width:100%}
+  .hero .in{padding:28px 24px 26px}
+  .hero .stripes{right:18px;top:18px}
+  .cards{grid-template-columns:1fr}
+  .hero .glyph{right:14px}
+  .grid{grid-template-columns:1fr;gap:16px}
+  .side{position:sticky;top:110px;z-index:10;max-height:none;background:var(--bg);padding:8px 0;margin:0 -16px;padding:8px 16px}
+  .nav{flex-direction:row;overflow-x:auto;gap:6px;padding-bottom:2px}
+  .nav a{flex:none;border-left:none;border:1px solid var(--line);border-radius:16px;padding:6px 12px;font-size:12.5px}
+  .nav a.on{border-color:var(--app)}
+  html{scroll-padding-top:200px}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="./">
+      <span class="mark"><span class="stripes"><i></i><i></i><i></i></span></span>
+      <span><b>BMW TOOLS STORE</b><small>Apps e funções</small></span>
+    </a>
+    <nav class="apps" id="apps" aria-label="Apps"></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div id="hero"></div>
+  <div class="grid" id="body" hidden>
+    <aside class="side">
+      <label class="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="q" type="search" autocomplete="off" placeholder="Buscar…">
+      </label>
+      <div class="nav" id="nav"></div>
+    </aside>
+    <div>
+      <div id="sections"></div>
+      <div class="empty" id="empty"></div>
+    </div>
+  </div>
+  <div class="loading" id="loading">Carregando…</div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>BMW Tools Store · by wescoding</span>
+    <span id="src"></span>
+  </div>
+</footer>
+
+<script>
+const CFG = {"url":"https://iqxfiuolzxgommdrzmht.supabase.co","anon":"sb_publishable_CiRwJHab0htNhjTmKVcckg_0WRVCdFw","seen":["MGU Launcher"],"apps":[{"code":"mgu","name":"MGU Launcher","title":"MGU Launcher","units":"iDrive 7 · iDrive 8","line":"Custom apps, games and video for the MGU, plus the CarPlay map on the cluster and HUD.","colors":["#3b8eea","#0b3a8c"],"glyph":"MGU","hidden":false},{"code":"evo","name":"EVO Launcher","title":"EVO Launcher","units":"iDrive 6 · iDrive 5 · EntryNav2","line":"Android Auto (wireless and USB) and the ID6 apps for NBT EVO and EntryNav2 head units.","colors":["#f0883e","#8f2a06"],"glyph":"EVO","hidden":false},{"code":"nbt","name":"NBT Launcher","title":"NBT Launcher","units":"iDrive 4 · NBT","line":"Wired Apple CarPlay and Android Auto, and the hard disk swap, for the original NBT.","colors":["#2fbfa5","#0b5a52"],"glyph":"NBT","hidden":false},{"code":"dme","name":"DME Tools","title":"DME Tools","units":"Bosch MG1 · TC298 · SPC5777M","line":"EEPROM reset for a DME swap, full virginize and a hex editor - offline, on dump files.","colors":["#b48cff","#4b1fa3"],"glyph":"DME","hidden":true},{"code":"servicemgr","name":"BMW Service Manager","title":"Service Manager","units":"iDrive 7 · iDrive 8","line":"The car's service history from the head unit - read, kept and shown.","colors":["#e3b341","#7a5200"],"glyph":"SERVICE","hidden":false}],"fallback":{"format":1,"apps":{"MGU Launcher":{"title":"Apps e funções","intro":"Tudo o que a MGU Launcher instala no iDrive 7 e no iDrive 8, app por app. Os apps vêm dos autores e são atualizados pela própria Launcher.","search":"Buscar app, autor ou função…","sections":[{"title":"Mapa do CarPlay no painel e HUD","items":[{"name":"Mapa do CarPlay no painel e HUD","by":"Robert Nisipeanu","text":"O mapa do iPhone (Apple Maps, Google Maps, Waze…) no painel de instrumentos e no head-up display, enquanto o CarPlay navega.","tags":["Painel","HUD"]}]},{"title":"Desempenho e dados do motor","items":[{"id":"live_data","name":"Live Data","by":"idrive7-apps","text":"Valores ao vivo do carro e das centrais, computador de bordo com o custo do combustível e telas de relógios montadas por você (uma vira widget da tela inicial)."},{"id":"car_vitals","name":"M Vitals","by":"idrive7-apps","text":"Relógios ao vivo do motor, temperaturas, admissão, combustível, ignição, pneus e chassi."},{"id":"redline","name":"Redline","by":"idrive7-apps","text":"Conta-giros em tela cheia com luzes de troca, marcha, nota de cada troca e limite de giro com o motor frio. Também no HUD."},{"id":"draggy","name":"Drag Timer","by":"idrive7-apps","text":"0-100 e 100-200 km/h e 1/4 de milha, com os seus melhores tempos."},{"id":"brake_test","name":"Brake Test","by":"idrive7-apps","text":"Distância de frenagem de 100-0 e 200-0 km/h, desaceleração máxima e perda de eficiência dos freios."},{"id":"gforce","name":"G-Force","by":"idrive7-apps","text":"Círculo de atrito, limite de aderência, força G máxima em cada direção e recordes da sessão."},{"id":"dyno","name":"Virtual Dyno","by":"idrive7-apps","text":"Curvas de potência e torque de uma aceleração em plena carga, salvas e comparadas."},{"id":"warmup","name":"Warm-Up","by":"idrive7-apps","text":"Aquecimento do óleo e da água: o tempo até ficar pronto, o giro seguro e o resfriamento do turbo."},{"id":"zf8hp","name":"Transmission Config","by":"idrive7-apps","text":"Monitor do câmbio ZF de 8 marchas: dados ao vivo, adaptações de embreagem, mapas de troca e histórico de temperatura.","tags":["Experimental"]},{"id":"edrive","name":"eDrive","by":"idrive7-apps","text":"Híbridos plug-in (e 48 V): autonomia elétrica real, potência e células da bateria, saúde, histórico de recarga e bateria 12 V."},{"id":"adam_vitals","name":"Engine Vitals","by":"pinguinooo","text":"Turbo, potência, torque, marcha e temperaturas de óleo, água e câmbio, com tela de aquecimento e resfriamento do turbo."},{"id":"boostline","name":"ECU Live Data","by":"giuseppe","text":"Dados ao vivo da DME (gasolina) ou DDE (diesel), logs em CSV, dinamômetro de rua e cronômetro de arrancada."},{"id":"true_time","name":"True Time","by":"giuseppe","text":"Tempos de aceleração e frenagem corrigidos pela inclinação da via, com o sensor de aceleração do DSC."},{"id":"osa","name":"Oil Service Assistant","by":"dzooky","text":"Temperaturas do óleo do motor, da água e do câmbio com estimativa de aquecimento, e o seu histórico de troca de óleo."},{"id":"perea_mhd_flex","name":"Flex Fuel","by":"perea","text":"Teor de etanol lido de uma DME com MHD e o combustível que está no tanque.","tags":["MHD"]},{"id":"pps_gauges","name":"Proven Gauges","by":"Proven Performance","text":"Conjuntos de relógios da Proven Performance Solutions: Rua, Pista, Turbo, Térmico e Pneus."},{"id":"pps_warmup","name":"Proven Warm-Up","by":"Proven Performance","text":"Mostra quando o óleo do motor, o óleo do câmbio e a água chegam às temperaturas de aquecimento da Proven."},{"id":"pps_drag","name":"Proven Drag","by":"Proven Performance","text":"0-100 km/h, 60 pés, 1/8 e 1/4 de milha pela velocidade do próprio carro.","tags":["Beta"],"warn":"Só em pista ou estrada fechada."},{"id":"pps_drift","name":"Proven Drift","by":"Proven Performance","text":"Pontua cada drift por ângulo, velocidade e duração, com os sensores de movimento do carro.","tags":["Beta"],"warn":"Só em pista."},{"id":"sideways","name":"Sideways","by":"sideways","text":"Ângulo de drift ao vivo, pontuação em sequência até x6, replays com câmera livre e os seus recordes."},{"id":"c365_drive","name":"Drive","by":"mgudrive","text":"Velocidade, marcha, óleo, água e a viagem desde que você abriu o app."},{"id":"qm_motorsport","name":"QLD Motorsport","by":"Queensland Motorsport","text":"Painel de corrida em tela cheia com turbo, lambda e temperaturas, e controle da válvula do escape."},{"id":"p96_datalog","name":"Datalog","by":"Paget96","text":"Arrancadas de 402 m com parciais e tempo corrigido pelo clima, folha de dinamômetro, turbo e wastegate, ar, pneus, temperaturas, histórico e comparação."},{"id":"p96_electric","name":"Electric","by":"Paget96","text":"Bateria de alta tensão do híbrido ou elétrico: autonomia elétrica real que aprende com o seu jeito de dirigir e os km elétricos e a combustão de cada viagem."},{"id":"ahg_control_center","name":"AHG Control Center","by":"After Hours Garage","text":"Relógios de turbo, temperaturas e rpm, bateria do híbrido, registro de viagens e check-up. Controla a válvula do escape (B48, B58, S58) e troca mapas numa DME com MHD.","tags":["Altera o carro"]},{"id":"aref_carwatch","name":"Car Watch","by":"arefahmad","text":"Falhas de ignição por cilindro, linha do tempo das falhas de todas as centrais e os números de cada viagem (distância, velocidade máxima, 0-100, força G, óleo e água)."},{"id":"iteriodev_cardash","name":"Car Data","by":"IterioDev","text":"Dados ao vivo do motor (rpm, turbo, potência, torque, temperaturas, bateria), combustível e computador de bordo com custos.","tags":["iDrive 8"]},{"id":"iteriodev_draggy","name":"Drag Timer (iDrive 8)","by":"IterioDev","text":"Cronômetro de aceleração com parciais e gráfico de velocidade, e medição de potência e torque numa marcha.","tags":["iDrive 8"]},{"id":"iteriodev_dynomode","name":"Dyno Mode","by":"IterioDev","text":"Para xDrive série G em dinamômetro de um eixo: desliga o eixo dianteiro pelo próprio DSC até desligar a ignição.","tags":["iDrive 8","Altera o carro"]},{"id":"iteriodev_edrive","name":"eDrive (iDrive 8)","by":"IterioDev","text":"Híbridos plug-in: autonomia elétrica real, carga, saúde da bateria, potência, tensão das células e histórico de recarga com custos.","tags":["iDrive 8"]},{"id":"turnkey_e_blend_id8","name":"TurnKey E Blend","by":"TurnKey","text":"Planeja a mistura de gasolina com E85, lê o combustível restante e estima o etanol do tanque.","tags":["iDrive 8"]}]},{"title":"Motor e escape","note":"Estes alteram o carro.","items":[{"id":"live_adjustments","name":"Engine Config","by":"idrive7-apps","text":"Válvula do escape: original, aberta, fechada ou seguindo o modo de condução (Sport aberta, Eco Pro fechada).","tags":["Altera o carro"]},{"id":"iteriodev_liveadjust","name":"Live Adjustments","by":"IterioDev","text":"Para motor com MHD ou MG Flasher: troca de mapas (também andando), burbles e Max Cooling.","tags":["iDrive 8","Altera o carro"]},{"id":"exhaust_flap","name":"Exhaust & Start/Stop","by":"Evan","text":"Abre ou fecha a válvula do escape em todos os modos e desliga o start/stop automático. Não use junto com o Engine Config (a mesma válvula).","tags":["Altera o carro"]},{"id":"p96_exhaust","name":"Exhaust","by":"Paget96","text":"O escape inteiro: a válvula com as suas regras e o filtro de partículas com as regenerações.","tags":["Altera o carro"]},{"id":"lfb_enginesound","name":"Engine Sound","by":"loenne007","text":"Som de motor sintetizado (6 em linha, V8, V12 ou mais grave) nos alto-falantes, seguindo o giro, a marcha e a carga reais. Só toca áudio, não altera o carro."}]},{"title":"Painel de instrumentos e HUD","note":"Os que desenham no painel precisam do mapa do CarPlay no painel instalado (card Cluster & HUD).","items":[{"id":"mgustyles_toro","name":"mgu-styles2","by":"wescoding","text":"Três estilos de painel inteiro: Toro (Lamborghini Huracán), M Sport e M Sport Plus, cada um com o mapa do celular, o da BMW ou a câmera Turn View no meio.","tags":["Painel"]},{"id":"vicecluster_app","name":"ViceCluster","by":"rnzbm","text":"18 temas de painel inteiro (inspirados no G20 / LCI, três mostradores, Performance, GTA VI), por modo Sport e Comfort.","tags":["Painel"]},{"id":"samagotia_clusters","name":"Samagotia Clusters","by":"samagotia","text":"Desenhos de painel personalizados, entre eles um F8X com dados ao vivo.","tags":["Painel"]},{"id":"adam_shiftlights","name":"Shift Lights","by":"pinguinooo","text":"Luzes de troca estilo M no painel e no HUD, com limite por modo de condução, limite com motor frio e redução à noite.","tags":["Painel","HUD"]},{"id":"shift_lights","name":"Shift Lights","by":"Evan","text":"Faixas de troca amarela e vermelha no alto do painel, piscando no ponto de troca. Você move e redimensiona pelo app.","tags":["Painel"]},{"id":"adam_mtrack","name":"M Track Cluster","by":"pinguinooo","text":"Capa estilo M Track sobre o painel no Sport+. Fica desligada até você ligar.","tags":["Painel","Experimental"]},{"id":"iteriodev_turnview","name":"Turn View","by":"IterioDev","text":"A câmera frontal no painel com a próxima curva desenhada na pista (BMW Maps, CarPlay ou Android Auto).","tags":["Painel"]},{"id":"amn_sideview","name":"Side View","by":"amn","text":"A câmera lateral no painel quando você dá seta. Precisa das câmeras 360°.","tags":["Painel","Experimental"]},{"id":"aref_eta","name":"ETA Bar","by":"arefahmad","text":"Horário de chegada, tempo e distância que faltam no painel enquanto o Apple Maps guia pelo CarPlay.","tags":["Painel"]},{"id":"driving_assistant","name":"Driving Assistant","by":"giuseppe","text":"Placas da via no painel, pelo mapa offline do OpenStreetMap, e o limite de velocidade no círculo da BMW para carros sem esse recurso.","tags":["Painel"]},{"id":"speed_limit","name":"Speed Limit","by":"hexlay","text":"Limite de velocidade da via no mapa do painel e no HUD, por um mapa offline do OpenStreetMap.","tags":["Painel","HUD"]},{"id":"aref_hud","name":"HUD","by":"arefahmad","text":"No HUD: barra de giro cujo limite sobe com a temperatura do óleo enquanto o motor esquenta, e depois as suas informações.","tags":["HUD"]},{"id":"amn_hudlyrics","name":"HUD (letras e giro)","by":"amn","text":"Letras da música do CarPlay no HUD, uma linha por vez, e no Sport um conta-giros com luzes de troca.","tags":["HUD","Internet"]},{"id":"p96_hud","name":"HUD","by":"Paget96","text":"HUD com visual OS X: marcha, os seus valores, giro com ponto de troca, luzes de troca e a próxima curva.","tags":["HUD"]},{"id":"rubenrios_gearhud","name":"GearHUD","by":"rubenrios","text":"A marcha engatada (D3, S4, M2) no HUD, no painel ou nos dois, com a cor que você quiser.","tags":["HUD"]}]},{"title":"Luzes, bancos e conforto","note":"Estes alteram o carro.","items":[{"id":"ambient_config","name":"Ambient config","by":"idrive7-apps","text":"Qualquer cor na luz ambiente, animações e um visual para cada modo de condução."},{"id":"iteriodev_ambient","name":"Ambient Light","by":"IterioDev","text":"Cor da luz ambiente zona por zona, com o brilho."},{"id":"aref_ambient","name":"Cabin Light","by":"arefahmad","text":"Luz ambiente com animações, luzes de porta e de seta, e o modo Música, em que as luzes acompanham a música."},{"id":"p96_lights","name":"Lights","by":"Paget96","text":"Luz ambiente em qualquer cor, sequências de luz e piscadas do farol alto com o carro parado."},{"id":"iteriodev_seats","name":"Seats","by":"IterioDev","text":"Move os bancos do motorista e do passageiro pela tela central."},{"id":"gentleman","name":"Gentleman Function","by":"Evan","text":"Move o banco do passageiro pelo iDrive para abrir espaço atrás e voltar, com duas memórias."},{"id":"aref_startclimate","name":"Start Climate","by":"arefahmad","text":"Escolhe o que a partida remota aquece: a cabine, cada banco dianteiro e o volante."},{"id":"iteriodev_overlays","name":"Overlays","by":"IterioDev","text":"Configura os atalhos da barra do clima: o que cada atalho abre e o ícone, aquecimento e ventilação dos bancos e botões do volante.","tags":["iDrive 8"]},{"id":"rear_comfort","name":"Rear Comfort","by":"alexp50","text":"Só Série 7 (G12) Executive Lounge: clima traseiro, bancos, massagem, cortinas e entretenimento."}]},{"title":"Diagnóstico e manutenção","items":[{"id":"dtc_scanner","name":"Fault Scanner","by":"idrive7-apps","text":"Lê e apaga as falhas de todas as centrais, além das mensagens Check Control. Só altera o carro quando você apaga."},{"id":"service","name":"Service","by":"idrive7-apps","text":"Revisões do painel: óleo, freios, fluido de freio, vehicle check e inspeção. Zera o fluido de freio e o vehicle check."},{"id":"p96_health","name":"Health","by":"Paget96","text":"O carro inteiro numa olhada: falhas por central com histórico, prontidão de emissões, bateria 12 V e revisões."},{"id":"aref_carcare","name":"Car Care","by":"arefahmad","text":"Os seus intervalos de manutenção ao lado dos da BMW (óleo, velas, bobinas, diferencial, câmbio, fluido de freio, filtros). Nunca zera os da BMW."},{"id":"aref_tires","name":"Tire Setup","by":"arefahmad","text":"O monitor de pressão dos pneus explicado: por que a detecção falha, pressões e alvos, e as ações do menu de pneus do iDrive."},{"id":"ahg_digital_garage","name":"AHG Digital Garage","by":"After Hours Garage","text":"Livro de serviço: saúde do carro, revisões, leitura de falhas (só leitura), as suas modificações e registros."},{"id":"oap-driverecorder-next","name":"Drive Recorder","by":"IterioDev","text":"Mantém as câmeras gravando e salva um clipe quando você pede. Assista, trave, apague e copie para USB parado. O carro precisa estar codificado para o Drive Recorder."},{"id":"iteriodev_dtcscan","name":"Fault Codes","by":"IterioDev","text":"Lê as falhas de todas as centrais com o texto de cada uma, apaga quando você pede e lista as mensagens Check Control.","tags":["iDrive 8"]},{"id":"iteriodev_service","name":"Service (iDrive 8)","by":"IterioDev","text":"Revisões como o painel mostra: óleo, freios, fluido, vehicle check e inspeções, com distância e data que faltam.","tags":["iDrive 8"]},{"id":"spritmonitor","name":"Spritmonitor","by":"dzooky","text":"Registra os abastecimentos na sua conta Spritmonitor.de pelo iDrive, com autonomia, viagem e consumo médio.","tags":["Internet"]}]},{"title":"Vídeo, música e internet","items":[{"id":"hrybak_youtube","name":"YouTube","by":"Hubert-Rybak","text":"YouTube no iDrive 7 (cliente não oficial).","tags":["Internet","Só parado"]},{"id":"jap_ridetube","name":"RideTube","by":"JustAnotherPU","text":"YouTube no iDrive 7, outro cliente não oficial.","tags":["Internet","Só parado"]},{"id":"jap_ridetube8","name":"BeeMTube2","by":"beemtube","text":"YouTube no iDrive 8: Início, Inscrições e Assistir mais tarde (com a sua conta no carro) e busca.","tags":["iDrive 8","Internet"]},{"id":"clucraft_jellyfin","name":"Drivefin","by":"clucraft","text":"Filmes e séries do seu servidor Jellyfin na tela central: continuar assistindo, adicionados recentemente, temporadas e episódios.","tags":["Internet"]},{"id":"spotify","name":"Spotify","by":"hexlay","text":"Spotify Connect na tela central: playlists, músicas curtidas, tocando agora e dispositivos, pareado pelo celular por QR code. Precisa do Spotify Premium.","tags":["Internet"]},{"id":"aref_carlyrics","name":"Car Lyrics","by":"arefahmad","text":"Letras sincronizadas do que o carro toca (Apple Music pelo CarPlay, Bluetooth, USB), no estilo do Apple Music.","tags":["Internet"]},{"id":"m_copilot","name":"M-Copilot","by":"hexlay","text":"Um copiloto com IA: pergunte sobre o carro (saúde, falhas, revisão, direção) e ele responde com os dados ao vivo, usando a IA e a chave que você configura no celular.","tags":["Internet"],"warn":"Envia as suas perguntas e os dados do carro para a IA escolhida."},{"id":"rtsp_viewer8","name":"RTSP Camera","by":"rtsp","text":"Visualizador de câmeras RTSP (câmeras da sua casa pela rede Tailscale ou públicas).","tags":["iDrive 8","Internet"]},{"id":"iteriodev_tailscale","name":"Tailscale","by":"IterioDev","text":"Coloca a central na sua rede Tailscale (acesso remoto) por QR code.","tags":["Internet"],"warn":"Abre a central para a sua rede Tailscale."}]},{"title":"Jogos","note":"Só com o carro parado.","items":[{"id":"doom","name":"Doom","by":"idrive7-apps","text":"O clássico de tiro (Freedoom) no iDrive, jogado com o controle. BACK salva e volta ao menu."},{"id":"parked_games","name":"Parked Games","by":"maxxx","text":"Joguinhos com o controle do iDrive e a tela de toque."},{"id":"iabadia_m_arcade","name":"M Arcade","by":"iabadia","text":"Seis jogos num fliperama, com menus, progresso e recordes com nome."},{"id":"kxrxh_doodle_jump","name":"Doodle Jump","by":"kxrxh","text":"Doodle Jump com os temas e os sons."}]},{"title":"Ferramentas","items":[{"id":"p96_standby","name":"Standby","by":"Paget96","text":"Um relógio tranquilo para esperas e viagens à noite: temperatura de fora com alerta de gelo, bateria 12 V, autonomia, portas e aquecimento."},{"id":"dorin_mguhome","name":"MGU widget app","by":"dorin","text":"Abre os apps instalados a partir de widgets separados na tela inicial do iDrive 7."},{"id":"aref_apps","name":"App Manager","by":"arefahmad","text":"Todos os apps rodando na central, os maiores primeiro, com memória e processador, e um botão para fechar os apps da Store."},{"id":"iteriodev_sysmonitor","name":"System Monitor","by":"IterioDev","text":"O que usa a memória e o processador da central, como o monitor de atividade de um computador.","tags":["iDrive 8"]},{"id":"aref_explorer","name":"Car Explorer","by":"arefahmad","text":"Para quem cria apps: encontra os serviços da central por trás de cada recurso do carro e gera um relatório."},{"id":"data-diagnostics","name":"Data Tool Diagnostics","by":"dzooky","text":"Diagnóstico experimental, só leitura, para o BMRMODZ Data Tool.","tags":["Experimental"]}]},{"title":"Funções da MGU Launcher","items":[{"name":"SSH com um clique","text":"Conecta pelo cabo ENET e abre o SSH da central sozinha."},{"name":"Instalar, atualizar e remover","text":"Marque os apps e faça tudo num trabalho só, com um único reinício no fim."},{"name":"Atualização segura","text":"Se a atualização de um app falhar, fica a última versão que funcionava."},{"name":"Apps originais protegidos","text":"Backup, reparo e proteção dos apps originais da BMW (OEM) em toda instalação."},{"name":"Estilos de painel","text":"Temas para o painel de instrumentos."},{"name":"Reinício e falhas","text":"Reinicia a central e lê as falhas do carro."}]}]},"EVO Launcher":{"title":"Apps e funções","intro":"Tudo o que a EVO Launcher instala na NBT EVO (iDrive 5/6) e na EntryNav2, app por app.","search":"Buscar app, autor ou função…","sections":[{"title":"Pacotes de um clique","items":[{"name":"★ Essentials Pack","text":"Marca Android Auto, CarPlay Advanced, o atalho do Android Auto, Engine Fault Codes e MHD+ Suite."},{"name":"★ Pack Plus","text":"Marca a combinação testada junto na NBT EVO: os nove Custom ID6 Apps, Game Room e Gauge App. O que não convive com eles fica no Essentials."}]},{"title":"Celular e projeção","note":"NBT EVO","items":[{"name":"Android Auto (NBT-AAD)","by":"Sq00ky","text":"Android Auto nativo, sem fio ou por USB (Media → Android Auto). Usa o Wi-Fi do CarPlay.","tags":["Precisa do CarPlay sem fio"]},{"name":"Android Auto tile","by":"deathwalker80","text":"Atalho do Android Auto na tela inicial e no Media/Radio enquanto o Android Auto está conectado."},{"name":"CarPlay Advanced","by":"st1ng","text":"As setas de navegação do CarPlay (Apple Maps, Google Maps) no painel e no HUD, e o menu de ajustes do CarPlay.","tags":["Painel","HUD"]},{"name":"CarPlay Map","by":"Klepic95","text":"O mapa do CarPlay ao vivo no painel e no HUD, com zoom próprio. Um ou outro com o CarPlay Advanced. Só na versão de CarPlay para a qual o autor fez.","tags":["Painel","HUD","Experimental"]},{"name":"Airplay","by":"CalgonDD","text":"Espelha a tela do iPhone, com som, no iDrive (Screen Mirroring → BMW iDrive), pelo Wi-Fi do CarPlay. Abra My Vehicle → Airplay.","tags":["Experimental"]}]},{"title":"Desempenho e dados do motor","note":"NBT EVO","items":[{"name":"BoostDeck","by":"inotbarnacle","text":"9 relógios configuráveis: turbo, mistura, avanço, temperaturas, pressões e etanol, em barras ou mostradores, com alertas de água e óleo.","warn":"Trava o iDrive junto com o Android Auto."},{"name":"ShiftDeck","by":"inotbarnacle","text":"Velocidade, barra de RPM e luzes de troca de marcha.","warn":"Trava o iDrive junto com o Android Auto."},{"name":"LaunchDeck","by":"inotbarnacle","text":"Cronômetro de 0-100 e 100-200 km/h com os três últimos resultados.","warn":"Trava o iDrive junto com o Android Auto."},{"name":"WarmDeck","by":"inotbarnacle","text":"Aquecimento do óleo, da água e do câmbio, com o tempo que falta e um guia de giro."},{"name":"Engine Fault Codes","by":"inotbarnacle","text":"Lê as falhas do motor (DME) com a descrição."},{"name":"HybridDeck","by":"inotbarnacle","text":"Bateria do híbrido plug-in: carga, saúde, potência, tensão, corrente e temperaturas."},{"name":"MHD+ Suite","by":"inotbarnacle","text":"Troca de mapas do MHD+ (quatro), válvula do escape e Max Cooling. Só para carro com MHD+ multi-mapa.","tags":["Altera o carro"]},{"name":"Bootmod3 Suite","by":"inotbarnacle","text":"Mapas do Bootmod3 CustomROM, válvula do escape, Active Sound e burbles.","tags":["Altera o carro"]},{"name":"MG Flasher","by":"inotbarnacle","text":"Mapas e burbles do MG Flasher e Max Cooling.","tags":["Altera o carro"]},{"name":"Gauge App","by":"MGD4096","text":"Telas de relógios no estilo iDrive 7: temperaturas, força G, turbo, consumo, aquecimento e tempos de 0-100. Fica em ConnectedDrive → GAUGE APP.","tags":["Experimental"]},{"name":"MBoost","by":"CalgonDD","text":"9 relógios do motor (31 sinais: turbo, temperaturas, etanol, mistura), em barras ou mostradores, com alertas de água e óleo."},{"name":"MShift","by":"CalgonDD","text":"Barra de RPM com luz de troca, velocidade e marcha engatada."},{"name":"MTemps","by":"CalgonDD","text":"Temperaturas do óleo, da água e do câmbio no aquecimento, com estimativa de tempo e guia de giro."},{"name":"MLaunch","by":"CalgonDD","text":"Cronômetro de aceleração com largada, parcial de 0-30, velocidade máxima e recordes salvos."},{"name":"MHDLive","by":"CalgonDD","text":"Para carro com MHD: mapas 1-4, escape (original, aberto, fechado) e Max Cooling numa tela só.","tags":["Altera o carro"]},{"name":"MCodes","by":"CalgonDD","text":"Lê e apaga falhas do motor, mostra a tensão da bateria e controla a válvula do escape (carro sem MHD).","tags":["Altera o carro"]}]},{"title":"Carro","note":"NBT EVO","items":[{"name":"xDrive Control","by":"inotbarnacle","text":"Tração traseira temporária nos DSC compatíveis, com o carro parado em P.","tags":["Altera o carro","Só parado"]},{"name":"BEAMer","by":"inotbarnacle","text":"Pisca o farol alto: frente, traseira, os dois ou Insane, com o carro parado.","tags":["Altera o carro","Só parado"]},{"name":"MStrobe","by":"CalgonDD","text":"Efeitos de luz externa (frente, lateral, traseira, polícia) e teste de lâmpadas.","tags":["Altera o carro"],"warn":"Não tem trava de P nem de velocidade: só fora da via pública."},{"name":"MTools","by":"CalgonDD","text":"Efeito de neve, chuva ou meteoro no iDrive, a foto do seu carro no My Vehicle (pelo USB) e reinício do iDrive.","tags":["Altera o carro"]}]},{"title":"Painel e HUD","note":"NBT EVO","items":[{"name":"HUD Sport","by":"nguyentoron","text":"Faixa de giro estilo BMW com a marcha, ou a pressão e a temperatura dos quatro pneus, no HUD original. Só F30 com HUD.","tags":["HUD","Experimental"]}]},{"title":"Jogos","note":"NBT EVO · só com o carro parado","items":[{"name":"Game Room","by":"CalgonDD","text":"Freedoom, Tyrian, LibreQuake, NES e Game Boy, e os seus jogos de PlayStation e PSP. Fica em My Vehicle → Game Room.","tags":["Experimental"],"warn":"Precisa de controle Xbox com fio na USB."},{"name":"Road Jet","by":"inotbarnacle","text":"Joguinho de avião sobre a estrada, controlado pelo acelerador e pelo volante."}]},{"title":"Estilo tela cheia","note":"NBT EVO · opcional, em teste (pré-lançamento)","items":[{"name":"Full-screen package","by":"inotbarnacle","text":"Cada app ocupa a tela inteira do iDrive, com entrada própria no My Vehicle: BoostDeck, ShiftDeck, WarmDeck, LaunchDeck, Engine Fault Codes, Road Jet e BEAMer. Substitui os menus normais.","warn":"Donos relataram loop de reinício e restauração de fábrica."},{"name":"Extras em tela cheia","by":"inotbarnacle","text":"MHD+ Suite, Bootmod3 Suite, MG Flasher, HybridDeck e xDrive Control em tela cheia."}]},{"title":"EntryNav2","items":[{"name":"Android Auto (EntryNav2)","by":"Jiraiya43","text":"Android Auto sem fio ou por USB (Media → Android Auto).","tags":["Experimental"]},{"name":"Gauge App (EntryNav2)","by":"MGD4096","text":"Telas de relógios no estilo iDrive 7 em ConnectedDrive → GAUGE APP.","tags":["Experimental"]},{"name":"Apps da iDriveDeck","by":"inotbarnacle","text":"BoostDeck, ShiftDeck, WarmDeck, LaunchDeck, Engine Fault Codes, HybridDeck, MHD+ Suite, Bootmod3 Suite, MG Flasher, xDrive Control, BEAMer e Road Jet, na versão para a EntryNav2.","tags":["Experimental"]}]},{"title":"Funções da EVO Launcher","items":[{"name":"Imagem do carro","text":"Troca a foto do carro no iDrive (NBT EVO)."},{"name":"Troca de HD","text":"Inicializa um HD novo ou SSD na NBT EVO."},{"name":"Abrir e fechar SSH","text":"Pela ENET, na NBT EVO."},{"name":"Reinício e falhas","text":"Reinicia a central e lê as falhas do carro."}]},{"title":"Em breve","items":[{"name":"CarPlay com fio na EntryNav2","text":"Para centrais sem a porta de Wi-Fi.","tags":["Em desenvolvimento"]}]}]},"NBT Launcher":{"title":"Apps e funções","intro":"O que a NBT Launcher faz na NBT original (iDrive 4).","search":"Buscar função…","sections":[{"title":"Celular","items":[{"name":"Apple CarPlay e Android Auto com fio","by":"JayJay3071","text":"CarPlay e Android Auto pelo cabo USB, em tela cheia, com o controle do iDrive, o som do carro e a navegação no painel."},{"name":"Checagem do relógio","text":"Confere o relógio da NBT antes do CarPlay e do Android Auto."},{"name":"Logs de diagnóstico","text":"Gera os logs de diagnóstico do CarPlay e do Android Auto com um clique."},{"name":"Versão de teste do valinet","by":"valinet","text":"Na aba CARPLAY & AA, escolha entre as versões oficiais do JayJay3071 ou os builds de teste mais novos do valinet (por exemplo, chamadas do CarPlay no som do carro).","tags":["Beta"]}]},{"title":"Apps","items":[{"name":"speeduntrap - alerta de radar","by":"WallaceKoerich","text":"Avisa na tela do iDrive quando o carro chega perto de um radar: distância, limite, velocidade e um aviso sonoro. Radares do Brasil (Bunda de Urso). Abre em ConnectedDrive → speeduntrap. Inicia sozinho a cada partida; o mapa de fundo não vem junto.","tags":["Beta","Altera o carro"]}]},{"title":"Disco","items":[{"name":"Troca de HD","text":"Inicializa um HD novo quando o original morreu, com o próprio create_hdd.sh da BMW, num trabalho só."}]},{"title":"Funções da NBT Launcher","items":[{"name":"Diagnóstico antes de tudo","text":"Confere a central antes de qualquer mudança."},{"name":"Reinício e falhas","text":"Reinicia a central e lê as falhas do carro."}]},{"title":"Em breve","items":[{"name":"Abrir e fechar SSH","text":"Em teste.","tags":["Em desenvolvimento"]},{"name":"SSD no lugar do HD","text":"Hoje a NBT recusa SSD. Em estudo.","tags":["Em desenvolvimento"]}]}]},"DME Tools":{"title":"Funções","intro":"A DME Tools trabalha no arquivo de dump da EEPROM da DME, nunca no carro.","search":"Buscar função…","sections":[{"title":"Funções","items":[{"name":"Reset de horas para troca de DME","text":"Recalcula o dump da EEPROM para a troca de DME (Bosch MG1 TC298 e MG1CS003): encontra os registros pelo id, altera todas as cópias, reescreve os CRCs e gera o arquivo MOD."},{"name":"Full Virginize","text":"Reconstrói uma EEPROM virgem completa da MG1CS003 (SPC5777M)."},{"name":"Comparar","text":"Compara dois dumps: quantos bytes mudaram, onde e em quais registros. Não altera nada."},{"name":"Editor hexadecimal","text":"Editor completo para qualquer imagem de ECU (.bin, .hex, .eep, .rom, .dat): busca, ir para, favoritos, desfazer e refazer, com os CRCs dos registros corretos."},{"name":"Identificação","text":"Lê do dump o número Bosch, os ids de software e o VIN quando ele estiver no arquivo."}]}]}}}};
+const NEW_SECTION = "Novos apps", NEW_NOTE = "Chegaram dos autores - o texto é o do autor";
+const TAG_CLASS = {"altera o carro":"t-altera","internet":"t-internet","experimental":"t-exp","beta":"t-exp",
+  "em desenvolvimento":"t-dev","só parado":"t-parado","idrive 8":"t-id8","novo":"t-novo"};
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const norm = s => String(s ?? "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+let guides = CFG.fallback?.apps || {}, seen = {}, current = null, fromCloud = false;
+
+function hdr(){ return CFG.anon ? {apikey: CFG.anon, Authorization: "Bearer " + CFG.anon} : {}; }
+
+async function loadCloud(){
+  if (!CFG.url) return;
+  try {
+    const r = await fetch(`${CFG.url}/storage/v1/object/releases/store_guides.json`, {headers: hdr(), cache: "no-store"});
+    if (r.ok) { const d = await r.json(); if (d && d.format === 1 && d.apps) { guides = d.apps; fromCloud = true; } }
+  } catch (e) {}
+  await Promise.all((CFG.seen || []).map(async app => {
+    try {
+      const r = await fetch(`${CFG.url}/rest/v1/rpc/seen_apps`, {method: "POST",
+        headers: {...hdr(), "Content-Type": "application/json"}, body: JSON.stringify({p_app: app})});
+      if (r.ok) { const rows = await r.json(); if (Array.isArray(rows)) seen[app] = rows; }
+    } catch (e) {}
+  }));
+}
+
+function guideOf(app){
+  const g = guides[app.name];
+  const sections = g && Array.isArray(g.sections) ? g.sections.filter(s => s && s.title && (s.items || []).length) : [];
+  const have = new Set(sections.flatMap(s => s.items.map(i => i.id).filter(Boolean)));
+  const fresh = [], done = new Set();
+  for (const r of seen[app.name] || []) {
+    const id = String(r.id || "").trim();
+    if (!id || have.has(id) || done.has(id)) continue;
+    done.add(id);
+    const hmi = String(r.hmi || "").split(/\s+/).filter(Boolean);
+    fresh.push({id, name: r.title || id, by: r.vendor || "", text: r.description || "Novo app do autor.",
+      tags: ["Novo"].concat(hmi.length === 1 && hmi[0] === "ID8" ? ["iDrive 8"] : [])});
+  }
+  if (fresh.length) sections.unshift({title: NEW_SECTION, note: NEW_NOTE, items: fresh, fresh: true});
+  return g ? {...g, sections} : (fresh.length ? {title: "Apps e funções", intro: "", sections} : null);
+}
+
+function visibleApps(){
+  return CFG.apps.filter(a => (guides[a.name] || seen[a.name]) && (!a.hidden || a === current));
+}
+
+function hilite(text, q){
+  const t = esc(text);
+  if (!q) return t;
+  const n = norm(text), at = n.indexOf(q);
+  if (at < 0) return t;
+  const raw = String(text);
+  return esc(raw.slice(0, at)) + "<mark>" + esc(raw.slice(at, at + q.length)) + "</mark>" + esc(raw.slice(at + q.length));
+}
+
+function card(it, q){
+  const tags = (it.tags || []).map(t => `<span class="tag ${TAG_CLASS[norm(t)] || ""}">${esc(t)}</span>`).join("");
+  return `<article class="card">
+    <div class="h"><i></i><b>${hilite(it.name, q)}</b>${it.by ? `<small>${hilite(it.by, q)}</small>` : ""}</div>
+    <p>${hilite(it.text, q)}</p>
+    ${it.warn ? `<p class="w">⚠ ${esc(it.warn)}</p>` : ""}
+    ${tags ? `<div class="tags">${tags}</div>` : ""}
+  </article>`;
+}
+
+function render(){
+  const app = current, g = guideOf(app), q = norm($("#q").value.trim());
+  const root = document.documentElement.style;
+  root.setProperty("--app", app.colors[0]); root.setProperty("--app-deep", app.colors[1]);
+  document.title = `${app.title} · Apps e funções · BMW Tools Store`;
+  $("#apps").innerHTML = visibleApps().map(a =>
+    `<button type="button" data-code="${esc(a.code)}" style="--c:${esc(a.colors[0])}" aria-pressed="${a === app}">
+       <span class="dot" style="background:${esc(a.colors[0])}"></span>${esc(a.title)}</button>`).join("");
+  $("#apps").querySelectorAll("button").forEach(b => b.onclick = () => pick(b.dataset.code, true));
+  const total = g ? g.sections.reduce((n, s) => n + s.items.length, 0) : 0;
+  $("#hero").innerHTML = `<div class="hero">
+    <span class="glyph">${esc(app.glyph)}</span><span class="stripes"><i></i><i></i><i></i></span>
+    <div class="in"><div class="units">${esc(app.units)}</div>
+      <h1>${esc(app.title)} <span class="pill">${total} ${total === 1 ? "item" : "itens"}</span></h1>
+      <p>${esc(g?.intro || app.line)}</p></div></div>`;
+  $("#q").placeholder = g?.search || "Buscar…";
+  let shown = 0, nav = "", html = "";
+  (g?.sections || []).forEach((s, i) => {
+    const items = q && norm(s.title).includes(q) ? s.items : s.items.filter(it =>
+      [it.name, it.text, it.by, it.warn, ...(it.tags || [])].some(v => norm(v).includes(q)));
+    nav += `<a href="#s${i}" class="${items.length ? "" : "off"} ${s.fresh ? "new" : ""}"><span>${esc(s.title)}</span><em>${items.length}</em></a>`;
+    if (!items.length) return;
+    shown += items.length;
+    html += `<section id="s${i}"><h2>${esc(s.title)} <em>${items.length}</em>${s.note ? `<small>${esc(s.note)}</small>` : ""}</h2>
+      <div class="cards">${items.map(it => card(it, q)).join("")}</div></section>`;
+  });
+  $("#nav").innerHTML = nav;
+  $("#sections").innerHTML = html;
+  $("#empty").style.display = shown ? "none" : "block";
+  $("#empty").textContent = g ? `Nada encontrado para “${$("#q").value.trim()}”.` : "Este app ainda não tem a lista de apps e funções.";
+  $("#src").textContent = fromCloud ? "Atualizado pela nuvem" : "";
+  watch();
+}
+
+let observer = null;
+function watch(){
+  observer?.disconnect();
+  const links = [...document.querySelectorAll("#nav a")];
+  observer = new IntersectionObserver(es => {
+    for (const e of es) if (e.isIntersecting) {
+      links.forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#" + e.target.id));
+      document.querySelector("#nav a.on")?.scrollIntoView({block: "nearest", inline: "nearest"});
+    }
+  }, {rootMargin: "-30% 0px -60% 0px"});
+  document.querySelectorAll("#sections section").forEach(s => observer.observe(s));
+}
+
+function pick(code, push){
+  current = CFG.apps.find(a => a.code === code) || visibleApps()[0] || CFG.apps[0];
+  if (push) { const u = new URL(location.href); u.searchParams.set("app", current.code); u.hash = "";
+    history.replaceState(null, "", u); window.scrollTo({top: 0}); }
+  render();
+}
+
+(async () => {
+  await loadCloud();
+  $("#loading").remove();
+  $("#body").hidden = false;
+  let t = null;
+  $("#q").addEventListener("input", () => { clearTimeout(t); t = setTimeout(render, 90); });
+  pick(new URLSearchParams(location.search).get("app") || "", false);
+})();
+</script>
+</body>
+</html>
