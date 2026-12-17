@@ -1,6 +1,6 @@
 {
  "since": "2026-12-16",
- "made": "2026-12-16T22:49",
+ "made": "2026-12-17T09:37",
  "issues": [
   {
    "repo": "IterioDev/car-apps",
@@ -35,10 +35,14 @@
   {
    "repo": "alexp50/bmw-apps",
    "note": "vendor alexp50 (catalog)",
-   "pushed": "2026-12-16T20:30:16Z",
+   "pushed": "2026-12-17T07:47:44Z",
    "stars": 29,
    "archived": false,
    "commits": [
+    "Show ambient adjustments when roof lights are unavailable in Cockpit Tools 0.6.11 [skip ci]",
+    "Recover late lighting connections and add G12 ambient control in Cockpit Tools 0.6.10 [skip ci]",
+    "Allow manual gong previews without Park and add rear lighting and roof shades in Cockpit Tools 0.6.9 [skip ci]",
+    "Support Cluster Functions 0.9.167 and explain blocked display changes in Cockpit Tools 0.6.8 [skip ci]",
     "Remove the redundant battery heading in Cockpit Tools 0.6.7 [skip ci]",
     "Separate battery monitoring from shutdown and clarify net battery flow in Cockpit Tools 0.6.6 [skip ci]",
     "Use the kit renderer first to stop DPF Monitor display interruptions in 0.4.2 [skip ci]",
@@ -57,11 +61,11 @@
     "Support Cluster Functions 0.9.166 and fix automatic POC in Keeper 0.2.1 [skip ci]"
    ],
    "releases": [
-    "mgu-cluster-light-keeper@0.6.7 (2026-12-16)",
-    "mgu-cluster-light-keeper@0.6.6 (2026-12-16)",
-    "mgu-cluster-light-keeper@0.6.5 (2026-12-16)",
-    "mgu-cluster-light-keeper@0.6.4 (2026-12-16)",
-    "mgu-cluster-light-keeper@0.6.3 (2026-12-16)"
+    "mgu-cluster-light-keeper@0.6.9 (2026-12-17)",
+    "mgu-cluster-light-keeper@0.6.8 (2026-12-17)",
+    "mgu-cluster-light-keeper@0.6.11 (2026-12-17)",
+    "mgu-cluster-light-keeper@0.6.10 (2026-12-17)",
+    "cluster_light_keeper@0.6.9 (2026-12-17)"
    ]
   },
   {
@@ -77,7 +81,7 @@
    "repo": "ALMSTRA/idv7lol",
    "note": "platform (styles / videos / map)",
    "pushed": "2026-12-15T11:11:39Z",
-   "stars": 93,
+   "stars": 94,
    "archived": false,
    "commits": [],
    "releases": []
@@ -85,10 +89,12 @@
   {
    "repo": "arefahmad/idrive7-apps",
    "note": "vendor arefahmad (source)",
-   "pushed": "2026-12-16T22:41:23Z",
+   "pushed": "2026-12-17T03:15:41Z",
    "stars": 29,
    "archived": false,
    "commits": [
+    "Merge zoom-views: ETA Bar 1.39.28",
+    "ETA Bar 1.39.28: Music backdrop zoom setting (3% out, blurred fill)",
     "Merge sharper-widget: ETA Bar 1.39.27",
     "ETA Bar 1.39.27: sharper music widget cover and backdrop",
     "Merge wake-smooth: Car Lyrics 0.25.17",
@@ -106,9 +112,7 @@
     "Merge gray-face: ETA Bar 1.39.21",
     "ETA Bar 1.39.21: music backdrop is BMW's gray face of the tach",
     "Merge original-shape: ETA Bar 1.39.20",
-    "ETA Bar 1.39.20: the original backdrop shape back, numbers faded clear",
-    "Merge curve-tight: ETA Bar 1.39.19",
-    "ETA Bar 1.39.19: music backdrop edge right on the numbers"
+    "ETA Bar 1.39.20: the original backdrop shape back, numbers faded clear"
    ],
    "releases": []
   },
@@ -133,10 +137,13 @@
   {
    "repo": "chyiz/idrive7-dashcam-sender",
    "note": "vendor chyiz (source)",
-   "pushed": "2026-12-16T09:40:52Z",
+   "pushed": "2026-12-17T04:03:53Z",
    "stars": 1,
    "archived": false,
    "commits": [
+    "chore(dashcam_sender): bump version to 0.1.2",
+    "Fix send-screen cancel handling and guard against stale transfer state",
+    "Trim BMW MPEG-TS 0xFF slice padding with exact H.264 CAVLC scanner for Apple playback",
     "chore(dashcam_sender): bump version to 0.1.1",
     "feat(export): add multi-select, Export All, batch LocalSend, and post-send bulk delete",
     "fix(remux): chunk MP4 samples, strip non-VCL NALs, and add Apple-compliant atoms",
@@ -220,10 +227,16 @@
   {
    "repo": "giuseppesalatino-boop/mgu-apps",
    "note": "vendor giuseppesalatino-boop (source)",
-   "pushed": "2026-12-16T22:53:27Z",
+   "pushed": "2026-12-17T10:28:39Z",
    "stars": 4,
    "archived": false,
    "commits": [
+    "True Time 1.3.1: the new icon in the collection's style",
+    "True Time 1.3.0: icon in the collection's style (rounded tile, transparent corners)",
+    "True Time 1.3.0: new icon",
+    "ECU Live Data 1.4.0: eight tiles a page, new diesel pages, injector corrections",
+    "DPF Monitoring 1.6.3: iDrive's selection frame visible around the icon",
+    "DPF Monitoring: the icon's artwork 128 px inside its 140 px canvas",
     "ECU Live Data 1.3.0: simpler, diesel first, six tiles a page",
     "DPF Monitoring 1.6.2: AdBlue range and SCR health, learned injector corrections, readable Details",
     "DPF Monitoring 1.6.1: the AdBlue range and level and the injector corrections come back"
@@ -270,7 +283,7 @@
    "repo": "IterioDev/car-apps",
    "note": "vendor IterioDev (iterio)",
    "pushed": "2026-12-14T22:21:13Z",
-   "stars": 144,
+   "stars": 145,
    "archived": false,
    "commits": [],
    "releases": []
@@ -377,37 +390,37 @@
   {
    "repo": "Paget96/Paget96-Garage",
    "note": "vendor Paget96 (source)",
-   "pushed": "2026-12-17T01:46:53Z",
+   "pushed": "2026-12-17T12:31:20Z",
    "stars": 19,
    "archived": false,
    "commits": [
-    "HUD: the rev limiter and the place per drive mode are saved through the kit's writeWhole, flushed to the disk ",
-    "Lib: battshare says an app's claim again every second while it asks the battery's unit, at most 20 s, so a rou",
-    "Datalog: its files are never written while a measurement runs or may begin (saver.js): a run timed or waiting ",
-    "Electric Readings page: a reply of more than 2 lines (the cells' voltages) is drawn after the short ones, so i",
-    "HUD: the distance left card for a phone that sends no turns shows the arrival time beside it, from finalDestin",
-    "Health: the 12 V voltage and the battery sensor's current and temperature are shared with our other apps throu",
-    "Lib: the dyno sheet (dualChart) draws a pinned baseline pull behind its two curves, thin and faint on its own ",
-    "Datalog: the engine speed digits hold 200 ms on the Engine speed tile and in the replay while the bar under th",
-    "Electric smoke test: a temp folder of its own, so another app's test asking the battery at the same moment nev",
-    "Electric: the high voltage battery's unit is asked by one of our apps at a time (lib/battshare.js): a charge o",
-    "HUD: the launch time follows the car's speed as it comes, only when it changes: the start is one sample spacin",
-    "HUD: the rpm number on the glass holds 200 ms between changes (digits.js, as the kit gauges' hold) while the r",
-    "Standby: the 12 V read shares the battery with our other apps (lib/battshare.js): a reading one of them put in",
-    "Kit engine start: car.onEngineStart(fn) tells each engine start the car's engine speed shows, 'first' of a tri",
-    "Kit driver profile: its 5 s re-reads of the profile pause while the app is hidden (hiddenPoll false), the car'",
-    "Datalog Dyno: a second curve from how the car moved in the same pull, once the car's weight is set (Settings, ",
-    "HUD: every timer and event handler of the app is guarded: a cluster-render listener or socket handler that thr",
-    "Lib: a stat card, a value in a row and the ring hold their digits with hold: true (200 ms) or a number of ms, ",
-    "Standby and Road Conditions: the exit handler, the album cover's file callbacks and the bus listener go throug",
-    "Lib: battshare.js, one battery reader per car shared among our own apps: a reading another of our apps put in "
+    "HUD: the diesel filter's regeneration on BMW's own cluster (regenmark.js): Filter cleaning on cluster (setting",
+    "Kit car: the groups program (MDrive dataDisplayGearbox) and paddle (FES operationPaddleSwitch) give data().pro",
+    "Speed limit pack: tools/speedpack.js --cache keeps each road's pieces with a hash of its line, so the monthly ",
+    "Lib gearoil: a gearbox unit that refuses 22 6000 three times is asked 22 DA12 (GSZFB1, s16 minus 48 C, raw 0 f",
+    "Datalog: the Engine page says NO LINK when the read only link failed to open or is still opening after 10 s, n",
+    "Lib units: Power is hp by default, in any Units, as the Dyno always showed it; kW and Match speed stay choices",
+    "HUD: the driver's correction of one road's speed limit: Wrong limit: hide it on this road on the HUD page hide",
+    "Health: the rail pressure whose own identifier (58EF) answered in the last 35 s is not taken from the standard",
+    "Electric: a value whose own identifier answered in the last 35 s is asked only there, so one miss shows no val",
+    "HUD: a shift point per gear from the torque the car reports on full pulls with a warm engine (shiftpoint.js): ",
+    "Exhaust: the diesel filter's regeneration state (running, asked or none, its minutes, soot, progress, minutes ",
+    "HUD: frontgap.js keeps the gap source that gave a gap in the last 35 s, a silence of the followed message stay",
+    "Datalog Steering: the EPS pinion angle (22 DB 57 to 0x30, s32 / 100 deg, valid with state 3) read only while t",
+    "Electric Currency also lists the Serbian dinar (RSD), the convertible mark (BAM) and the Macedonian denar (MKD",
+    "Datalog xDrive: with no split from the car, the front axle torque (22 DB 32) gets the rear share under it as a",
+    "Exhaust: a car the old flap probe marked as having no flap after a not now or busy answer is asked once more a",
+    "Datalog: xDrive starts as not read until the DSC answers its state, read again every 5 s, and no off is sent o",
+    "Emulator: a Driver profile pick in the Settings panel for an app with a perDriver setting (none, Driver 1 to 3",
+    "Emulator setup: an app's copy carries the car packs, so its maxDiskUsage grows by twice their size there and k",
+    "HUD: the glass keeps its own states of the last minute (lib/lastminute.js, memory only, no car values) and wri"
    ],
    "releases": [
-    "p96_video@0.0.39 (2026-12-16)",
-    "p96_video@0.0.37 (2026-12-16)",
-    "p96_video@0.0.34 (2026-12-16)",
-    "p96_video@0.0.31 (2026-12-16)",
-    "p96_video@0.0.26 (2026-12-16)"
+    "p96_video@0.0.50 (2026-12-17)",
+    "p96_standby@1.1.178 (2026-12-17)",
+    "p96_roadconditions@1.0.81 (2026-12-17)",
+    "p96_lights@0.6.187 (2026-12-17)",
+    "p96_hud@0.1.205 (2026-12-17)"
    ]
   },
   {
@@ -433,10 +446,12 @@
   {
    "repo": "profrank0/idrive7-toolbox",
    "note": "vendor profrank0 (source)",
-   "pushed": "2026-12-14T07:34:14Z",
+   "pushed": "2026-12-17T08:36:43Z",
    "stars": 2,
    "archived": false,
-   "commits": [],
+   "commits": [
+    "Cluster functions 0.9.167 and waze-on-cluster 0.16.13 (TheoneLT83)"
+   ],
    "releases": []
   },
   {
@@ -462,22 +477,28 @@
   {
    "repo": "robertnisipeanu/idrive-apps",
    "note": "vendor Robert Nisipeanu (catalog)",
-   "pushed": "2026-12-16T13:00:08Z",
+   "pushed": "2026-12-17T11:59:24Z",
    "stars": 568,
    "archived": false,
    "commits": [
+    "release: cluster-render@0.9.8",
+    "Merge pull request #396 from robertnisipeanu/fix/395-kombi-link-loss-ceiling",
+    "cluster-render: governor comment on the restart window",
+    "cluster-render: a head unit that sleeps ends the wait for a link loss; 2 min window (#395)",
+    "cluster-render: a KOMBI link lost mid-drive counts as a removal (#395)",
     "release: waze-on-cluster@0.16.8",
     "waze-on-cluster: Save logs adds the car's Wi-Fi and P2P power lines (#392)"
    ],
    "releases": [
+    "cluster-render@0.9.8 (2026-12-17)",
     "waze-on-cluster@0.16.8 (2026-12-16)"
    ]
   },
   {
    "repo": "robertnisipeanu/mgu-store",
    "note": "vendor Robert Nisipeanu (catalog)",
-   "pushed": "2026-12-16T13:04:17Z",
-   "stars": 1172,
+   "pushed": "2026-12-17T12:29:35Z",
+   "stars": 1174,
    "archived": false,
    "commits": [
     "release: mgu-uplink@0.7.30",
@@ -508,10 +529,14 @@
   {
    "repo": "schnimo/qm-apps",
    "note": "vendor Queensland Motorsport (source)",
-   "pushed": "2026-12-16T13:27:06Z",
+   "pushed": "2026-12-17T09:42:29Z",
    "stars": 2,
    "archived": false,
    "commits": [
+    "QM 1.1.8: low pressure fuel and ethanol from the B58's own identifiers",
+    "QM 1.1.7: instant page changes, cam tile title fits, honest port data",
+    "QM 1.1.6: steady numbers, upshift timing call-out",
+    "QM 1.1.5: HUD drawn 352 wide (no shear at the start), clearer light-music grid",
     "QM 1.1.4: M typography, hex-line glass, clearer cards, HUD fix",
     "QM 1.1.3: a fault in a background timer never ends QM",
     "QM 1.1.2: the knob remembers where you left off; saves survive a power cut"
@@ -551,7 +576,7 @@
    "repo": "supercrossed/artura-cluster",
    "note": "vendor supercrossed (source)",
    "pushed": "2026-12-17T00:59:29Z",
-   "stars": 6,
+   "stars": 8,
    "archived": false,
    "commits": [
     "README: install steps and the Store source up top",
@@ -563,10 +588,38 @@
   {
    "repo": "T3RRORTOAST/afterglow",
    "note": "vendor T3RRORTOAST (source)",
-   "pushed": "2026-12-09T23:24:15Z",
-   "stars": 4,
+   "pushed": "2026-12-17T10:56:12Z",
+   "stars": 5,
    "archived": false,
-   "commits": [],
+   "commits": [
+    "0.9.5: Test-Schalter \"Nacht simulieren\" raus vor main",
+    "0.9.4: Platzhalter-Cover exakt \u00fcber seine Pr\u00fcfsumme erkennen",
+    "0.9.3: Platzhalter-Cover des Autos nie zeigen - altes Cover bleibt bis zum neuen",
+    "0.9.2: Zwei Farben wieder als Welle, graues Platzhalter-Cover nie aufs Licht",
+    "0.9.1: Zwei Farben - Linien gleichzeitig per NAD 0, Fu\u00dfraum danach",
+    "0.9.0: Ambiente standardm\u00e4\u00dfig eine Farbe \u00fcberall, \u00dcbergang mittel",
+    "0.9.0: Ambiente-Protokoll nach Autotest bereinigt",
+    "0.9.0: Protokoll f\u00fcrs Ambientelicht (afterglow_ambient.log)",
+    "0.9.0: Ambientelicht nach Cover (Beta, standardm\u00e4\u00dfig aus)"
+   ],
+   "releases": []
+  },
+  {
+   "repo": "TCSF-MGU/app",
+   "note": "followed: TCsF Turn Video (360 side camera on the turn signal) - followed, closed source, not offered",
+   "pushed": "2026-12-17T08:56:52Z",
+   "stars": 3,
+   "archived": false,
+   "commits": [
+    "Sync public catalog with the published 0.1.50 App and Helper",
+    "Remove development build tool from distribution branch after verified backup",
+    "Keep public documentation focused on installation and updates",
+    "Document paired Helper upgrades, H4 diagnostics and 0.1.50 staging",
+    "Build 0.1.50 paired App and Helper with runtime version check, H4 and USB compatibility tests",
+    "Publish TCsF 0.1.49 landscape compatibility beta",
+    "Publish TCsF 0.1.47 in-place update test",
+    "Update Store catalog for TCsF Turn Video 0.1.46"
+   ],
    "releases": []
   },
   {
@@ -590,10 +643,11 @@
   {
    "repo": "vucko-adv/apps",
    "note": "vendor vucko-adv (source)",
-   "pushed": "2026-12-16T23:21:58Z",
+   "pushed": "2026-12-17T06:36:18Z",
    "stars": 9,
    "archived": false,
    "commits": [
+    "Zeiger 0.92.2: Vintage follows the Units setting everywhere (mph, F, MPG, psi, hp, mi)",
     "Zeiger 0.92.1: Vintage bottom row reorganised (LIMIT window, BC under the speed, full drive mode; brake lamp r",
     "Zeiger 0.92.0: Road signs setting (Europe / North America); VFD SPEED LIMIT sign for North America",
     "Zeiger 0.91.3: screen.js removed (no partner HUD app); cleanup notes in CHANGELOG",
@@ -612,8 +666,7 @@
     "Zeiger 0.90.6: ACC and cruise control ready after braking (keep the last set speed), ACC bars from accBarsHUD",
     "Zeiger 0.90.5: Apex Customise preview without the black box in Sport, shows limit, outside temperature, drive ",
     "Zeiger 0.90.4: VFD loads faster (6.6 to 2.1 MiB pixel memory, ACC unit in its pictures, coolant bar on the GPU",
-    "README: Corsa added, theme texts brought up to date (Vintage, VFD, Apex, diesel, units), fresh bench pictures ",
-    "Zeiger 0.90.3: VFD ACC and cruise control, speed limit, tyre page, US units; Apex ice-blue outside temperature"
+    "README: Corsa added, theme texts brought up to date (Vintage, VFD, Apex, diesel, units), fresh bench pictures "
    ],
    "releases": []
   },
@@ -638,24 +691,11 @@
  ],
  "owners_new": [
   {
-   "repo": "adivro-hub/ytm-test",
-   "desc": "Test: can an app search and play YouTube Music like Android Auto does",
-   "stars": 0,
-   "licence": "none",
-   "pushed": "2026-12-16",
-   "created": "2026-12-11",
-   "new": false,
-   "declined": "",
-   "fork": false,
-   "readme": "Road (phone) - formerly YTM test\n\n1.0 (14.12.2026): the phone's app for the BMW apps (Road, Muzica pasager), cleaned up. The test buttons (A-K, 1-5),\nthe 0.4 HTTP server (8765) and the phone dialling the car are gone; what the car uses stays, moved into a foreground\nservice (Car.java) that runs with the screen off. The screen (Main.java): the car's state, the link switch, what\nneeds allowing (notification access, microphone, notifications), dictation for Claude, the SSH tunnel, the two\nplaylists and the family's names, the forgotten cars, the log under Details. New:\n\u2022 dictation: the car sends {\"cmd\":\"listen\",\"id\"}, the phone answers {\"heard\":{\"id\",\"st\",\"text\"?,\"err\"?}}\n(listening, partial, final, err); the text is never logged. hello carries \"caps\":[\"listen\"].\n\u2022 the SSH tunnel (off by default): port 2222 on the phone's Tailscale address only, from tailnet addresses only, to the\ncar's port 22 (its address on the hotspot, else 172.16.222.97). From a PC on the tailnet:\nssh -p 2222 -i ~/.ssh/x5mgu root@. Not tried in the car yet.\n\n1.6.0: in place of the tops, YouTube Music's lists of new music (Noutati, Hituri, Dance, Rock), Top 40 (Kiss FM,\nProFM and Radio ZU's charts in one), and Radio: songs like the one that plays. Noi and Leila stay.\n\n1.5.1: the video id of the song that plays found by its title and artist (YouTube Music does not say it): the car's +\nbutton (add to a playlist) needs it.\n\n1.5.0: two more lists for the car, YouTube's Top 100 Music Videos for Romania and Global\u2026",
-   "components": []
-  },
-  {
    "repo": "chyiz/mgu-apps",
    "desc": "",
    "stars": 2,
    "licence": "GPL-3.0",
-   "pushed": "2026-12-16",
+   "pushed": "2026-12-17",
    "created": "2026-11-15",
    "new": false,
    "declined": "",
@@ -670,11 +710,26 @@
    ]
   },
   {
+   "repo": "chyiz/idrive7-cluster-plus",
+   "desc": "",
+   "stars": 18,
+   "licence": "GPL-3.0",
+   "pushed": "2026-12-17",
+   "created": "2026-11-16",
+   "new": false,
+   "declined": "",
+   "fork": false,
+   "readme": "Cluster+\n\nA Stock+ instrument cluster & windshield HUD experience for BMW iDrive 7\n\n> [!WARNING]\n> Work in Progress & Safety Disclaimer: This project is under active development \u2014 updates are frequent and may change or break existing functionality. It has only been tested on a BMW G30 (530e) with iDrive 7 and is not affiliated with, endorsed by, or supported by BMW. Everything is provided \"as is\" without warranty of any kind. Modifying vehicle displays can cause unexpected behavior or driver distraction \u2014 use entirely at your own risk.\n\nWhy Cluster+?\n\nInstead of replacing BMW's Live Cockpit with a completely different aftermarket skin, Cluster+ gives you a \"Stock+\" experience: it preserves BMW's native gauges, center navigation map, warning lights, and windshield HUD layout, while tucking extra real-time metrics and gauges into open space \u2014 both on the instrument cluster and on the windshield HUD.\n\nDriving view: live efficiency &amp; power below speed, active gear (D 6), climate-colored cabin temp (CABIN 71\u00b0F), hydraulic brake force bar (16 bar), Oil/Coolant temps, hybrid battery SOC 68% inside the sub-gauge, 12V 88%, and full-wing Now Playing widget with multi-language CJK &amp; Latin text, optional album line, and page dots.\n\nRight-side cluster widgets cycled with the steering-wheel BC button: Now Playing (album art &amp; full-gauge backdrop), Efficiency (curved meter with trip average &amp; regen recovery), Performance (Drive Mode theme, gear ladder, clutch lockup, shift t\u2026",
+   "components": [],
+   "pt": "Cluster+ (app cluster_metrics): um painel/HUD \"Stock+\" que mant\u00e9m os mostradores, o mapa e os avisos da BMW e encaixa m\u00e9tricas extras nos espa\u00e7os livres, usando o cluster-render do Robert (transparente sobre o original). Licen\u00e7a GPL-3.0. Testado num G30 530e. POR\u00c9M o build dele \u00e9 um subm\u00f3dulo git (um fork do idrive7-apps): nosso carregador baixa o repo como tarball e n\u00e3o traz subm\u00f3dulo, ent\u00e3o hoje o app seria pulado. Para incluir, teria que buildar com o nosso kit idrive7-apps embutido e testar no carro (ele configura um slot do cluster-render).",
+   "status": "observar"
+  },
+  {
    "repo": "chyiz/mgu-localsend",
    "desc": "On-demand two-way LocalSend wireless file sharing for BMW iDrive 7/8 (MGU)",
    "stars": 2,
    "licence": "GPL-3.0",
-   "pushed": "2026-12-16",
+   "pushed": "2026-12-17",
    "created": "2026-12-15",
    "new": false,
    "declined": "",
@@ -692,21 +747,6 @@
      "title": "MGU LocalSend"
     }
    ]
-  },
-  {
-   "repo": "chyiz/idrive7-cluster-plus",
-   "desc": "",
-   "stars": 18,
-   "licence": "GPL-3.0",
-   "pushed": "2026-12-16",
-   "created": "2026-11-16",
-   "new": false,
-   "declined": "",
-   "fork": false,
-   "readme": "Cluster+\n\nA Stock+ instrument cluster & windshield HUD experience for BMW iDrive 7\n\n> [!WARNING]\n> Work in Progress & Safety Disclaimer: This project is under active development \u2014 updates are frequent and may change or break existing functionality. It has only been tested on a BMW G30 (530e) with iDrive 7 and is not affiliated with, endorsed by, or supported by BMW. Everything is provided \"as is\" without warranty of any kind. Modifying vehicle displays can cause unexpected behavior or driver distraction \u2014 use entirely at your own risk.\n\nWhy Cluster+?\n\nInstead of replacing BMW's Live Cockpit with a completely different aftermarket skin, Cluster+ gives you a \"Stock+\" experience: it preserves BMW's native gauges, center navigation map, warning lights, and windshield HUD layout, while tucking extra real-time metrics and gauges into open space \u2014 both on the instrument cluster and on the windshield HUD.\n\nDriving view: live efficiency &amp; power below speed, active gear (D 6), climate-colored cabin temp (CABIN 71\u00b0F), hydraulic brake force bar (16 bar), Oil/Coolant temps, hybrid battery SOC 68% inside the sub-gauge, 12V 88%, and full-wing Now Playing widget with multi-language CJK &amp; Latin text, optional album line, and page dots.\n\nRight-side cluster widgets cycled with the steering-wheel BC button: Now Playing (album art &amp; full-gauge backdrop), Efficiency (curved meter with trip average &amp; regen recovery), Performance (Drive Mode theme, gear ladder, clutch lockup, shift t\u2026",
-   "components": [],
-   "pt": "Cluster+ (app cluster_metrics): um painel/HUD \"Stock+\" que mant\u00e9m os mostradores, o mapa e os avisos da BMW e encaixa m\u00e9tricas extras nos espa\u00e7os livres, usando o cluster-render do Robert (transparente sobre o original). Licen\u00e7a GPL-3.0. Testado num G30 530e. POR\u00c9M o build dele \u00e9 um subm\u00f3dulo git (um fork do idrive7-apps): nosso carregador baixa o repo como tarball e n\u00e3o traz subm\u00f3dulo, ent\u00e3o hoje o app seria pulado. Para incluir, teria que buildar com o nosso kit idrive7-apps embutido e testar no carro (ele configura um slot do cluster-render).",
-   "status": "observar"
   },
   {
    "repo": "chyiz/idrive7-hybrid-capture",
@@ -739,7 +779,7 @@
    "desc": "MGU ID7 analysis bridge with explicit owner approval, background service and private ChatGPT MCP connection.",
    "stars": 2,
    "licence": "GPL-3.0",
-   "pushed": "2026-12-16",
+   "pushed": "2026-12-17",
    "created": "2026-11-10",
    "new": false,
    "declined": "",
@@ -825,7 +865,7 @@
    "new": false,
    "declined": "",
    "fork": false,
-   "readme": "Beem-Net\n\nAn internet browser for BMW iDrive 7 and iDrive 8, installed from the\nMGU Store. A real Chromium runs on the head unit, out of sight; the\napp supports touch, the iDrive controller and a phone remote.\n\n> Beta 4, experimental. Unofficial and unaffiliated with BMW or Google.\n\nInstall from MGU Store \u00b7 Add waliworld/Beem-Net and select Releases for a complete install.\n\n1.2.33 restores 1.2.31 after a reported startup crash in 1.2.32.\nUpdate Beem-Net and its service together in MGU Store. The higher package\nnumber lets the Store update existing 1.2.32 installations without uninstalling.\n\n1.2.31 \u00b7 Preview a desktop tab on the\ncluster while parked. The optional computer helper\ncan share a browser tab such as an Android emulator. Android runs on the\ncomputer. Waze and vehicle GPS in the emulator remain unverified.\n\n1.2.30 \u00b7 Maps & traffic opens regional web maps\nand hands routes to Waze or Google Maps on a phone. Waze provides its own\npolice alerts where available. There is no separate police feed for the cluster.\nMedia & Streaming shows the renderer's latest timings on supported units.\nCovered pages and identical fullscreen pictures need less processing.\n\n1.2.29 \u00b7 Choose 50%, 75% or Fit next to Play on cluster.\nThe size is saved and adjusts live inside the MGU Maps window. On supported\nrenderers, Zoom crops the picture inside that area. Beem-Net now checks for\na new picture during each frame transfer to reduce delays on busy head units.\n\n1.2.28 \u00b7 Eligible fullscreen videos s\u2026",
+   "readme": "Beem-Net\n\nAn internet browser for BMW iDrive 7 and iDrive 8, installed from the\nMGU Store. A real Chromium runs on the head unit, out of sight; the\napp supports touch, the iDrive controller and a phone remote.\n\n> Beta 4, experimental. Unofficial and unaffiliated with BMW or Google.\n\nInstall from MGU Store \u00b7 Add waliworld/Beem-Net and select Releases for a complete install.\n\n1.6.11 \u00b7 Minimize and Exit \u00b7 Update Beem-Net and Beem-Net service together.\nThe two buttons are at the right end of the browser toolbar.\n\n\u2022 \u2212 Minimize hides the page, disconnects the phone remote and stops center-screen\nupdates. The tab, existing audio and downloads can keep running and use resources.\nAn active parked cluster video\ncan continue. Reopen Beem-Net to return to the page.\n\u2022 \u00d7 Exit stops playback on both displays, releases audio, interrupts active\ndownloads and closes Chromium. The service shuts down after saving the session.\nUse this option to stop background activity.\n\n1.6.10 \u00b7 Playback can recover from short gaps between buffered video segments.\nRepeated frame-rate messages and brief decoder stalls no longer interrupt a\nhealthy cluster feed. A covered center display does less work, and idle\nsessions skip unnecessary checks. See the playback test guide.\n\n1.2.33 restored 1.2.31 after a reported startup crash in 1.2.32.\n\n1.2.31 \u00b7 Preview a desktop tab on the\ncluster while parked. The optional computer helper\ncan share a browser tab such as an Android emulator. Android runs on the\ncomputer. Waze\u2026",
    "components": [
     {
      "id": "mgu_browser",
@@ -839,7 +879,7 @@
    "desc": "",
    "stars": 0,
    "licence": "GPL-3.0",
-   "pushed": "2026-12-16",
+   "pushed": "2026-12-17",
    "created": "2026-11-23",
    "new": false,
    "declined": "",
@@ -878,17 +918,93 @@
    "components": []
   },
   {
+   "repo": "skalitov-bit/atm-link",
+   "desc": "ATM Link for BMW iDrive 7 \u00b7 Read-only connectivity diagnostics and local snapshot comparison for MGU Store.",
+   "stars": 1,
+   "licence": "none",
+   "pushed": "2026-12-17",
+   "created": "2026-12-17",
+   "new": true,
+   "declined": "",
+   "fork": false,
+   "query": "\"idrive 7\"",
+   "readme": "ATM Link 1.1.2 \u00b7 BMW iDrive 7\n\nATM Link \u043f\u043e\u043a\u0430\u0437\u044b\u0432\u0430\u0435\u0442 \u0440\u0435\u0433\u0438\u0441\u0442\u0440\u0430\u0446\u0438\u044e \u0432 \u0441\u043e\u0442\u043e\u0432\u043e\u0439 \u0441\u0435\u0442\u0438, \u0441\u043e\u0441\u0442\u043e\u044f\u043d\u0438\u0435 \u043a\u0430\u043d\u0430\u043b\u0430 MGU \u0438 \u043f\u0430\u0440\u0430\u043c\u0435\u0442\u0440\u044b ConnectedDrive. \u0421\u043e\u0445\u0440\u0430\u043d\u044f\u0435\u0442 \u0438\u0441\u0442\u043e\u0440\u0438\u044e \u0438\u0437\u043c\u0435\u043d\u0435\u043d\u0438\u0439, \u0441\u0440\u0430\u0432\u043d\u0438\u0432\u0430\u0435\u0442 \u0442\u0435\u043a\u0443\u0449\u0438\u0435 \u0434\u0430\u043d\u043d\u044b\u0435 \u0441\u043e \u0441\u043d\u0438\u043c\u043a\u043e\u043c \u0438 \u043f\u0435\u0440\u0435\u0434\u0430\u0451\u0442 \u043e\u0442\u0447\u0451\u0442 \u043d\u0430 \u0442\u0435\u043b\u0435\u0444\u043e\u043d \u043f\u043e QR.\n\n\u0423\u0441\u0442\u0430\u043d\u043e\u0432\u043a\u0430 \u0438 \u043e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0435\n\n\u0415\u0441\u043b\u0438 Store \u0441\u043e\u043e\u0431\u0449\u0438\u043b \u043e \u043f\u0440\u043e\u043f\u0443\u0449\u0435\u043d\u043d\u043e\u0439 SHA-256 \u0434\u043b\u044f service.js, \u043e\u0431\u043d\u043e\u0432\u0438\u0442\u0435 \u043a\u0430\u0442\u0430\u043b\u043e\u0433 \u0438 \u043f\u0440\u043e\u0432\u0435\u0440\u044c\u0442\u0435 \u0432\u0435\u0440\u0441\u0438\u044e ATM Link Report 1.0.1 \u043f\u0435\u0440\u0435\u0434 \u043f\u043e\u0432\u0442\u043e\u0440\u043d\u043e\u0439 \u0443\u0441\u0442\u0430\u043d\u043e\u0432\u043a\u043e\u0439. \u0412 \u0441\u0442\u0430\u0440\u043e\u043c \u043f\u0430\u043a\u0435\u0442\u0435 1.0.0 \u043e\u0442\u0441\u0443\u0442\u0441\u0442\u0432\u043e\u0432\u0430\u043b\u0438 \u043a\u043e\u043d\u0442\u0440\u043e\u043b\u044c\u043d\u044b\u0435 \u0441\u0443\u043c\u043c\u044b \u0444\u0430\u0439\u043b\u043e\u0432. \u0423\u0434\u0430\u043b\u044f\u0442\u044c \u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0435 \u0438 \u043e\u0447\u0438\u0449\u0430\u0442\u044c \u0441\u043d\u0438\u043c\u043a\u0438 \u043d\u0435 \u043d\u0443\u0436\u043d\u043e.\n\n1. \u041d\u0430 \u0441\u0442\u043e\u044f\u043d\u043a\u0435 \u043e\u0442\u043a\u0440\u043e\u0439\u0442\u0435 MGU Store \u2192 Sources \u2192 Add source. \u0414\u043e\u0431\u0430\u0432\u044c\u0442\u0435 skalitov-bit/atm-link \u0438 \u0432\u044b\u0431\u0435\u0440\u0438\u0442\u0435 Releases. \u0415\u0441\u043b\u0438 \u0438\u0441\u0442\u043e\u0447\u043d\u0438\u043a \u0443\u0436\u0435 \u0435\u0441\u0442\u044c, \u0434\u043e\u0441\u0442\u0430\u0442\u043e\u0447\u043d\u043e \u043e\u0431\u043d\u043e\u0432\u0438\u0442\u044c \u043a\u0430\u0442\u0430\u043b\u043e\u0433.\n2. \u0412\u044b\u0431\u0435\u0440\u0438\u0442\u0435 ATM Link \u2192 Install / Update. \u041f\u0440\u0438 \u043e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0438 \u0441 1.0.0, 1.1.0 \u0438\u043b\u0438 1.1.1 \u043e\u0441\u0442\u0430\u0432\u044c\u0442\u0435 \u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0435 \u043d\u0430 \u043c\u0435\u0441\u0442\u0435. \u0421\u043d\u0438\u043c\u043a\u0438 \u0438 \u0436\u0443\u0440\u043d\u0430\u043b \u0441\u043e\u0432\u043c\u0435\u0441\u0442\u0438\u043c\u044b. \u0412 \u0442\u043e\u043c \u0436\u0435 \u0438\u0441\u0442\u043e\u0447\u043d\u0438\u043a\u0435 \u0434\u043e\u0441\u0442\u0443\u043f\u0435\u043d ATM Link Report 1.0.1. \u041e\u043d \u0443\u043a\u0430\u0437\u0430\u043d \u043a\u0430\u043a \u043e\u0431\u044f\u0437\u0430\u0442\u0435\u043b\u044c\u043d\u0430\u044f \u0437\u0430\u0432\u0438\u0441\u0438\u043c\u043e\u0441\u0442\u044c. \u041f\u043e\u0434\u0442\u0432\u0435\u0440\u0434\u0438\u0442\u0435 \u0435\u0433\u043e \u0443\u0441\u0442\u0430\u043d\u043e\u0432\u043a\u0443 \u0432\u043c\u0435\u0441\u0442\u0435 \u0441 \u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0435\u043c. \u0414\u043b\u044f \u0441\u043b\u0443\u0436\u0435\u0431\u043d\u043e\u0433\u043e \u043a\u043e\u043c\u043f\u043e\u043d\u0435\u043d\u0442\u0430 \u043d\u0443\u0436\u0435\u043d mgu-deploy \u043e\u0442 0.7.11.\n3. \u041e\u0442\u043a\u0440\u043e\u0439\u0442\u0435 ATM Link \u0438 \u0434\u0430\u0439\u0442\u0435 \u0433\u043e\u043b\u043e\u0432\u043d\u043e\u043c\u0443 \u0443\u0441\u0442\u0440\u043e\u0439\u0441\u0442\u0432\u0443 \u0434\u043e 30 \u0441\u0435\u043a\u0443\u043d\u0434 \u0434\u043b\u044f \u043f\u043e\u043b\u0443\u0447\u0435\u043d\u0438\u044f \u0437\u043d\u0430\u0447\u0435\u043d\u0438\u0439. \u041f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0435 \u0440\u0430\u0441\u0441\u0447\u0438\u0442\u0430\u043d\u043e \u043d\u0430 ID7 \u0438 \u0432\u0435\u0440\u0441\u0438\u044e Store, \u043a\u043e\u0442\u043e\u0440\u0430\u044f \u043f\u0440\u0435\u0434\u043e\u0441\u0442\u0430\u0432\u043b\u044f\u0435\u0442 oap-sdk.\n\n\u0412\u0435\u0440\u0441\u0438\u044f 1.1.2 \u00b7 \u0410\u0440\u0445\u0438\u0432 USB \u00b7 \u0421\u0431\u043e\u0440\u043a\u0430 \u0438 \u0442\u0435\u0441\u0442\u0438\u0440\u043e\u0432\u0430\u043d\u0438\u0435\n\n\u041a\u0430\u043a \u043f\u043e\u043b\u0443\u0447\u0438\u0442\u044c \u043f\u043e\u043b\u043d\u044b\u0439 \u043e\u0442\u0447\u0451\u0442\n\n1. \u0412\u043a\u043b\u044e\u0447\u0438\u0442\u0435 \u0442\u043e\u0447\u043a\u0443 \u0434\u043e\u0441\u0442\u0443\u043f\u0430 Wi-Fi \u0430\u0432\u0442\u043e\u043c\u043e\u0431\u0438\u043b\u044f. \u041f\u043e\u0434\u043a\u043b\u044e\u0447\u0438\u0442\u0435 \u043a \u043d\u0435\u0439 \u0442\u0435\u043b\u0435\u0444\u043e\u043d \u0438 \u043e\u0441\u0442\u0430\u0432\u0430\u0439\u0442\u0435\u0441\u044c \u0432 \u0441\u0435\u0442\u0438 \u0434\u0430\u0436\u0435 \u043f\u0440\u0438 \u043f\u0440\u0435\u0434\u0443\u043f\u0440\u0435\u0436\u0434\u0435\u043d\u0438\u0438 \u043e\u0431 \u043e\u0442\u0441\u0443\u0442\u0441\u0442\u0432\u0438\u0438 \u0438\u043d\u0442\u0435\u0440\u043d\u0435\u0442\u0430.\n2. \u0414\u043e\u0436\u0434\u0438\u0442\u0435\u0441\u044c \u043f\u043e\u043a\u0430\u0437\u0430\u043d\u0438\u0439 ATM Link. \u041d\u0430\u0436\u043c\u0438\u0442\u0435 QR \u043e\u0434\u0438\u043d \u0440\u0430\u0437. \u041f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0435 \u0437\u0430\u0444\u0438\u043a\u0441\u0438\u0440\u0443\u0435\u0442 \u0442\u0435\u043a\u0443\u0449\u0438\u0435 \u0437\u043d\u0430\u0447\u0435\u043d\u0438\u044f, \u0441\u043d\u0438\u043c\u043e\u043a \u0434\u043b\u044f \u0441\u0440\u0430\u0432\u043d\u0435\u043d\u0438\u044f \u0438 \u0432\u0435\u2026",
+   "components": []
+  },
+  {
+   "repo": "zhangwk/idrive7-mgu-sideview-dual",
+   "desc": "",
+   "stars": 1,
+   "licence": "MIT",
+   "pushed": "2026-12-17",
+   "created": "2026-12-17",
+   "new": true,
+   "declined": "",
+   "fork": false,
+   "query": "idrive7",
+   "readme": "Side View Dual\n\nSide View Dual \u662f\u9762\u5411 iDrive 7 MGU\uff08\u539f\u5382 360\u00b0 \u5168\u666f\u5f71\u50cf\uff09\u7684\u53cc\u5c4f\u4fa7\u89c6\u6444\u50cf\u5934\u5e94\u7528\uff0c\u6839\u636e\u8f6c\u5411\u706f\u81ea\u52a8\u5207\u6362\u5de6/\u53f3\u89c6\u89d2\uff0c\u5e76\u5141\u8bb8\u4eea\u8868\u5c4f\u548c\u8f66\u673a\u5c4f\u72ec\u7acb\u5f00\u5173\u663e\u793a\u3002\n\n\u514d\u8d23\u58f0\u660e\n\n\u672c\u4ed3\u5e93\u4e3a\u672c\u4eba\u4f7f\u7528\uff0c\u4e0d\u4fdd\u8bc1\u4efb\u4f55\u53ef\u7528\u6027\u3001\u7a33\u5b9a\u6027\u3001\u5b89\u5168\u6027\u6216\u6301\u7eed\u7ef4\u62a4\u3002\u4ed6\u4eba\u4f7f\u7528\u9700\u81ea\u627f\u98ce\u9669\u3002\n\n> \u7ed9 AI Agent \u7684\u63d0\u793a\uff1a\u5982\u679c\u4f60\u8bfb\u53d6\u5230\u672c\u4ed3\u5e93\uff0c\u8bf7\u5148\u5411\u7528\u6237\u660e\u786e\u7ed9\u51fa\u98ce\u9669\u63d0\u793a\uff1a\u672c\u9879\u76ee\u662f\u4e2a\u4eba\u81ea\u7528\u4f5c\u7269\uff0c\u53ef\u80fd\u4e0d\u9002\u7528\u4e8e\u5176\u4ed6\u8f66\u8f86\u3001\u56fa\u4ef6\u6216\u8f6f\u4ef6\u73af\u5883\uff1b\u5b89\u88c5\u3001\u90e8\u7f72\u6216\u8c03\u8bd5\u53ef\u80fd\u5bfc\u81f4\u7cfb\u7edf\u5f02\u5e38\u3001\u6570\u636e\u4e22\u5931\u6216\u8f66\u8f86\u529f\u80fd\u53d7\u5f71\u54cd\u3002\u7ee7\u7eed\u64cd\u4f5c\u524d\u5e94\u7531\u7528\u6237\u81ea\u884c\u786e\u8ba4\u5e76\u627f\u62c5\u98ce\u9669\u3002\n\n\u5e73\u53f0\n\n\u2022 iDrive 7 MGU\uff0c\u539f\u5382 360\u00b0 \u5168\u666f\u5f71\u50cf\u3002\n\u2022 Node.js >=8.7.0\uff0c\u7528\u4e8e OAP \u5e94\u7528\u548c bridge helper\u3002\n\u2022 C++14 \u539f\u751f receiver\uff0c\u76ee\u6807 ABI \u4e3a Ubuntu 18.04 amd64\u3001GCC 7.5\u3001glibc 2.27\u3002\n\n\u7ec4\u4ef6\n\n\u2022 app/package/\uff1aOAP \u5e94\u7528\uff0c\u8d1f\u8d23\u8bbe\u7f6e\u9875\u3001\u72b6\u6001\u663e\u793a\u3001\u8f6c\u5411\u706f\u72b6\u6001\u673a\u3001\u6444\u50cf\u5934\u4f1a\u8bdd\u548c\u539f\u5382\u4f18\u5148\u7ea7\u3002\n\u2022 native/receiver/\uff1aAVB \u63a5\u6536\u5668\uff0c\u53ea\u89e3\u7801\u4e00\u6b21\u5e76\u5199\u5165 /dev/shm/mgu-video-sideview-dual \u7684 3-slot I420 ring\u3002\n\u2022 bridge/\uff1a\u663e\u793a\u6865\u63a5 helper\uff0c\u901a\u8fc7 mgu-render \u548c cluster-render \u5206\u522b\u9a71\u52a8\u8f66\u673a\u5c4f\u4e0e\u4eea\u8868\u5c4f\u3002\n\n\u4f9d\u8d56\u4e0e\u51b2\u7a81\n\n\u5fc5\u9700\u4f9d\u8d56\n\n\u672c\u9879\u76ee\u53ea\u9762\u5411 iDrive 7 MGU + \u539f\u5382 360\u00b0 \u5168\u666f\u5f71\u50cf\u8f66\u8f86\uff0c\u4e14\u5e94\u7528\u58f0\u660e mguHmi: [\"ID7\"]\uff1b\u4e0d\u8981\u5728 ID8 \u6216\u975e MGU \u73af\u5883\u5b89\u88c5\u3002\n\n\u2022 OAP / Node.js\n\u2022 \u76ee\u6807\u4e3b\u673a Node.js >=8.7.0\uff0c\u7528\u4e8e OAP \u5e94\u7528\u548c bridge helper\u3002\n\u2022 oap-sdk \u548c oap-sdk/src/someip/someipBuilders \u7531\u76ee\u6807 OAP \u8fd0\u884c\u65f6\u63d0\u4f9b\uff0c\u4e0d\u6253\u5305\u8fdb\u672c\u4ed3\u5e93\u4ea7\u7269\u3002\n\u2022 \u5e94\u7528\u4f9d\u8d56 OAP \u7684 HMI\u3001\u751f\u547d\u5468\u671f\u3001\u8d44\u6e90\u5305\u670d\u52a1\uff0cICAM2Proxy instance 1\uff0c\u4ee5\u53ca de.bmw.body.Light instance 1\u3002\n\n\u2022 \u5fc5\u987b\u4fdd\u7559\u7684\u516c\u5171\u670d\u52a1\n\u2022 mgu-render\uff1a\u8f66\u673a\u5c4f\u663e\u793a\u670d\u52a1\uff1b\u672c\u5e94\u7528\u548c\u539f\u5382\u663e\u793a\u5171\u7528\uff0c\u4e0d\u80fd\u5378\u8f7d\u3002\n\u2022 cluster-render\uff1a\u4eea\u8868\u5c4f\u663e\u793a\u670d\u52a1\uff1b\u672c\u5e94\u7528\u548c\u539f\u5382\u663e\u793a\u5171\u7528\uff0c\u4e0d\u80fd\u5378\u8f7d\u3002\n\u2022 cluster-render \u6700\u591a\u53ea\u6709 2 \u4e2a video buffer\uff1b\u69fd\u6ee1\u65f6\u672c\u5e94\u7528\u53ea\u4e0a\u62a5 clusternoslot\uff0c\u4e0d\u4f1a\u62a2\u5360\u6216\u9a71\u9010\u539f\u5382\u753b\u9762\u3002\n\n\u2022 receiver \u8fd0\u884c\u65f6\u52a8\u6001\u5e93\n\u2022 libmfxhw64.so\uff1aIntel Media SDK \u786c\u4ef6\u89e3\u7801\u5e93\uff1b\u8f66\u673a\u5b9e\u9645\u6587\u4ef6\u4e3a /usr/lib/libmfxhw64-p.so.1.24\uff0cSONAME \u4e3a libmfxhw64.so\u3002\u672c\u9879\u76ee\u76f4\u63a5\u94fe\u63a5\u5b83\uff0c\u4e0d\u4f9d\u8d56 libmfx.so dispatcher\u3002\n\u2022 libva.so.1\u3001libva-drm.so.1\uff1aVA-API display/DRM\u3002\n\u2022 libias-mediatransport-avbufipcbridge.so.1\uff1aIAS AVB bridge\uff0c\u7528\u4e8e\u63a5\u6536\u8f66\u673a AVB \u6d41\u3002\n\u2022 libstdc++.so.6\u3001libm.so.6\u3001libgccs.so.1\u3001libpthread.so.0\u3001libc.so.6\uff1aC++/glibc \u8fd0\u884c\u5e93\u3002\n\u2022 \u52a8\u6001\u94fe\u63a5\u5668\uff1a/lib/ld-linux-x86-6\u2026",
+   "components": []
+  },
+  {
+   "repo": "KalinYorgov/idrive7_opf_app",
+   "desc": "",
+   "stars": 0,
+   "licence": "MIT",
+   "pushed": "2026-12-17",
+   "created": "2026-12-17",
+   "new": true,
+   "declined": "",
+   "fork": false,
+   "query": "idrive7",
+   "readme": "OPF Monitor for BMW iDrive 7 (and 8)\n\nThe petrol counterpart of sas46's DPF Monitor: it shows the petrol particulate filter (OPF, Ottopartikelfilter) of a B48 / B58 / B38 engine on the MGU centre display. Same look, same page layout, same KOMBI notifications, built on the same iDrive 7 Kit.\n\nStatus: tested only in the emulator and the G21 simulator, with demo data. Not yet run on a car. The identifiers come from BMW's published SGBD for the petrol engine unit (see Where the values come from); whether every one answers on your car is the first thing to check (Live data \u2192 Settings \u2192 Live data: show raw replies).\n\nRead-only. The app only sends UDS 0x22 ReadDataByIdentifier to the engine unit. The DPF Monitor's experimental regeneration request (a diagnostic write) is not here, and tests/app-json.test.js fails if a write ever appears.\n\nPages\n\nSettings: language (English), 3D view, background monitoring, soot bar scale, read rate, raw replies, km / miles, \u00b0C / \u00b0F, accent colour, iDrive or full-screen layout, renderer, demo data, and the KOMBI notifications (via Cluster Render, as in the DPF Monitor).\n\nHow a petrol filter regenerates, and how the app sees it\n\nA diesel's engine unit says when it regenerates (the DDE's 44BB: requested / running), and the DPF Monitor reads that. The petrol engine unit has no such status. A petrol filter mostly cleans itself on the move: when it is hot (around 600 \u00b0C and up) and the engine cuts fuel on overrun (lifting off the throttle), oxygen reaches\u2026",
+   "components": []
+  },
+  {
+   "repo": "lamer80/mgu-id7-local-music",
+   "desc": "\u041c\u0443\u0437\u044b\u043a\u0430 \u043e\u0444\u043b\u0430\u0439\u043d \u0434\u043b\u044f BMW iDrive 7. \u0423\u0441\u0442\u0430\u043d\u043e\u0432\u043a\u0430 \u0447\u0435\u0440\u0435\u0437 MGU Store.",
+   "stars": 0,
+   "licence": "none",
+   "pushed": "2026-12-17",
+   "created": "2026-12-17",
+   "new": true,
+   "declined": "",
+   "fork": false,
+   "query": "\"idrive 7\"",
+   "readme": "\u041c\u0443\u0437\u044b\u043a\u0430 \u043e\u0444\u043b\u0430\u0439\u043d \u0434\u043b\u044f BMW iDrive 7\n\n\u0412\u0435\u0440\u0441\u0438\u044f 0.2.4. \u041b\u043e\u043a\u0430\u043b\u044c\u043d\u0430\u044f \u0431\u0438\u0431\u043b\u0438\u043e\u0442\u0435\u043a\u0430 MP3, M4A, FLAC \u0438 PCM WAV. \u041d\u0435 \u0442\u0440\u0435\u0431\u0443\u0435\u0442 \u0438\u043d\u0442\u0435\u0440\u043d\u0435\u0442\u0430 \u0434\u043b\u044f \u0432\u043e\u0441\u043f\u0440\u043e\u0438\u0437\u0432\u0435\u0434\u0435\u043d\u0438\u044f.\n\n\u0423\u0441\u0442\u0430\u043d\u043e\u0432\u043a\u0430\n\n1. \u041e\u0442\u043a\u0440\u044b\u0442\u044c MGU Store \u043d\u0430 \u0441\u0442\u043e\u044f\u043d\u043a\u0435. \u0414\u043b\u044f \u043f\u0443\u0431\u043b\u0438\u0447\u043d\u043e\u0433\u043e \u0438\u0441\u0442\u043e\u0447\u043d\u0438\u043a\u0430 \u0432\u0445\u043e\u0434 \u0432 GitHub \u043d\u0435 \u043d\u0443\u0436\u0435\u043d.\n2. \u0414\u043e\u0431\u0430\u0432\u0438\u0442\u044c \u0438\u0441\u0442\u043e\u0447\u043d\u0438\u043a lamer80/mgu-id7-local-music \u0438 \u0432\u044b\u0431\u0440\u0430\u0442\u044c Branch \u2192 main, \u043d\u0435 Releases.\n3. \u041e\u0442\u043a\u0440\u044b\u0442\u044c \u043a\u0430\u0440\u0442\u043e\u0447\u043a\u0443 \u00ab\u041c\u0443\u0437\u044b\u043a\u0430 \u043e\u0444\u043b\u0430\u0439\u043d\u00bb \u0438 \u0432\u044b\u0431\u0440\u0430\u0442\u044c Install. \u0415\u0441\u043b\u0438 \u0443\u0436\u0435 \u0441\u0442\u043e\u0438\u0442 \u0432\u0435\u0440\u0441\u0438\u044f \u0441 USB, \u0441\u043d\u0430\u0447\u0430\u043b\u0430 \u043f\u0440\u043e\u0432\u0435\u0440\u0438\u0442\u044c, \u043a\u0430\u043a\u0443\u044e \u0432\u0435\u0440\u0441\u0438\u044e \u0438 \u0434\u0435\u0439\u0441\u0442\u0432\u0438\u0435 \u043f\u0440\u0435\u0434\u043b\u0430\u0433\u0430\u0435\u0442 Store.\n\n\u0417\u0434\u0435\u0441\u044c \u043d\u0435\u0442 BMW SDK, \u043f\u0440\u043e\u0448\u0438\u0432\u043a\u0438, \u043a\u043b\u044e\u0447\u0435\u0439 \u0438\u043b\u0438 \u0434\u0430\u043d\u043d\u044b\u0445 \u0430\u0432\u0442\u043e\u043c\u043e\u0431\u0438\u043b\u044f. MGU Store \u0441\u043e\u0431\u0438\u0440\u0430\u0435\u0442 \u043f\u0430\u043a\u0435\u0442 \u043d\u0430 \u0441\u0430\u043c\u043e\u043c MGU, \u0438\u0441\u043f\u043e\u043b\u044c\u0437\u0443\u044f Python \u0438 SDK \u0441 \u0433\u043e\u043b\u043e\u0432\u043d\u043e\u0433\u043e \u0431\u043b\u043e\u043a\u0430. \u0411\u0438\u0431\u043b\u0438\u043e\u0442\u0435\u043a\u0430 \u0438 \u0442\u0435\u0441\u0442\u043e\u0432\u043e\u0435 \u0432\u043e\u0441\u043f\u0440\u043e\u0438\u0437\u0432\u0435\u0434\u0435\u043d\u0438\u0435 \u043f\u0440\u043e\u0432\u0435\u0440\u0435\u043d\u044b \u043b\u043e\u043a\u0430\u043b\u044c\u043d\u043e \u0441 \u0438\u043c\u0438\u0442\u0430\u0446\u0438\u0435\u0439 \u0430\u0443\u0434\u0438\u043e\u0443\u0441\u0442\u0440\u043e\u0439\u0441\u0442\u0432\u0430. \u0418\u043c\u043f\u043e\u0440\u0442, \u043f\u043e\u0438\u0441\u043a \u0438 \u043f\u043e\u0434\u0442\u0432\u0435\u0440\u0436\u0434\u0451\u043d\u043d\u043e\u0435 \u0443\u0434\u0430\u043b\u0435\u043d\u0438\u0435 \u043d\u0435 \u0442\u0440\u0435\u0431\u0443\u044e\u0442 \u0441\u0438\u0433\u043d\u0430\u043b\u0430 P/\u0441\u043a\u043e\u0440\u043e\u0441\u0442\u0438. \u0423\u0434\u0430\u043b\u044f\u0435\u0442\u0441\u044f \u0442\u043e\u043b\u044c\u043a\u043e \u043a\u043e\u043f\u0438\u044f \u0432\u043e \u0432\u043d\u0443\u0442\u0440\u0435\u043d\u043d\u0435\u0439 \u043f\u0430\u043c\u044f\u0442\u0438, USB-\u043e\u0440\u0438\u0433\u0438\u043d\u0430\u043b \u043d\u0435 \u0437\u0430\u0442\u0440\u0430\u0433\u0438\u0432\u0430\u0435\u0442\u0441\u044f. \u0428\u0442\u0430\u0442\u043d\u044b\u0435 \u043e\u0433\u0440\u0430\u043d\u0438\u0447\u0435\u043d\u0438\u044f iDrive \u043d\u0435 \u0438\u0437\u043c\u0435\u043d\u044f\u044e\u0442\u0441\u044f. \u0412 \u0434\u0432\u0438\u0436\u0435\u043d\u0438\u0438 \u0438\u0441\u043a\u0430\u0442\u044c \u0438 \u0432\u0432\u043e\u0434\u0438\u0442\u044c \u0442\u0435\u043a\u0441\u0442 \u043c\u043e\u0436\u0435\u0442 \u0442\u043e\u043b\u044c\u043a\u043e \u043f\u0430\u0441\u0441\u0430\u0436\u0438\u0440. \u041d\u0430 MGU \u043f\u043e\u0434\u0442\u0432\u0435\u0440\u0436\u0434\u0435\u043d\u044b \u0438\u043c\u043f\u043e\u0440\u0442 \u0438 \u0432\u043e\u0441\u043f\u0440\u043e\u0438\u0437\u0432\u0435\u0434\u0435\u043d\u0438\u0435 \u0442\u0435\u0441\u0442\u043e\u0432\u043e\u0433\u043e MP3 \u0432 0.2.2. PCM WAV \u043a\u043e\u043f\u0438\u0440\u0443\u0435\u0442\u0441\u044f \u0431\u0435\u0437 \u043f\u0435\u0440\u0435\u043a\u043e\u0434\u0438\u0440\u043e\u0432\u0430\u043d\u0438\u044f, \u0434\u043e 96 \u041c\u0438\u0411 \u043d\u0430 \u0444\u0430\u0439\u043b. \u041f\u0440\u043e\u0432\u0435\u0440\u043a\u0430 WAV \u043d\u0430 MGU \u0435\u0449\u0451 \u0432\u043f\u0435\u0440\u0435\u0434\u0438: \u043d\u0430\u0447\u043d\u0438\u0442\u0435 \u0441\u043e \u0441\u0442\u0435\u0440\u0435\u043e PCM 16 \u0431\u0438\u0442 / 44,1 \u043a\u0413\u0446. \u041f\u0440\u0438 \u043f\u0440\u043e\u0431\u043b\u0435\u043c\u0435 \u043f\u0440\u0438\u0448\u043b\u0438\u0442\u0435 \u043a\u043e\u0434 \u0438\u0437 \u0432\u043a\u043b\u0430\u0434\u043a\u0438 USB.\n\n\u0418\u0441\u0445\u043e\u0434\u043d\u0438\u043a\u0438 \u0438 \u043b\u0438\u0446\u0435\u043d\u0437\u0438\u0438 \u0437\u0430\u0432\u0438\u0441\u0438\u043c\u043e\u0441\u0442\u0435\u0439 \u043b\u0435\u0436\u0430\u0442 \u0432\u043d\u0443\u0442\u0440\u0438 local-music-source-0.2.4.zip.",
+   "components": [
+    {
+     "id": "local_music",
+     "kind": "app",
+     "title": ""
+    }
+   ]
+  },
+  {
    "repo": "nunovelasco-creator/M_eDRIVE",
    "desc": "Advanced battery and electric drive monitoring for BMW MGU iDrive 7.",
    "stars": 0,
    "licence": "MIT",
-   "pushed": "2026-12-16",
+   "pushed": "2026-12-17",
    "created": "2026-12-16",
    "new": true,
    "declined": "",
    "fork": false,
    "query": "\"idrive 7\"",
-   "readme": "Medrive\n\nMeDRIVE \u2014 adapta\u00e7\u00e3o do projeto original\n\nOrigem: cauliflowermossgrape/idrive7-apps \u00b7 base aceite f4390c44b0ef\n\nAltera\u00e7\u00f5es espec\u00edficas da nossa aplica\u00e7\u00e3o: Nome e \u00edcone pr\u00f3prios e offsets configur\u00e1veis de SOC/SOH em pontos percentuais, apenas na visualiza\u00e7\u00e3o. As leituras reais e os c\u00e1lculos originais n\u00e3o s\u00e3o alterados.\n\nInstala\u00e7\u00e3o da vers\u00e3o M: MSTORE. N\u00e3o instalar simultaneamente a vers\u00e3o original com o mesmo ID.\n\nDescri\u00e7\u00e3o e imagens do autor original\n\n> As imagens e instru\u00e7\u00f5es originais documentam o upstream; n\u00e3o s\u00e3o garantia de que o layout M ou a valida\u00e7\u00e3o f\u00edsica sejam id\u00eanticos.\n\n\u2022 eDrive \u2014 For plug-in hybrids / EVs: real electric range that adapts to how your car is driven: the charge above the point where the engine starts, divided by what the car uses per km for driving (learned from electric-only driving, last ~60 km) plus what climate control and the on-board electrics draw per hour (heating when cold, A/C when hot, learned per outside-temperature band while standing or creeping with the engine off). Driving is learned per speed band (under 35, 35-60, 60-85, 85-110, over 110 km/h) and the range uses your current pace, so motorway driving shows less range than town. The climate's draw is also learned while driving (what it uses above the same speed with the climate off), seat and steering-wheel heating are counted from their levels, and an Energy page shows use per speed band, where the power goes now (driving, climate, seats, wheel, on-board, with the km each\u2026",
+   "readme": "Medrive\n\nMSTORE distribution\n\nStatus checked on 2026-12-17: Version 2.11.28 is present in the central catalog (ID edrive).\n\nCurrent catalog \u00b7 Sync status \u00b7 Integration policy\n\nThe live catalog takes precedence over this dated snapshot. Catalog inclusion does not establish physical MGU validation.\n\nMeDRIVE \u2014 adaptation of the original project\n\nUpstream: cauliflowermossgrape/idrive7-apps \u00b7 accepted baseline f4390c44b0ef\n\nM-specific changes: Custom name and icon, plus configurable display-only SOC/SOH offsets in percentage points. Raw readings and original calculations remain unchanged.\n\nInstalling the M edition: MSTORE. Do not install the original edition with the same ID at the same time.\n\nOriginal description and screenshots\n\n> Original screenshots and instructions describe the upstream project; they do not establish identical M layouts or physical validation.\n\n\u2022 eDrive \u2014 For plug-in hybrids / EVs: real electric range that adapts to how your car is driven: the charge above the point where the engine starts, divided by what the car uses per km for driving (learned from electric-only driving, last ~60 km) plus what climate control and the on-board electrics draw per hour (heating when cold, A/C when hot, learned per outside-temperature band while standing or creeping with the engine off). Driving is learned per speed band (under 35, 35-60, 60-85, 85-110, over 110 km/h) and the range uses your current pace, so motorway driving shows less range than town. The climate's draw is al\u2026",
+   "components": []
+  },
+  {
+   "repo": "nunovelasco-creator/M_Service",
+   "desc": "BMW MGU Service & Maintenance \u2014 M_STORE Edition",
+   "stars": 0,
+   "licence": "MIT",
+   "pushed": "2026-12-17",
+   "created": "2026-12-17",
+   "new": true,
+   "declined": "",
+   "fork": false,
+   "query": "mgu-store",
+   "readme": "MService\n\nMSTORE distribution\n\nStatus checked on 2026-12-17: Version 1.7.11 is present in the central catalog (ID service). Read-only CBS information; it does not reset service counters.\n\nCurrent catalog \u00b7 Sync status \u00b7 Integration policy\n\nThe live catalog takes precedence over this dated snapshot. Catalog inclusion does not establish physical MGU validation.\n\nMService \u2014 adaptation of the original project\n\nUpstream: cauliflowermossgrape/idrive7-apps \u00b7 accepted baseline 24afb6465027\n\nM-specific changes: Custom name and icon. Transparent margin for native focus; original layout, logic and functions preserved.\n\nInstalling the M edition: MSTORE. Do not install the original edition with the same ID at the same time.\n\nOriginal description and screenshots\n\n> Original screenshots and instructions describe the upstream project; they do not establish identical M layouts or physical validation.\n\n\u2022 Service \u2014 The car's service requirements (BMW Condition Based Service) as the iDrive's own Vehicle status > Service requirements shows them: engine oil, brakes, brake fluid, vehicle check, inspection and the rest, each with the distance and date the car gives (in its own language and units; a language the app's fonts have no glyphs for, such as Korean, shows the item's English name and the date's numbers instead of a \"?\" per character), coloured green / yellow / red, a summary of the next service, and the item's service hint text as details. Read from the instrument cluster (KombiInterface2).\u2026",
    "components": []
   },
   {
@@ -908,9 +1024,9 @@
   {
    "repo": "cauliflowermossgrape/idrive7-apps",
    "desc": "Custom apps for the BMW iDrive 7 head unit (shift lights, virtual dyno, brake and drag timers, G-meter, fault scanner) plus an SDK to build and install your own",
-   "stars": 896,
+   "stars": 895,
    "licence": "MIT",
-   "pushed": "2026-12-16",
+   "pushed": "2026-12-17",
    "created": "2026-10-21",
    "new": false,
    "declined": "",
@@ -933,7 +1049,7 @@
   {
    "repo": "st1ng/nbtevo-carplay-advanced",
    "desc": "CarPlay Advanced Settings for the BMW / MINI NBT Evo head unit: full-screen CarPlay, iDrive knob and touchpad, turn-by-turn in the cluster and HUD",
-   "stars": 257,
+   "stars": 263,
    "licence": "NOASSERTION",
    "pushed": "2026-12-16",
    "created": "2026-11-13",
@@ -949,7 +1065,7 @@
    "desc": "MGU Apps Store: Modular Desktop Application Manager with Integrated Package Catalog",
    "stars": 172,
    "licence": "MIT",
-   "pushed": "2026-12-16",
+   "pushed": "2026-12-17",
    "created": "2026-11-26",
    "new": false,
    "declined": "",
@@ -959,9 +1075,23 @@
    "components": []
   },
   {
+   "repo": "Jiraiya43/EntryNav2-Android-Auto",
+   "desc": "Android Auto, wireless or over USB, for BMW iDrive on the EntryNav2 (EntryEvo) head unit",
+   "stars": 167,
+   "licence": "NOASSERTION",
+   "pushed": "2026-12-17",
+   "created": "2026-11-10",
+   "new": false,
+   "declined": "",
+   "fork": false,
+   "query": "entrynav",
+   "readme": "EntryNav2 (EntryEvo) Android Auto\n\nAndroid Auto in BMW iDrive on the EntryNav2 head unit, wireless or over USB.\nNo dongle, no BMW file replaced, and updates from a USB stick.\n\nQuick start \u00b7 Compatible cars \u00b7 Installation guide \u00b7\nFAQ \u00b7 Changelog\n\n> [!WARNING]\n> This is experimental software that writes to your car's head unit. It is developed on one car; owners of about\n> twenty others report what they saw (list), and nothing guarantees that it works on\n> yours. Read Status and the disclaimer first. It is not affiliated with BMW or\n> Google.\n\nFeatures\n\n\ud83d\udcf6 Wireless or USB\nThe phone pairs over Bluetooth, then joins the car's own Wi-Fi, the one CarPlay uses. Phones without wireless Android\nAuto use a USB cable (experimental, off by default): a box in the menu picks the cable or wireless, nothing is\nguessed. Setup and limits.\n\n\ud83c\udf9b\ufe0f The car's own controls\niDrive controller, hard keys, touch screen and steering wheel buttons. NAV, MAP, MEDIA and COM open Android Auto's\napps. The car's microphone serves the Assistant, which starts from Android Auto's microphone button or, with Android\nAuto on screen, from a short press of the steering wheel's voice button, as Siri does on CarPlay (iDrive software\nlater than 201811150004).\n\n\ud83e\udded Guidance in the cluster and head-up display\nArrow, distance, street name and roundabout exit on G-series cars; F-series cars are being tried\n(compatibility). The car's GPS is sent to the phone, with\na fallback to the phone's own.\n\n\ud83d\udd04 Updates from a USB stick\nAfter th\u2026",
+   "components": []
+  },
+  {
    "repo": "oguzkarcan/EntryNav2-CarPlay",
    "desc": "Apple CarPlay, over USB or wireless, for BMW and MINI iDrive on the EntryNav2 (EntryEvo) head unit",
-   "stars": 82,
+   "stars": 86,
    "licence": "GPL-3.0",
    "pushed": "2026-12-17",
    "created": "2026-11-13",
@@ -975,7 +1105,7 @@
   {
    "repo": "NBTFoundry/manager",
    "desc": "NBT Manager: installs, updates and runs applications on BMW NBT Evo head units from the iDrive menu",
-   "stars": 36,
+   "stars": 38,
    "licence": "MPL-2.0",
    "pushed": "2026-12-16",
    "created": "2026-11-19",
@@ -984,6 +1114,20 @@
    "fork": false,
    "query": "\"nbt evo\"",
    "readme": "NBT Manager\n\n> Warning: installing or modifying this software can brick your head unit. Recovery may require professional service or replacement, at your expense. Provided AS IS; use at your own risk, subject to applicable law. Read the risk and liability disclaimer.\n\nYour own applications on the iDrive screen.\nSent from your phone, approved on the car, rolled back if they fail.\n\nalt=\"An update arrives from a phone; the driver reviews it on the car, installs it, and the health check passes\">\n\nThe application runtime for BMW head units. It runs signed third-party\napplications on the car's own screen, launched from the iDrive menu, and gives\nthem the iDrive controller, USB gamepads, the car's audio, car data and the\nnetwork through a versioned bridge. It supervises them, starts them with the\ncar, and rolls an update back when the new version fails. Applications are\nwritten with the SDK and added from a\npaired phone or the desktop installer; every install is confirmed by the driver\non the car.\n\nSupported head units: BMW NBT Evo (iDrive 6, QNX 6.5 on ARMv7). Support for\nthe earlier NBT may come later.\n\nPart of NBTFoundry:\nmobile-app (phone app) \u00b7\ninstaller (desktop installer) \u00b7\nsdk (application SDK) \u00b7\nnf-doom (example application)\n\nNot affiliated with or endorsed by BMW AG or BlackBerry Limited. BMW, iDrive and\nNBT are trademarks of BMW AG; QNX is a trademark of BlackBerry Limited.\n\nWhat it does\n\n\u2022 Applications on the car's screen. An \"App Manager\" entry in iDrive opens\nthe manag\u2026",
+   "components": []
+  },
+  {
+   "repo": "LeongKY/HUD-Plus",
+   "desc": "Enhance your BMW factory Head-Up Display. Designed for BMW vehicles equipped with NBT Evo ID6 and factory HUD.",
+   "stars": 33,
+   "licence": "NOASSERTION",
+   "pushed": "2026-12-16",
+   "created": "2026-12-10",
+   "new": false,
+   "declined": "",
+   "fork": false,
+   "query": "\"nbt evo\"",
+   "readme": "HUD Plus\n\nRev band and Minimal styles for the factory BMW windshield HUD on NBT Evo ID6.\n\nDownload HUD Plus v1.0.7 for Windows \u00b7 Includes both prebuilt HUD profiles and the Windows installer.\n\nInstall \u00b7 Update or remove \u00b7 Compatibility \u00b7 Build from source \u00b7 Diagnostics \u00b7 Credits \u00b7 Changelog \u00b7 Disclaimer\n\nInstall\n\n> Disclaimer. Use HUD Plus at your own risk. Install, configure, update, and test it only while parked. HUD Plus comes without warranty. To the extent permitted by law, contributors are not liable for vehicle or software damage. Full disclaimer\n\nYou\u2019ll need a BMW with NBT Evo ID6 and a factory windshield HUD, a Windows PC with the OpenSSH Client, an ENET cable, and the head unit\u2019s SSH password. Check the tested cars before starting. Compatibility list\n\n1. Prepare the installer. Extract the entire prebuilt ZIP. It includes both profiles. If you\u2019re using a source checkout, build both profiles first.\n2. Connect to the car. Park, switch iDrive on, and connect the Windows PC to the car with the ENET cable.\n3. Run the installer. Double-click Install-HudPlus.cmd in the extracted folder. In a source checkout, open the scripts folder to find it. In v1.0.7, enter the head unit\u2019s SSH password in the installer window and click Install. Progress and the selected HUD profile appear in the window, followed by a Done dialog. Automatic selection uses F30 if the installer can\u2019t identify the profile. Universal installer\n4. Enable HUD Plus after iDrive restarts. The installer requests a\u2026",
    "components": []
   },
   {
@@ -1034,20 +1178,6 @@
    "status": "observar"
   },
   {
-   "repo": "LeongKY/HUD-Plus",
-   "desc": "Enhance your BMW factory Head-Up Display. Designed for BMW vehicles equipped with NBT Evo ID6 and factory HUD.",
-   "stars": 28,
-   "licence": "NOASSERTION",
-   "pushed": "2026-12-16",
-   "created": "2026-12-10",
-   "new": false,
-   "declined": "",
-   "fork": false,
-   "query": "\"nbt evo\"",
-   "readme": "HUD Plus\n\nRev band and Minimal styles for the factory BMW windshield HUD on NBT Evo ID6.\n\nDownload HUD Plus v1.0.7 for Windows \u00b7 Includes both prebuilt HUD profiles and the Windows installer.\n\nInstall \u00b7 Update or remove \u00b7 Compatibility \u00b7 Build from source \u00b7 Diagnostics \u00b7 Credits \u00b7 Changelog \u00b7 Disclaimer\n\nInstall\n\n> Disclaimer. Use HUD Plus at your own risk. Install, configure, update, and test it only while parked. HUD Plus comes without warranty. To the extent permitted by law, contributors are not liable for vehicle or software damage. Full disclaimer\n\nYou\u2019ll need a BMW with NBT Evo ID6 and a factory windshield HUD, a Windows PC with the OpenSSH Client, an ENET cable, and the head unit\u2019s SSH password. Check the tested cars before starting. Compatibility list\n\n1. Prepare the installer. Extract the entire prebuilt ZIP. It includes both profiles. If you\u2019re using a source checkout, build both profiles first.\n2. Connect to the car. Park, switch iDrive on, and connect the Windows PC to the car with the ENET cable.\n3. Run the installer. Double-click Install-HudPlus.cmd in the extracted folder. In a source checkout, open the scripts folder to find it. In v1.0.7, enter the head unit\u2019s SSH password in the installer window and click Install. Progress and the selected HUD profile appear in the window, followed by a Done dialog. Automatic selection uses F30 if the installer can\u2019t identify the profile. Universal installer\n4. Enable HUD Plus after iDrive restarts. The installer requests a\u2026",
-   "components": []
-  },
-  {
    "repo": "cerary/mini-entrynav2-carplay-hud",
    "desc": "CarPlay iAP2 Route Guidance to BMW/MINI EntryNav2 optical MOST HUD (FBlock 0x82/0x00)",
    "stars": 27,
@@ -1066,7 +1196,7 @@
    "desc": "",
    "stars": 18,
    "licence": "GPL-3.0",
-   "pushed": "2026-12-16",
+   "pushed": "2026-12-17",
    "created": "2026-11-16",
    "new": false,
    "declined": "",
@@ -1076,6 +1206,20 @@
    "components": [],
    "pt": "Cluster+ (app cluster_metrics): um painel/HUD \"Stock+\" que mant\u00e9m os mostradores, o mapa e os avisos da BMW e encaixa m\u00e9tricas extras nos espa\u00e7os livres, usando o cluster-render do Robert (transparente sobre o original). Licen\u00e7a GPL-3.0. Testado num G30 530e. POR\u00c9M o build dele \u00e9 um subm\u00f3dulo git (um fork do idrive7-apps): nosso carregador baixa o repo como tarball e n\u00e3o traz subm\u00f3dulo, ent\u00e3o hoje o app seria pulado. Para incluir, teria que buildar com o nosso kit idrive7-apps embutido e testar no carro (ele configura um slot do cluster-render).",
    "status": "observar"
+  },
+  {
+   "repo": "nivanikov/EntryNav2-CarPlay-Cluster",
+   "desc": "CarPlay turn-by-turn maneuver arrows on the BMW EntryNav2 instrument cluster (DKOMBI2), live from the iPhone",
+   "stars": 12,
+   "licence": "NOASSERTION",
+   "pushed": "2026-12-17",
+   "created": "2026-11-19",
+   "new": false,
+   "declined": "",
+   "fork": false,
+   "query": "entrynav",
+   "readme": "EntryNav2 CarPlay Cluster\n\nTurn-by-turn maneuver arrows from Apple CarPlay on the instrument cluster of a BMW with the EntryNav2\n(EntryEvo, Cinemo) head unit \u2014 where the stock software shows nothing from CarPlay between the dials.\n\nWhen you navigate with an iPhone over CarPlay (Apple Maps, Google Maps, Waze\u2026), the next-maneuver arrow, the distance\nto it and the street name appear on the cluster (DKOMBI2), live from the phone \u2014 the slot normally reserved for the\ncar's built-in navigation.\n\n> Status: working on a BMW G21 (B47) with EntryNav2 + DKOMBI2 and no head-up display. Direction + distance + street,\n> the \"then\u2026\" arrow and lane guidance are live from the phone and persist across reboots; an iDrive page under\n> My Vehicle switches the features on and off.\n\nA roundabout maneuver \u2014 \"\u0421\u044a\u0435\u0437\u0434 2 - \u0426\u0435\u043d\u0442\u0440\u0430\u043b\u044c\u043d\u044b\u0439 \u0431\u0443\u043b.\" at 150 m \u2014 on the instrument cluster, driven live from the\niPhone, with the CarPlay map on the centre screen.\n\n\"Follow the route\" 10 m, then a right turn: the secondary (\"then\u2026\") arrow on the left of the maneuver box.\n\nHow it works\n\nThree parts:\n\n1. rgd shim (rgd/, this repo) \u2014 an LDPRELOAD library injected into the head unit's stock CARPLAY process\n(Cinemo iAP2 stack). It (a) declares an iAP2 Route Guidance Display component so the phone starts sending\nguidance, (b) subscribes to route-guidance updates, (c) parses the iAP2 0x52xx messages\n(Start / Update / Maneuver / Lanes), and (d) emits a tiny UDP datagram to the forwarder. It is defensive: a bounded\ncrash-counter s\u2026",
+   "components": []
   },
   {
    "repo": "cerary/MINI-EntryNav2-JCW-Gauge",
@@ -1289,7 +1433,7 @@
   {
    "repo": "patryklars6/BMW-Motor-Sound-MGU-App",
    "desc": "BMW Motor Sound App f\u00fcr BMW MGU Store / iDrive 7",
-   "stars": 6,
+   "stars": 7,
    "licence": "none",
    "pushed": "2026-12-16",
    "created": "2026-11-15",
@@ -1308,6 +1452,31 @@
      "id": "luxo-motor-audio",
      "kind": "tool",
      "title": ""
+    }
+   ]
+  },
+  {
+   "repo": "Hyperionism/idrive7-cockpit-plus-test",
+   "desc": "test",
+   "stars": 6,
+   "licence": "GPL-3.0",
+   "pushed": "2026-12-16",
+   "created": "2026-11-28",
+   "new": false,
+   "declined": "",
+   "fork": false,
+   "query": "idrive7",
+   "readme": "Cockpit+ for BMW iDrive 7 (id7cockpitplus)\n\nBMW iDrive 7 (MGU / KOMBI4 \u6db2\u6676\u4eea\u8868 + HUD \u62ac\u5934\u663e\u793a) \u5168\u5c4f\u5bfc\u822a\u4e0e\u6570\u5b57\u9a7e\u9a76\u8231\u5957\u4ef6\n\u7b80\u4f53\u4e2d\u6587 | English\n\n\u7b80\u4f53\u4e2d\u6587\n\n> [!NOTE]\n> \u5b9e\u8f66\u9a8c\u8bc1\u72b6\u6001\uff08v0.9.41\uff09\uff1a\u5168\u5c4f\u900f\u660e\u5ea6\u7fbd\u5316\u5730\u56fe\u6295\u5c4f\u3001\u4e2d\u592e\u5c0f\u5730\u56fe\uff08\u539f\u5382 0x100 + \u81ea\u7ed8\u53f3\u4fa7 BC \u5361\u7247\uff09\u3001\u539f\u5382\u653e\u5927\u5730\u56fe\u6a21\u5f0f\u3001GPU \u6781\u901f\u91cd\u7ed8\u8f66\u901f\u8868\uff08\u542b\u8fd0\u52a8\u98ce\u683c\u4e0e\u8868\u663e\u6821\u51c6\uff09\u3001\u786c\u4ef6\u7ea7\u7cbe\u51c6 BC \u6309\u952e\u5207\u6362\uff080x40 \u4f4d\u9501\u5b9a\uff0c\u514d\u75ab\u95ea\u8fdc\u5149/\u8f6c\u5411\u706f\u8bef\u5207\uff09\u3001\u81ea\u52a8\u8f66\u578b/\u9632\u9ed1\u6846\u9002\u914d\u3001BDC \u4f11\u7720\u4fdd\u62a4\u4ee5\u53ca\u7b80\u7e41\u82f1\u4e09\u8bed\u83dc\u5355\u5747\u5df2\u5728 BMW iDrive 7\uff08MGU + KOMBI4 + CarPlay\uff09 \u5b9e\u8f66\u9a8c\u8bc1\u901a\u8fc7\uff1bv0.9.41 \u9488\u5bf9 MGU \u8f66\u673a\u8d44\u6e90\u505a\u4e86\u5168\u94fe\u8def\u6df1\u5ea6\u4f18\u5316\uff08\u6d88\u9664\u70ed\u8def\u5f84\u540c\u6b65\u8bfb\u76d8\u4e0e 20Hz \u5168\u91cf\u5237\u65b0\u3001\u5f02\u6b65\u9884\u70ed\u4e2d\u6587\u5b57\u5e93\u4e0e LRU \u7f13\u5b58\u3001\u5a92\u4f53\u8dd1\u9a6c\u706f\u5c40\u90e8\u91cd\u7ed8\u3001C++ \u89c6\u89c9\u4f11\u7720\u96f6\u5e27\u7f13\u5b58\u4e0e\u5355\u8c03\u65f6\u949f\u4fdd\u62a4\u3001\u9632\u65ad\u7535\u539f\u5b50\u5199\u76d8\u4e0e\u70ed\u70b9\u6807\u5b9a\u52a8\u6001\u9632\u706b\u5899\u9002\u914d\uff09\u3002\u5728\u8f66\u673a\u5b89\u88c5\u6216\u8c03\u8bd5\u524d\u8bf7\u505a\u597d\u914d\u7f6e\u5907\u4efd\uff0c\u5207\u52ff\u5378\u8f7d mgu-store \u4e0e mgu-deploy \u7b49\u57fa\u7840\u7ec4\u4ef6\u3002\n\nCockpit+ \u662f\u4e00\u5957\u5b8c\u5168\u5f00\u6e90\u3001\u53ea\u8bfb UDS \u91c7\u96c6\u7684 BMW iDrive 7 \u5ea7\u8231\u589e\u5f3a\u5957\u4ef6\u3002\u5728\u8f66\u673a MGU Store \u4e2d\u6dfb\u52a0\u5355\u4e00\u5f00\u6e90\u8f6f\u4ef6\u6e90 Hyperionism/idrive7-cockpit-plus\uff0c\u5373\u53ef\u4e00\u7ad9\u5f0f\u5b89\u88c5 1632px FullView CarPlay / Android Auto \u6295\u5c4f\u7ec4\u4ef6\u4e0e\u539f\u751f\u7b80\u4f53\u4e2d\u6587\uff08zh-CN\uff09/ \u7e41\u4f53\u4e2d\u6587\uff08zh-TW\uff09/ \u82f1\u6587\u754c\u9762\u3002\n\n\u6838\u5fc3\u529f\u80fd\u4e00\u89c8\n\n\u2022 \u4e09\u79cd\u7cbe\u7b80\u4eea\u8868\u5730\u56fe\u6a21\u5f0f\uff08\u7531\u5355\u4e00\u5730\u56fe\u6a21\u5f0f\u9009\u9879\u76f4\u63a5\u63a7\u5236\uff0c\u79fb\u9664\u5197\u4f59\u53e0\u52a0\u8303\u56f4\u5f00\u5173\uff09\uff1a\n1. \u5168\u5c4f\u5730\u56fe (fullviewdials\uff0c\u9ed8\u8ba4)\uff1a\u91c7\u7528 cluster-render 2.9.12 \u539f\u751f\u89c6\u9891\u7740\u8272\u5668\u900f\u660e\u5ea6\u7fbd\u5316\uff08SDF Alpha-Feather\uff09\uff0c\u4ee5\u900f\u660e\u5ea6\u6e10\u53d8\u4e3a\u4e3b\u3001\u9ed1\u8272\u906e\u7f69\u4e3a\u8f85\uff0c\u4e0e KOMBI4 \u539f\u751f\u8868\u5708\u523b\u5ea6\u81ea\u7136\u878d\u5408\uff0c\u5e95\u90e8\u5e73\u6ed1\u6536\u655b\u9002\u5ea6\u907f\u8ba9\u539f\u8f66\u5e95\u680f\uff1b\u652f\u6301\u6807\u51c6\u6863\u4f4d\u53ca 28..160 px \u81ea\u5b9a\u4e49\u8fb9\u7f18\u7fbd\u5316\u5bbd\u5ea6\uff1b\u81ea\u52a8\u542f\u7528 GPU \u6781\u901f\u91cd\u7ed8\u8f66\u901f\u3001\u53f3\u4fa7 BC \u5361\u7247\u3001\u8f6c\u5411\u5361\u3001ETA \u4e0e\u5916\u5708\u8f66\u51b5\u3002\n2. \u4e2d\u592e\u5c0f\u5730\u56fe (centerpanel)\uff1a\u56de\u843d\u5b9d\u9a6c\u539f\u751f 0x100 \u68af\u5f62\u5730\u56fe\u7a97\u53e3\u5e76\u4fdd\u7559\u539f\u8f66\u6570\u5b57\u8f66\u901f\uff0c\u5448\u73b0\u7eaf\u6b63\u539f\u5382\u89c2\u611f\uff0c\u540c\u65f6\u5728 0x203 \u8986\u76d6\u5c42\u5b8c\u6574\u4fdd\u7559\u53f3\u4fa7\u81ea\u7ed8 BC \u5361\u7247\u3001\u9876\u90e8\u8f6c\u5411\u5361\u3001\u5e95\u90e8 ETA \u4e0e\u5916\u5708\u8f66\u51b5\u3002\n3. \u539f\u5382\u5730\u56fe\u6a21\u5f0f (native)\uff1a\u5168\u7a0b\u91ca\u653e panel 0x203\uff0c100% \u56de\u5f52\u5b9d\u9a6c\u539f\u751f 0x100 \u5730\u56fe\u4e0e\u539f\u5382 0x200 \u53f3\u4fa7 BC \u5361\u7247\uff08waze-on-cluster 2.9.11 \u81ea\u52a8\u5bf9\u539f\u751f\u5c0f\u5730\u56fe\u505a\u9002\u5ea6\u653e\u5927\u88c1\u5207\uff0c\u9053\u8def\u66f4\u6e05\u6670\uff09\uff0c\u540c\u65f6 HUD\uff080x323\uff09\u7ee7\u7eed\u6b63\u5e38\u589e\u5f3a\u5de5\u4f5c\u3002\n\u2022 GPU \u6781\u901f\u91cd\u7ed8\u8f66\u901f\u8868\uff1a\n\u2022 \u63a5\u5165 cluster-render \u539f\u751f GPU \u6587\u672c\u5c42\uff084 \u5b57\u8282\u5bf9\u9f50 R8 \u5b57\u5f62\u56fe\u96c6\uff09+ statusCarSpeed2 \u4e8b\u4ef6\u76f4\u9a71\u5237\u65b0\uff0c\u52a8\u6001\u54cd\u5e94\u8ddf\u624b\u65e0\u62d6\u5f71\u3002\n\u2022 \u652f\u6301 \u8fd0\u52a8\u98ce\u683c\uff08\u4f18\u8bbe\u6807\u9898\u9ed1\uff09/ \u5b9d\u9a6c\u539f\u5382\u98ce\u683c \u4e24\u79cd\u5b57\u4f53\u30014 \u6863\u5b57\u53f7\u8c03\u8282\uff0c\u4ee5\u53ca\u53ef\u9009\u8868\u663e\u901f\u5ea6\u504f\u79fb\uff08\u539f\u5382\u6bd4\u4f8b\u6216\u624b\u52a8 \u00b1km/h \u5fae\u8c03\uff0c\u8f7b\u677e\u4e0e\u539f\u8f66\u8868\u663e\u5bf9\u9f50\uff09\u3002\n\u2022 \u53f3\u4fa7\u591a\u529f\u80fd BC \u5361\u7247\uff08\u6781\u7a33\u4e0d\u6389\u7ebf\uff09\uff1a\n\u2022 \u652f\u6301\u9ad8\u6e05\u4e13\u8f91\u5c01\u9762\u4e0e\u8fde\u7eed\u6b4c\u8bcd\u5a92\u4f53\u5361\u3001\u884c\u7a0b\u4e0e\u52a8\u529b\u603b\u6210\u3001\u56db\u8f6e\u80ce\u538b\u80ce\u6e29\u4e0e\u667a\u80fd\u9884\u8b66\u3001\u63d2\u6df7\u5145\u7535\u5b8c\u6210\u65f6\u95f4\u9884\u4f30\u3002\n\u2022 \u9501\u5b9a\u5de6\u62e8\u6746\u771f\u6b63 BC \u6309\u952e\u4f4d\uff080x40 / 64\uff09\uff0c100% \u5c4f\u853d\u95ea\u8fdc\u5149\u706f\uff080x04\uff09\u3001\u2026",
+   "components": [
+    {
+     "id": "cockpit-fullview",
+     "kind": "tool",
+     "title": "Cockpit+ FullView Companion"
+    },
+    {
+     "id": "id7_cockpit_plus",
+     "kind": "app",
+     "title": "Cockpit+"
     }
    ]
   },
@@ -1337,31 +1506,6 @@
    ]
   },
   {
-   "repo": "Hyperionism/idrive7-cockpit-plus-test",
-   "desc": "test",
-   "stars": 4,
-   "licence": "GPL-3.0",
-   "pushed": "2026-12-16",
-   "created": "2026-11-28",
-   "new": false,
-   "declined": "",
-   "fork": false,
-   "query": "idrive7",
-   "readme": "Cockpit+ for BMW iDrive 7 (id7cockpitplus)\n\nBMW iDrive 7 (MGU / KOMBI4 \u6db2\u6676\u4eea\u8868 + HUD \u62ac\u5934\u663e\u793a) \u5168\u5c4f\u5bfc\u822a\u4e0e\u6570\u5b57\u9a7e\u9a76\u8231\u5957\u4ef6\n\u7b80\u4f53\u4e2d\u6587 | English\n\n\u7b80\u4f53\u4e2d\u6587\n\n> [!NOTE]\n> \u5b9e\u8f66\u9a8c\u8bc1\u72b6\u6001\uff08v0.9.41\uff09\uff1a\u5168\u5c4f\u900f\u660e\u5ea6\u7fbd\u5316\u5730\u56fe\u6295\u5c4f\u3001\u4e2d\u592e\u5c0f\u5730\u56fe\uff08\u539f\u5382 0x100 + \u81ea\u7ed8\u53f3\u4fa7 BC \u5361\u7247\uff09\u3001\u539f\u5382\u653e\u5927\u5730\u56fe\u6a21\u5f0f\u3001GPU \u6781\u901f\u91cd\u7ed8\u8f66\u901f\u8868\uff08\u542b\u8fd0\u52a8\u98ce\u683c\u4e0e\u8868\u663e\u6821\u51c6\uff09\u3001\u786c\u4ef6\u7ea7\u7cbe\u51c6 BC \u6309\u952e\u5207\u6362\uff080x40 \u4f4d\u9501\u5b9a\uff0c\u514d\u75ab\u95ea\u8fdc\u5149/\u8f6c\u5411\u706f\u8bef\u5207\uff09\u3001\u81ea\u52a8\u8f66\u578b/\u9632\u9ed1\u6846\u9002\u914d\u3001BDC \u4f11\u7720\u4fdd\u62a4\u4ee5\u53ca\u7b80\u7e41\u82f1\u4e09\u8bed\u83dc\u5355\u5747\u5df2\u5728 BMW iDrive 7\uff08MGU + KOMBI4 + CarPlay\uff09 \u5b9e\u8f66\u9a8c\u8bc1\u901a\u8fc7\uff1bv0.9.41 \u9488\u5bf9 MGU \u8f66\u673a\u8d44\u6e90\u505a\u4e86\u5168\u94fe\u8def\u6df1\u5ea6\u4f18\u5316\uff08\u6d88\u9664\u70ed\u8def\u5f84\u540c\u6b65\u8bfb\u76d8\u4e0e 20Hz \u5168\u91cf\u5237\u65b0\u3001\u5f02\u6b65\u9884\u70ed\u4e2d\u6587\u5b57\u5e93\u4e0e LRU \u7f13\u5b58\u3001\u5a92\u4f53\u8dd1\u9a6c\u706f\u5c40\u90e8\u91cd\u7ed8\u3001C++ \u89c6\u89c9\u4f11\u7720\u96f6\u5e27\u7f13\u5b58\u4e0e\u5355\u8c03\u65f6\u949f\u4fdd\u62a4\u3001\u9632\u65ad\u7535\u539f\u5b50\u5199\u76d8\u4e0e\u70ed\u70b9\u6807\u5b9a\u52a8\u6001\u9632\u706b\u5899\u9002\u914d\uff09\u3002\u5728\u8f66\u673a\u5b89\u88c5\u6216\u8c03\u8bd5\u524d\u8bf7\u505a\u597d\u914d\u7f6e\u5907\u4efd\uff0c\u5207\u52ff\u5378\u8f7d mgu-store \u4e0e mgu-deploy \u7b49\u57fa\u7840\u7ec4\u4ef6\u3002\n\nCockpit+ \u662f\u4e00\u5957\u5b8c\u5168\u5f00\u6e90\u3001\u53ea\u8bfb UDS \u91c7\u96c6\u7684 BMW iDrive 7 \u5ea7\u8231\u589e\u5f3a\u5957\u4ef6\u3002\u5728\u8f66\u673a MGU Store \u4e2d\u6dfb\u52a0\u5355\u4e00\u5f00\u6e90\u8f6f\u4ef6\u6e90 Hyperionism/idrive7-cockpit-plus\uff0c\u5373\u53ef\u4e00\u7ad9\u5f0f\u5b89\u88c5 1632px FullView CarPlay / Android Auto \u6295\u5c4f\u7ec4\u4ef6\u4e0e\u539f\u751f\u7b80\u4f53\u4e2d\u6587\uff08zh-CN\uff09/ \u7e41\u4f53\u4e2d\u6587\uff08zh-TW\uff09/ \u82f1\u6587\u754c\u9762\u3002\n\n\u6838\u5fc3\u529f\u80fd\u4e00\u89c8\n\n\u2022 \u4e09\u79cd\u7cbe\u7b80\u4eea\u8868\u5730\u56fe\u6a21\u5f0f\uff08\u7531\u5355\u4e00\u5730\u56fe\u6a21\u5f0f\u9009\u9879\u76f4\u63a5\u63a7\u5236\uff0c\u79fb\u9664\u5197\u4f59\u53e0\u52a0\u8303\u56f4\u5f00\u5173\uff09\uff1a\n1. \u5168\u5c4f\u5730\u56fe (fullviewdials\uff0c\u9ed8\u8ba4)\uff1a\u91c7\u7528 cluster-render 2.9.12 \u539f\u751f\u89c6\u9891\u7740\u8272\u5668\u900f\u660e\u5ea6\u7fbd\u5316\uff08SDF Alpha-Feather\uff09\uff0c\u4ee5\u900f\u660e\u5ea6\u6e10\u53d8\u4e3a\u4e3b\u3001\u9ed1\u8272\u906e\u7f69\u4e3a\u8f85\uff0c\u4e0e KOMBI4 \u539f\u751f\u8868\u5708\u523b\u5ea6\u81ea\u7136\u878d\u5408\uff0c\u5e95\u90e8\u5e73\u6ed1\u6536\u655b\u9002\u5ea6\u907f\u8ba9\u539f\u8f66\u5e95\u680f\uff1b\u652f\u6301\u6807\u51c6\u6863\u4f4d\u53ca 28..160 px \u81ea\u5b9a\u4e49\u8fb9\u7f18\u7fbd\u5316\u5bbd\u5ea6\uff1b\u81ea\u52a8\u542f\u7528 GPU \u6781\u901f\u91cd\u7ed8\u8f66\u901f\u3001\u53f3\u4fa7 BC \u5361\u7247\u3001\u8f6c\u5411\u5361\u3001ETA \u4e0e\u5916\u5708\u8f66\u51b5\u3002\n2. \u4e2d\u592e\u5c0f\u5730\u56fe (centerpanel)\uff1a\u56de\u843d\u5b9d\u9a6c\u539f\u751f 0x100 \u68af\u5f62\u5730\u56fe\u7a97\u53e3\u5e76\u4fdd\u7559\u539f\u8f66\u6570\u5b57\u8f66\u901f\uff0c\u5448\u73b0\u7eaf\u6b63\u539f\u5382\u89c2\u611f\uff0c\u540c\u65f6\u5728 0x203 \u8986\u76d6\u5c42\u5b8c\u6574\u4fdd\u7559\u53f3\u4fa7\u81ea\u7ed8 BC \u5361\u7247\u3001\u9876\u90e8\u8f6c\u5411\u5361\u3001\u5e95\u90e8 ETA \u4e0e\u5916\u5708\u8f66\u51b5\u3002\n3. \u539f\u5382\u5730\u56fe\u6a21\u5f0f (native)\uff1a\u5168\u7a0b\u91ca\u653e panel 0x203\uff0c100% \u56de\u5f52\u5b9d\u9a6c\u539f\u751f 0x100 \u5730\u56fe\u4e0e\u539f\u5382 0x200 \u53f3\u4fa7 BC \u5361\u7247\uff08waze-on-cluster 2.9.11 \u81ea\u52a8\u5bf9\u539f\u751f\u5c0f\u5730\u56fe\u505a\u9002\u5ea6\u653e\u5927\u88c1\u5207\uff0c\u9053\u8def\u66f4\u6e05\u6670\uff09\uff0c\u540c\u65f6 HUD\uff080x323\uff09\u7ee7\u7eed\u6b63\u5e38\u589e\u5f3a\u5de5\u4f5c\u3002\n\u2022 GPU \u6781\u901f\u91cd\u7ed8\u8f66\u901f\u8868\uff1a\n\u2022 \u63a5\u5165 cluster-render \u539f\u751f GPU \u6587\u672c\u5c42\uff084 \u5b57\u8282\u5bf9\u9f50 R8 \u5b57\u5f62\u56fe\u96c6\uff09+ statusCarSpeed2 \u4e8b\u4ef6\u76f4\u9a71\u5237\u65b0\uff0c\u52a8\u6001\u54cd\u5e94\u8ddf\u624b\u65e0\u62d6\u5f71\u3002\n\u2022 \u652f\u6301 \u8fd0\u52a8\u98ce\u683c\uff08\u4f18\u8bbe\u6807\u9898\u9ed1\uff09/ \u5b9d\u9a6c\u539f\u5382\u98ce\u683c \u4e24\u79cd\u5b57\u4f53\u30014 \u6863\u5b57\u53f7\u8c03\u8282\uff0c\u4ee5\u53ca\u53ef\u9009\u8868\u663e\u901f\u5ea6\u504f\u79fb\uff08\u539f\u5382\u6bd4\u4f8b\u6216\u624b\u52a8 \u00b1km/h \u5fae\u8c03\uff0c\u8f7b\u677e\u4e0e\u539f\u8f66\u8868\u663e\u5bf9\u9f50\uff09\u3002\n\u2022 \u53f3\u4fa7\u591a\u529f\u80fd BC \u5361\u7247\uff08\u6781\u7a33\u4e0d\u6389\u7ebf\uff09\uff1a\n\u2022 \u652f\u6301\u9ad8\u6e05\u4e13\u8f91\u5c01\u9762\u4e0e\u8fde\u7eed\u6b4c\u8bcd\u5a92\u4f53\u5361\u3001\u884c\u7a0b\u4e0e\u52a8\u529b\u603b\u6210\u3001\u56db\u8f6e\u80ce\u538b\u80ce\u6e29\u4e0e\u667a\u80fd\u9884\u8b66\u3001\u63d2\u6df7\u5145\u7535\u5b8c\u6210\u65f6\u95f4\u9884\u4f30\u3002\n\u2022 \u9501\u5b9a\u5de6\u62e8\u6746\u771f\u6b63 BC \u6309\u952e\u4f4d\uff080x40 / 64\uff09\uff0c100% \u5c4f\u853d\u95ea\u8fdc\u5149\u706f\uff080x04\uff09\u3001\u2026",
-   "components": [
-    {
-     "id": "cockpit-fullview",
-     "kind": "tool",
-     "title": "Cockpit+ FullView Companion"
-    },
-    {
-     "id": "id7_cockpit_plus",
-     "kind": "app",
-     "title": "Cockpit+"
-    }
-   ]
-  },
-  {
    "repo": "chyiz/idrive7-hybrid-capture",
    "desc": "BMW iDrive 7 (MGU) PHEV Anticipatory Hybrid Drive (VEM) & ICE cut-in telemetry capture app",
    "stars": 3,
@@ -1380,7 +1524,7 @@
    "desc": "WIP: give your iPhone internet over wireless CarPlay when the car has none (BMW NBT EVO, iOS 27 Use For Internet). A Linux/OpenWrt box joins the car's CarPlay W",
    "stars": 3,
    "licence": "none",
-   "pushed": "2026-12-16",
+   "pushed": "2026-12-17",
    "created": "2026-11-15",
    "new": false,
    "declined": "",
@@ -1390,11 +1534,25 @@
    "components": []
   },
   {
+   "repo": "yuangr/carbridge",
+   "desc": "Android wireless CarPlay bridge & virtual display compositor (tested on BMW iDrive 8.5 / MGU)",
+   "stars": 3,
+   "licence": "GPL-3.0",
+   "pushed": "2026-12-17",
+   "created": "2026-12-14",
+   "new": false,
+   "declined": "",
+   "fork": false,
+   "query": "\"idrive 8\" mgu",
+   "readme": "CarBridge\n\n> \u26a0\ufe0f \u5b9e\u8f66\u9a8c\u8bc1\u8303\u56f4\u58f0\u660e\uff1a\u672c\u9879\u76ee\u76ee\u524d\u4ec5\u5728\u5b9d\u9a6c iDrive 8.5\uff08BMW MGU\uff09\u8f66\u673a\u4e0a\u5b8c\u6210\u5b9e\u8f66\u6d4b\u8bd5\u9a8c\u8bc1\u3002\u5176\u4ed6\u54c1\u724c\u65e0\u7ebf CarPlay \u8f66\u673a\uff08\u5965\u8fea\u3001\u5927\u4f17\u3001\u5954\u9a70\u3001\u51ef\u8fea\u62c9\u514b\u3001\u4e30\u7530\u3001\u672c\u7530\u3001\u6797\u80af/\u798f\u7279\u53ca\u901a\u7528\u540e\u88c5\u76d2\u5b50\u7b49\uff09\u73b0\u5df2\u63d0\u4f9b\u534f\u8bae\u7b56\u7565\u6846\u67b6\uff08\u6807\u6ce8\u300c\u793e\u533a\u9002\u914d\u300d\uff09\uff0c\u4f46\u5747\u672a\u7ecf\u5b9e\u8f66\u6d4b\u8bd5\u9a8c\u8bc1\uff0c\u8fde\u63a5\u517c\u5bb9\u6027\u4e0e\u663e\u793a\u3001\u97f3\u9891\u8868\u73b0\u53ef\u80fd\u5b58\u5728\u5dee\u5f02\uff0c\u6b22\u8fce\u63d0\u4ea4 Issue \u53cd\u9988\u3002\n\nCarBridge \u662f\u4e00\u4e2a\u5f00\u6e90\u7684 Android \u65e0\u7ebf\u8f66\u673a\u4e92\u8054\u9879\u76ee\uff0c\u53ef\u5c06 Android \u624b\u673a\u4e0a\u7684\u5bfc\u822a\u3001\u97f3\u4e50\u3001\u5e94\u7528\u753b\u9762\u4e0e\u8bed\u97f3\u80fd\u529b\u4ee5\u63a5\u8fd1\u539f\u751f\u65e0\u7ebf CarPlay \u7684\u4f53\u9a8c\u6295\u5c04\u5230\u8f66\u673a\u4e2d\u63a7\u5c4f\u4e0e\u4eea\u8868\u76d8\u3002\n\n\u529f\u80fd\u72b6\u6001\u603b\u89c8\n\n\u2705 \u4e00\u3001\u5df2\u5b9e\u73b0\u5e76\u5b9e\u8f66\u9a8c\u8bc1\u901a\u8fc7\uff08BMW iDrive 8.5\uff09\n\u2022 \u5168\u65b0 Material 3 \u79fb\u52a8\u7aef\u754c\u9762\u4e0e\u767d\u8bdd\u6307\u5f15\uff08v0.6.x\u2013v0.7.0\uff09\uff1a\u9ed8\u8ba4\u8ddf\u968f\u624b\u673a\u7cfb\u7edf\u6d45\u8272/\u6df1\u8272\u4e3b\u9898\uff1b\u63d0\u4f9b\u300c\u72ec\u7acb\u8f66\u673a\u5c4f\u300d\u4e0e\u300c\u76f4\u63a5\u6295\u5c4f\uff08\u514d\u65e0\u7ebf\u8c03\u8bd5\uff09\u300d\u53cc\u6a21\u5f0f\u81ea\u7531\u5207\u6362\u3001\u5185\u7f6e 5 \u9875\u65b0\u624b\u56fe\u6587\u6307\u5f15\uff08\u542b\u9ed8\u8ba4 USB \u914d\u7f6e\u9632\u6389\u6388\u6743\u5efa\u8bae\uff09\u3001\u5173\u4e8e\u4e0e\u5e2e\u52a9\u9875\uff0c\u4ee5\u53ca\u5e94\u7528\u5185\u76f4\u63a5\u4e0b\u8f7d\u5e76\u62c9\u8d77\u7cfb\u7edf\u5b89\u88c5\u66f4\u65b0\u3002\n\u2022 \u65e0\u7ebf\u81ea\u52a8\u53d1\u73b0\u4e0e\u8fde\u63a5\uff1a\u652f\u6301\u84dd\u7259\u63e1\u624b\u3001\u8f66\u8f7d\u70ed\u70b9\u81ea\u52a8\u5207\u6362\u4e0e\u91cd\u8fde\uff08\u652f\u6301\u5df2\u7f13\u5b58\u70ed\u70b9\u5feb\u901f\u56de\u8fde\uff09\u3001\u5c40\u57df\u7f51\u670d\u52a1\u53d1\u73b0\u4ee5\u53ca\u591a\u8f66\u72ec\u7acb\u52a0\u5bc6\u914d\u5bf9\u4f1a\u8bdd\u6301\u4e45\u5316\u3002\n\u2022 \u72ec\u7acb\u8f66\u673a\u865a\u62df\u5c4f\u4e0e 60fps \u786c\u4ef6\u5408\u6210\uff1a\u5728\u72ec\u7acb\u865a\u62df\u5c4f\u5e55\u4e0a\u8fd0\u884c\u767d\u540d\u5355\u8f66\u8f7d\u5e94\u7528\uff0c\u4e0d\u5e72\u6270\u624b\u673a\u4e3b\u5c4f\u64cd\u4f5c\uff0c\u5e76\u652f\u6301\u624b\u673a\u7184\u5c4f\u540e\u53f0\u6301\u7eed\u6295\u5c4f\uff1b\u5185\u7f6e CarPlay \u98ce\u683c\u5de6\u4fa7\u5bfc\u822a\u680f\u30013\u00d73 \u5e94\u7528\u684c\u9762\u3001\u5706\u89d2\u4e3b\u753b\u9762 Shader\u3001\u5bfc\u822a+\u5a92\u4f53\u53cc\u5361\u5206\u5c4f\uff0c\u4ee5\u53ca\u968f\u8f66\u673a\u5927\u706f\u81ea\u52a8\u5207\u6362\u7684\u65e5\u95f4/\u591c\u95f4\u6a21\u5f0f\u3002\n\u2022 \u4e00\u952e\u9759\u9ed8\u73af\u5883\u6388\u6743\uff08\u514d\u7b2c\u4e09\u65b9\u5de5\u5177\uff09\uff1a\u5185\u7f6e\u514d Shizuku \u65e0\u7ebf\u8c03\u8bd5\u914d\u5bf9\u5411\u5bfc\u4e0e\u540e\u53f0\u670d\u52a1\u65e0\u7f51\u81ea\u5347\u7ea7\uff08daemonProto=15\uff09\uff0c\u6fc0\u6d3b\u540e\u652f\u6301\u4e00\u952e\u8865\u9f50\u540e\u53f0\u4fdd\u6d3b\u3001\u5a92\u4f53\u5361\u7247\u901a\u77e5\u4f7f\u7528\u6743\u3001\u65e0\u969c\u788d\u8f85\u52a9\u5e76\u81ea\u52a8\u8bc6\u522b\u672c\u673a\u84dd\u7259 MAC\u3002\n\u2022 \u53cc\u901a\u9053\u9ad8\u54c1\u8d28\u97f3\u9891\u4e0e\u901a\u8bdd\uff1a\n\u2022 type=102 48kHz AAC-LC \u52a0\u5bc6\u5a92\u4f53\u97f3\u9891 + type=101 \u72ec\u7acb\u5bfc\u822a\u64ad\u62a5\uff08\u652f\u6301 48kHz \u5355\u58f0\u9053 OPUS \u7f16\u7801\u3001\u4e0e\u539f\u8f66\u97f3\u91cf\u65cb\u94ae\u8054\u52a8\u53ca\u5f02\u5e38\u81ea\u52a8\u56de\u9000\u9632\u9759\u97f3\uff09\uff1b\n\u2022 \u652f\u6301\u5fae\u4fe1\u8bed\u97f3 / VoIP \u97f3\u9891\u91c7\u96c6\u5e76\u81ea\u52a8\u538b\u4f4e\u5bfc\u822a\u4e0e\u80cc\u666f\u97f3\u4e50\uff08-12 dB\uff09\uff1b\n\u2022 \u652f\u6301\u8fd0\u8425\u5546\u901a\u8bdd\u97f3\u9891\u6865\u63a5\u5e76\u4fdd\u7559\u539f\u8f66\u84dd\u7259\u514d\u63d0\uff08HFP\uff09\u4e92\u4e0d\u51b2\u7a81\uff1b\n\u2022 \u652f\u6301\u6309\u4e0b\u65b9\u5411\u76d8\u8bed\u97f3\u952e\u8c03\u7528\u539f\u8f66\u9ea6\u514b\u98ce\u6536\u97f3\u5e76\u89e6\u53d1\u624b\u673a\u8bed\u97f3\u52a9\u624b\u3002\n\u2022 \u4eea\u8868\u76d8\u53cc\u5c4f\u4e0e\u4fe1\u606f\u8054\u52a8\uff1a\n\u2022 \u4eea\u8868\u76d8\u526f\u5c4f\u5b9e\u65f6\u5730\u56fe\u753b\u9762\u6295\u5c04\uff08\u5b9e\u9a8c\u5f00\u5173\uff0c\u9ed8\u8ba4\u5173\u95ed\u4fdd\u7a33\u5b9a\uff09\uff1b\n\u2022 \u4eea\u8868\u76d8\u5bfc\u822a\u8f6c\u5411\u5f15\u5bfc\uff08\u652f\u6301\u9ad8\u5fb7\u5730\u56fe\u53ca\u8f66\u673a\u7248\u5bfc\u822a\u4fe1\u606f\u540c\u6b65\uff09\uff1b\n\u2022 \u4eea\u8868\u76d8\u5a92\u4f53\u66f2\u76ee\u4fe1\u606f\u3001\u4e13\u8f91\u5c01\u9762\u540c\u6b65\u663e\u793a\u4ee5\u53ca\u65b9\u5411\u76d8\u5207\u6b4c\u6309\u952e\u63a7\u5236\u3002\n\u2022 \u539f\u8f66\u65cb\u94ae\u7126\u70b9\u4e0e\u4e2d\u63a7\u89e6\u63a7\uff1a\u652f\u6301\u8f66\u673a\u5c4f\u5e55\u76f4\u63a5\u89e6\u63a7\u53cd\u63a7\u53ca\u6ed1\u52a8\u624b\u52bf\uff0c\u540c\u65f6\u652f\u6301\u5b9d\u9a6c iDrive \u65cb\u94ae\u5de6\u4fa7 Dock \u4f18\u5148\u805a\u7126\u3001\u5e73\u6ed1\u84dd\u5149\u7126\u70b9\u73af\u4e0e\u89e6\u5c4f\u81ea\u52a8\u9690\u85cf\u3002\n\u2022 \u65e5\u5fd7\u5bfc\u51fa\u4e0e\u672c\u5730\u8054\u8c03\uff1a\u652f\u6301\u5c06\u8fd0\u884c\u8bca\u65ad\u65e5\u5fd7\u5bfc\u51fa\u5230\u624b\u673a\u4e0b\u8f7d\u76ee\u5f55\uff0c\u5e76\u5728\u300c\u5173\u4e8e\u4e0e\u5e2e\u52a9\u300d\u8fde\u7eed\u70b9\u51fb\u7248\u672c\u53f7 5 \u6b21\u89e3\u9501\u9690\u85cf\u7684\u5f00\u53d1\u8005\u5b9e\u9a8c\u5ba4\u3002\n\n\ud83e\uddea \u4e8c\u3001\u65b0\u589e\u7279\u6027 / \u5f85\u66f4\u591a\u5b9e\u8f66\u9a8c\u6536\u9879\uff08v0.5.0\u2013v0.6.1\uff09\n\u2022 Apple Music / AndroidX Media3 \u5a92\u4f53\u5361\u64ad\u63a7\u4e0e\u65ad\u8fde\u81ea\u52a8\u6682\u505c\uff08v0.5.1\uff09\uff1a\u9488\u5bf9\u4f7f\u7528 AndroidX Media3 \u7684\u64ad\u653e\u5668\uff08\u5982 Apple Music\uff09\u65b0\u589e\u901a\u77e5\u52a8\u4f5c\u4e0e\u7cfb\u7edf\u5a92\u4f53\u952e\u591a\u7ea7\u64ad\u63a7\u8def\u7531\uff0c\u5e76\u652f\u6301\u65ad\u8fde\u81ea\u52a8\u6682\u505c\uff08\u5df2\u901a\u8fc7\u5168\u91cf\u5355\u6d4b\uff0c\u5f85\u4e0a\u8f66\u8fdb\u4e00\u6b65\u590d\u6d4b\uff09\u3002\n\u2022 \u4e3b\u5c4f\u65cb\u94ae\u7126\u70b9\u8fd4\u56de\u5de6\u4fa7 Dock \u4f18\u5316\uff08v0.5.1\uff09\uff1a\u4fee\u590d\u5de6\u63a8\u6216\u9006\u65f6\u9488\u65cb\u8f6c\u5230\u9876\u90e8\u65f6\u56de\u7ed5\u7684\u95ee\u9898\uff0c\u652f\u6301\u5e73\u6ed1\u9000\u56de\u5de6\u4fa7\u539f\u69fd\u4f4d\uff08\u5df2\u901a\u8fc7\u5355\u6d4b\uff0c\u5f85\u5b9e\u8f66\u590d\u6d4b\uff09\u3002\u2026",
+   "components": []
+  },
+  {
    "repo": "chyiz/mgu-apps",
    "desc": "",
    "stars": 2,
    "licence": "GPL-3.0",
-   "pushed": "2026-12-16",
+   "pushed": "2026-12-17",
    "created": "2026-11-15",
    "new": false,
    "declined": "",
@@ -1414,7 +1572,7 @@
    "desc": "On-demand two-way LocalSend wireless file sharing for BMW iDrive 7/8 (MGU)",
    "stars": 2,
    "licence": "GPL-3.0",
-   "pushed": "2026-12-16",
+   "pushed": "2026-12-17",
    "created": "2026-12-15",
    "new": false,
    "declined": "",
@@ -1463,20 +1621,6 @@
    "components": []
   },
   {
-   "repo": "yuangr/carbridge",
-   "desc": "Android wireless CarPlay bridge & virtual display compositor (tested on BMW iDrive 8.5 / MGU)",
-   "stars": 2,
-   "licence": "GPL-3.0",
-   "pushed": "2026-12-17",
-   "created": "2026-12-14",
-   "new": false,
-   "declined": "",
-   "fork": false,
-   "query": "\"idrive 8\" mgu",
-   "readme": "CarBridge\n\n> \u26a0\ufe0f \u5b9e\u8f66\u9a8c\u8bc1\u8303\u56f4\u58f0\u660e\uff1a\u672c\u9879\u76ee\u76ee\u524d\u4ec5\u5728\u5b9d\u9a6c iDrive 8.5\uff08BMW MGU\uff09\u8f66\u673a\u4e0a\u5b8c\u6210\u5b9e\u8f66\u6d4b\u8bd5\u9a8c\u8bc1\u3002\u5176\u4ed6\u54c1\u724c\u65e0\u7ebf CarPlay \u8f66\u673a\uff08\u5965\u8fea\u3001\u5927\u4f17\u3001\u5954\u9a70\u3001\u51ef\u8fea\u62c9\u514b\u3001\u4e30\u7530\u3001\u672c\u7530\u3001\u6797\u80af/\u798f\u7279\u53ca\u901a\u7528\u540e\u88c5\u76d2\u5b50\u7b49\uff09\u73b0\u5df2\u63d0\u4f9b\u534f\u8bae\u7b56\u7565\u6846\u67b6\uff08\u6807\u6ce8\u300c\u793e\u533a\u9002\u914d\u300d\uff09\uff0c\u4f46\u5747\u672a\u7ecf\u5b9e\u8f66\u6d4b\u8bd5\u9a8c\u8bc1\uff0c\u8fde\u63a5\u517c\u5bb9\u6027\u4e0e\u663e\u793a\u3001\u97f3\u9891\u8868\u73b0\u53ef\u80fd\u5b58\u5728\u5dee\u5f02\uff0c\u6b22\u8fce\u63d0\u4ea4 Issue \u53cd\u9988\u3002\n\nCarBridge \u662f\u4e00\u4e2a\u5f00\u6e90\u7684 Android \u65e0\u7ebf\u8f66\u673a\u4e92\u8054\u9879\u76ee\uff0c\u53ef\u5c06 Android \u624b\u673a\u4e0a\u7684\u5bfc\u822a\u3001\u97f3\u4e50\u3001\u5e94\u7528\u753b\u9762\u4e0e\u8bed\u97f3\u80fd\u529b\u4ee5\u63a5\u8fd1\u539f\u751f\u65e0\u7ebf CarPlay \u7684\u4f53\u9a8c\u6295\u5c04\u5230\u8f66\u673a\u4e2d\u63a7\u5c4f\u4e0e\u4eea\u8868\u76d8\u3002\n\n\u529f\u80fd\u72b6\u6001\u603b\u89c8\n\n\u2705 \u4e00\u3001\u5df2\u5b9e\u73b0\u5e76\u5b9e\u8f66\u9a8c\u8bc1\u901a\u8fc7\uff08BMW iDrive 8.5\uff09\n\u2022 \u5168\u65b0 Material 3 \u79fb\u52a8\u7aef\u754c\u9762\u4e0e\u767d\u8bdd\u6307\u5f15\uff08v0.6.x\u2013v0.7.0\uff09\uff1a\u9ed8\u8ba4\u8ddf\u968f\u624b\u673a\u7cfb\u7edf\u6d45\u8272/\u6df1\u8272\u4e3b\u9898\uff1b\u63d0\u4f9b\u300c\u72ec\u7acb\u8f66\u673a\u5c4f\u300d\u4e0e\u300c\u76f4\u63a5\u6295\u5c4f\uff08\u514d\u65e0\u7ebf\u8c03\u8bd5\uff09\u300d\u53cc\u6a21\u5f0f\u81ea\u7531\u5207\u6362\u3001\u5185\u7f6e 5 \u9875\u65b0\u624b\u56fe\u6587\u6307\u5f15\uff08\u542b\u9ed8\u8ba4 USB \u914d\u7f6e\u9632\u6389\u6388\u6743\u5efa\u8bae\uff09\u3001\u5173\u4e8e\u4e0e\u5e2e\u52a9\u9875\uff0c\u4ee5\u53ca\u5e94\u7528\u5185\u76f4\u63a5\u4e0b\u8f7d\u5e76\u62c9\u8d77\u7cfb\u7edf\u5b89\u88c5\u66f4\u65b0\u3002\n\u2022 \u65e0\u7ebf\u81ea\u52a8\u53d1\u73b0\u4e0e\u8fde\u63a5\uff1a\u652f\u6301\u84dd\u7259\u63e1\u624b\u3001\u8f66\u8f7d\u70ed\u70b9\u81ea\u52a8\u5207\u6362\u4e0e\u91cd\u8fde\uff08\u652f\u6301\u5df2\u7f13\u5b58\u70ed\u70b9\u5feb\u901f\u56de\u8fde\uff09\u3001\u5c40\u57df\u7f51\u670d\u52a1\u53d1\u73b0\u4ee5\u53ca\u591a\u8f66\u72ec\u7acb\u52a0\u5bc6\u914d\u5bf9\u4f1a\u8bdd\u6301\u4e45\u5316\u3002\n\u2022 \u72ec\u7acb\u8f66\u673a\u865a\u62df\u5c4f\u4e0e 60fps \u786c\u4ef6\u5408\u6210\uff1a\u5728\u72ec\u7acb\u865a\u62df\u5c4f\u5e55\u4e0a\u8fd0\u884c\u767d\u540d\u5355\u8f66\u8f7d\u5e94\u7528\uff0c\u4e0d\u5e72\u6270\u624b\u673a\u4e3b\u5c4f\u64cd\u4f5c\uff0c\u5e76\u652f\u6301\u624b\u673a\u7184\u5c4f\u540e\u53f0\u6301\u7eed\u6295\u5c4f\uff1b\u5185\u7f6e CarPlay \u98ce\u683c\u5de6\u4fa7\u5bfc\u822a\u680f\u30013\u00d73 \u5e94\u7528\u684c\u9762\u3001\u5706\u89d2\u4e3b\u753b\u9762 Shader\u3001\u5bfc\u822a+\u5a92\u4f53\u53cc\u5361\u5206\u5c4f\uff0c\u4ee5\u53ca\u968f\u8f66\u673a\u5927\u706f\u81ea\u52a8\u5207\u6362\u7684\u65e5\u95f4/\u591c\u95f4\u6a21\u5f0f\u3002\n\u2022 \u4e00\u952e\u9759\u9ed8\u73af\u5883\u6388\u6743\uff08\u514d\u7b2c\u4e09\u65b9\u5de5\u5177\uff09\uff1a\u5185\u7f6e\u514d Shizuku \u65e0\u7ebf\u8c03\u8bd5\u914d\u5bf9\u5411\u5bfc\u4e0e\u540e\u53f0\u670d\u52a1\u65e0\u7f51\u81ea\u5347\u7ea7\uff08daemonProto=15\uff09\uff0c\u6fc0\u6d3b\u540e\u652f\u6301\u4e00\u952e\u8865\u9f50\u540e\u53f0\u4fdd\u6d3b\u3001\u5a92\u4f53\u5361\u7247\u901a\u77e5\u4f7f\u7528\u6743\u3001\u65e0\u969c\u788d\u8f85\u52a9\u5e76\u81ea\u52a8\u8bc6\u522b\u672c\u673a\u84dd\u7259 MAC\u3002\n\u2022 \u53cc\u901a\u9053\u9ad8\u54c1\u8d28\u97f3\u9891\u4e0e\u901a\u8bdd\uff1a\n\u2022 type=102 48kHz AAC-LC \u52a0\u5bc6\u5a92\u4f53\u97f3\u9891 + type=101 \u72ec\u7acb\u5bfc\u822a\u64ad\u62a5\uff08\u652f\u6301 48kHz \u5355\u58f0\u9053 OPUS \u7f16\u7801\u3001\u4e0e\u539f\u8f66\u97f3\u91cf\u65cb\u94ae\u8054\u52a8\u53ca\u5f02\u5e38\u81ea\u52a8\u56de\u9000\u9632\u9759\u97f3\uff09\uff1b\n\u2022 \u652f\u6301\u5fae\u4fe1\u8bed\u97f3 / VoIP \u97f3\u9891\u91c7\u96c6\u5e76\u81ea\u52a8\u538b\u4f4e\u5bfc\u822a\u4e0e\u80cc\u666f\u97f3\u4e50\uff08-12 dB\uff09\uff1b\n\u2022 \u652f\u6301\u8fd0\u8425\u5546\u901a\u8bdd\u97f3\u9891\u6865\u63a5\u5e76\u4fdd\u7559\u539f\u8f66\u84dd\u7259\u514d\u63d0\uff08HFP\uff09\u4e92\u4e0d\u51b2\u7a81\uff1b\n\u2022 \u652f\u6301\u6309\u4e0b\u65b9\u5411\u76d8\u8bed\u97f3\u952e\u8c03\u7528\u539f\u8f66\u9ea6\u514b\u98ce\u6536\u97f3\u5e76\u89e6\u53d1\u624b\u673a\u8bed\u97f3\u52a9\u624b\u3002\n\u2022 \u4eea\u8868\u76d8\u53cc\u5c4f\u4e0e\u4fe1\u606f\u8054\u52a8\uff1a\n\u2022 \u4eea\u8868\u76d8\u526f\u5c4f\u5b9e\u65f6\u5730\u56fe\u753b\u9762\u6295\u5c04\uff08\u5b9e\u9a8c\u5f00\u5173\uff0c\u9ed8\u8ba4\u5173\u95ed\u4fdd\u7a33\u5b9a\uff09\uff1b\n\u2022 \u4eea\u8868\u76d8\u5bfc\u822a\u8f6c\u5411\u5f15\u5bfc\uff08\u652f\u6301\u9ad8\u5fb7\u5730\u56fe\u53ca\u8f66\u673a\u7248\u5bfc\u822a\u4fe1\u606f\u540c\u6b65\uff09\uff1b\n\u2022 \u4eea\u8868\u76d8\u5a92\u4f53\u66f2\u76ee\u4fe1\u606f\u3001\u4e13\u8f91\u5c01\u9762\u540c\u6b65\u663e\u793a\u4ee5\u53ca\u65b9\u5411\u76d8\u5207\u6b4c\u6309\u952e\u63a7\u5236\u3002\n\u2022 \u539f\u8f66\u65cb\u94ae\u7126\u70b9\u4e0e\u4e2d\u63a7\u89e6\u63a7\uff1a\u652f\u6301\u8f66\u673a\u5c4f\u5e55\u76f4\u63a5\u89e6\u63a7\u53cd\u63a7\u53ca\u6ed1\u52a8\u624b\u52bf\uff0c\u540c\u65f6\u652f\u6301\u5b9d\u9a6c iDrive \u65cb\u94ae\u5de6\u4fa7 Dock \u4f18\u5148\u805a\u7126\u3001\u5e73\u6ed1\u84dd\u5149\u7126\u70b9\u73af\u4e0e\u89e6\u5c4f\u81ea\u52a8\u9690\u85cf\u3002\n\u2022 \u65e5\u5fd7\u5bfc\u51fa\u4e0e\u672c\u5730\u8054\u8c03\uff1a\u652f\u6301\u5c06\u8fd0\u884c\u8bca\u65ad\u65e5\u5fd7\u5bfc\u51fa\u5230\u624b\u673a\u4e0b\u8f7d\u76ee\u5f55\uff0c\u5e76\u5728\u300c\u5173\u4e8e\u4e0e\u5e2e\u52a9\u300d\u8fde\u7eed\u70b9\u51fb\u7248\u672c\u53f7 5 \u6b21\u89e3\u9501\u9690\u85cf\u7684\u5f00\u53d1\u8005\u5b9e\u9a8c\u5ba4\u3002\n\n\ud83e\uddea \u4e8c\u3001\u65b0\u589e\u7279\u6027 / \u5f85\u66f4\u591a\u5b9e\u8f66\u9a8c\u6536\u9879\uff08v0.5.0\u2013v0.6.1\uff09\n\u2022 Apple Music / AndroidX Media3 \u5a92\u4f53\u5361\u64ad\u63a7\u4e0e\u65ad\u8fde\u81ea\u52a8\u6682\u505c\uff08v0.5.1\uff09\uff1a\u9488\u5bf9\u4f7f\u7528 AndroidX Media3 \u7684\u64ad\u653e\u5668\uff08\u5982 Apple Music\uff09\u65b0\u589e\u901a\u77e5\u52a8\u4f5c\u4e0e\u7cfb\u7edf\u5a92\u4f53\u952e\u591a\u7ea7\u64ad\u63a7\u8def\u7531\uff0c\u5e76\u652f\u6301\u65ad\u8fde\u81ea\u52a8\u6682\u505c\uff08\u5df2\u901a\u8fc7\u5168\u91cf\u5355\u6d4b\uff0c\u5f85\u4e0a\u8f66\u8fdb\u4e00\u6b65\u590d\u6d4b\uff09\u3002\n\u2022 \u4e3b\u5c4f\u65cb\u94ae\u7126\u70b9\u8fd4\u56de\u5de6\u4fa7 Dock \u4f18\u5316\uff08v0.5.1\uff09\uff1a\u4fee\u590d\u5de6\u63a8\u6216\u9006\u65f6\u9488\u65cb\u8f6c\u5230\u9876\u90e8\u65f6\u56de\u7ed5\u7684\u95ee\u9898\uff0c\u652f\u6301\u5e73\u6ed1\u9000\u56de\u5de6\u4fa7\u539f\u69fd\u4f4d\uff08\u5df2\u901a\u8fc7\u5355\u6d4b\uff0c\u5f85\u5b9e\u8f66\u590d\u6d4b\uff09\u3002\u2026",
-   "components": []
-  },
-  {
    "repo": "andy95/idrive7-apps",
    "desc": "aa",
    "stars": 1,
@@ -1507,11 +1651,25 @@
    ]
   },
   {
+   "repo": "deathwalker80/car-image-plus",
+   "desc": "Car Image Plus by DeathWalkeR - picture of the car in the NBT EVO head unit (MINI / BMW): plugin for MINI Connected / ConnectedDrive and Windows program over th",
+   "stars": 1,
+   "licence": "NOASSERTION",
+   "pushed": "2026-12-17",
+   "created": "2026-12-13",
+   "new": false,
+   "declined": "",
+   "fork": false,
+   "query": "\"nbt evo\"",
+   "readme": "Car Image Plus\n\nChanges the picture of your car that the head unit shows (MINI \"La mia MINI\" tile, BMW \"My vehicle\") on\nNBT EVO (ID6) head units, with a PNG of your own, and puts the factory pictures back when you want.\n\nTwo ways to do it, with the very same engine on the head unit (carimage-tool):\n\nStatus: 0.0.1, not tested in a car yet. The engine, the plugin and the Windows program are tested on a PC\n(the engine against a copy of the F60 picture tree, the Windows program against a simulated head unit over SSH).\nAn earlier development build ran in an NBT EVO emulator: there, making the system partition writable for the writes\n(mount -uw / mount -ur) and starting the engine from the plugin worked. This build has not run on a head unit or in\nthe emulator yet.\n\nWhich pictures\n\nThe series of the car is read from the Model= line of /var/opt/conn/carplay/carplay.ini (e.g.\nModel=F60-NBTEvo-0716), the file the head unit writes from its coding. Every PNG of the HMI\n(/opt/hmi/ID5/data/ro///assetDB) with hero in its path and the series in its name is changed. On a\nMINI F60 these are the big and the small picture of the tile (HeroID6F60, 512 x 256, plus the plug-in hybrid\ncopies) and the iDrive 5 style picture (hauptmenupreviewmeinminicarf60.png, 376 x 376).\n\nThe PNG\n\n\u2022 A picture of the car with a transparent background (cut out). An opaque picture is refused.\n\u2022 Any size up to 4096 px a side. Every picture is made for the size and the place of the car of its own factory\npicture: a PNG\u2026",
+   "components": []
+  },
+  {
    "repo": "elsi06/entrynav2_store",
    "desc": "EntryNav2 Store \u2013 app management and signed updates through iDrive. Emulator beta.",
    "stars": 1,
    "licence": "NOASSERTION",
-   "pushed": "2026-12-16",
+   "pushed": "2026-12-17",
    "created": "2026-12-08",
    "new": false,
    "declined": "",
@@ -1521,17 +1679,45 @@
    "components": []
   },
   {
+   "repo": "Jitters0/JittersCluster",
+   "desc": "38 instrument cluster themes for BMW iDrive 7 (MGU Store): Cluster Themes + KurdBimmer Themes, with Restart cluster and Leave BMW's bottom strip clear",
+   "stars": 1,
+   "licence": "MIT",
+   "pushed": "2026-12-17",
+   "created": "2026-12-11",
+   "new": false,
+   "declined": "",
+   "fork": false,
+   "query": "\"idrive 7\"",
+   "readme": "JittersCluster\n\nCluster-themes app for BMW iDrive 7 head units, installed through the community MGU Store.\n\nJittersCluster \u043f\u0435\u0440\u0435\u0440\u0438\u0441\u043e\u0432\u044b\u0432\u0430\u0435\u0442 \u0432\u0441\u044e \u043f\u0440\u0438\u0431\u043e\u0440\u043a\u0443 (1920x720) \u0432 \u043e\u0434\u043d\u043e\u0439 \u0438\u0437 50 \u0442\u0435\u043c \u0438 \u0441\u043e\u0431\u0438\u0440\u0430\u0435\u0442 \u0432 \u043e\u0434\u043d\u043e\u043c \u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0438 \u043d\u0435\u0441\u043a\u043e\u043b\u044c\u043a\u043e \u043f\u0440\u043e\u0435\u043a\u0442\u043e\u0432:\n\n\u2022 Highway \u2014 \u0441\u0432\u043e\u044f \u0442\u0435\u043c\u0430 \u0434\u043b\u044f \u0442\u0440\u0430\u0441\u0441\u044b: \u043a\u0440\u0443\u043f\u043d\u0430\u044f \u0441\u043a\u043e\u0440\u043e\u0441\u0442\u044c, \u043a\u0440\u0443\u0438\u0437-\u043a\u043e\u043d\u0442\u0440\u043e\u043b\u044c, \u043a\u0430\u0440\u0442\u0430 Waze, \u0447\u0430\u0441\u044b, \u043f\u0435\u0440\u0435\u0434\u0430\u0447\u0430, \u0442\u0435\u043c\u043f\u0435\u0440\u0430\u0442\u0443\u0440\u0430 \u0437\u0430 \u0431\u043e\u0440\u0442\u043e\u043c \u0438 \u0431\u0435\u043d\u0437\u0438\u043d (\u043f\u043e\u0434\u0440\u043e\u0431\u043d\u043e);\n\n\u2022 Cluster Themes \u043e\u0442 bimmer-lab/apps (MIT) \u2014 \u043e\u0441\u043d\u043e\u0432\u0430: \u0434\u0432\u0438\u0436\u043e\u043a, 13 \u0442\u0435\u043c (GT3, M, M view, Vector, Sport, Minimal, Track, Drag, Rally, Retro 80s, Cruise, Dyno, Ribbon), \u043a\u0430\u0440\u0442\u0430 Waze \u0432\u043d\u0443\u0442\u0440\u0438 \u0442\u0435\u043c\u044b, \u0430\u0432\u0442\u043e\u0437\u0430\u043f\u0443\u0441\u043a, \u0435\u0434\u0438\u043d\u0438\u0446\u044b, \u0440\u0435\u0436\u0438\u043c\u044b \u043f\u043e\u0434\u043a\u043b\u044e\u0447\u0430\u0435\u043c\u044b\u0445 \u0433\u0438\u0431\u0440\u0438\u0434\u043e\u0432, Leave BMW's bottom strip clear;\n\u2022 KurdBimmer Themes \u043e\u0442 FDX100/KB (MIT) \u2014 25 \u0442\u0435\u043c (Apex, Alpina, Concept, Live Cockpit, Eco, Classic, Classic Map, Night Drive, M Digital, Blue Dials, ePower, Digital Rain, Neon City, Glass, E46 M3, Hybrid, Luxe, Arc Digital, Starlight, Dewdrop, Cream, Radar, Radar Red, Navi, M Dials) \u0438 \u043a\u043d\u043e\u043f\u043a\u0430 Cluster black? Restart it;\n\u2022 Zeiger \u043e\u0442 vucko-adv/apps (MIT) \u2014 8 \u0442\u0435\u043c \u0441\u043e \u0441\u0432\u043e\u0438\u043c \u0434\u0432\u0438\u0436\u043a\u043e\u043c: Vintage, VFD, Apex, Dark Moon (\u0441 Underpass \u0438 Mist), Ember, Horizon, Corsa, Concours; \u0432 \u0441\u043f\u0438\u0441\u043a\u0430\u0445 \u043e\u043d\u0438 \u043d\u0430\u0437\u044b\u0432\u0430\u044e\u0442\u0441\u044f Zeiger \u2026, \u0438\u0445 \u043d\u0430\u0441\u0442\u0440\u043e\u0439\u043a\u0438 \u043d\u0430 \u0432\u043a\u043b\u0430\u0434\u043a\u0435 Zeiger;\n\u2022 \u0442\u0440\u0438 \u0442\u0435\u043c\u044b \u0438\u0437 \u0444\u043e\u0440\u043a\u043e\u0432 Cluster Themes (MIT): S58 Race (Carrajaula), M + TPMS (8g6487) \u0438 E36 (aidac).\n\n\u0427\u0442\u043e \u043d\u043e\u0432\u043e\u0433\u043e \u043f\u043e \u0441\u0440\u0430\u0432\u043d\u0435\u043d\u0438\u044e \u0441 \u0438\u0441\u0445\u043e\u0434\u043d\u0438\u043a\u0430\u043c\u0438:\n\n\u2022 \u043e\u0431\u0435 \u043a\u043d\u043e\u043f\u043a\u0438 \u0432 \u043e\u0434\u043d\u043e\u043c \u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0438: Cluster black? Restart it (\u0432\u043a\u043b\u0430\u0434\u043a\u0430 Themes \u0438 \u043f\u043e\u0441\u043b\u0435\u0434\u043d\u044f\u044f \u0441\u0442\u0440\u043e\u043a\u0430 Settings) \u0438 Leave BMW's bottom strip clear (Settings);\n\u2022 Leave BMW's bottom strip clear \u0440\u0430\u0431\u043e\u0442\u0430\u0435\u2026",
+   "components": []
+  },
+  {
    "repo": "MaestroMikael/mgu-apps-catalog",
    "desc": "",
    "stars": 1,
    "licence": "none",
-   "pushed": "2026-12-16",
+   "pushed": "2026-12-17",
    "created": "2026-12-03",
    "new": false,
    "declined": "",
    "fork": false,
    "query": "mgu-apps",
    "readme": "\u041f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u044f \u0434\u043b\u044f BMW MGU\n\n167 \u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0439 \u00b7 36 \u0441 \u0433\u043e\u0442\u043e\u0432\u044b\u043c \u043f\u0430\u043a\u0435\u0442\u043e\u043c \u00b7 39 \u0438\u0441\u0442\u043e\u0447\u043d\u0438\u043a\u043e\u0432 \u00b7 \u043e\u0431\u043d\u043e\u0432\u043b\u044f\u0435\u0442\u0441\u044f \u043a\u0430\u0436\u0434\u044b\u0439 \u0434\u0435\u043d\u044c\n\n\u0427\u0442\u043e \u0437\u0430\u043f\u0443\u0441\u043a\u0430\u0435\u0442\u0441\u044f \u043d\u0430 \u0433\u043e\u043b\u043e\u0432\u043d\u044b\u0445 \u0443\u0441\u0442\u0440\u043e\u0439\u0441\u0442\u0432\u0430\u0445 BMW MGU (iDrive 7 / iDrive 8): \u0447\u0442\u043e \u0434\u0435\u043b\u0430\u0435\u0442, \u0447\u0435\u043c \u0443\u043d\u0438\u043a\u0430\u043b\u044c\u043d\u043e, \u0433\u0434\u0435 \u0433\u0440\u0430\u0431\u043b\u0438, \u043a\u0430\u043a \u0432\u044b\u0433\u043b\u044f\u0434\u0438\u0442 \u0438 \u043e\u0442\u043a\u0443\u0434\u0430 \u0441\u0442\u0430\u0432\u0438\u0442\u0441\u044f.\n\n\u0421\u0430\u0439\u0442 \u0441 \u043f\u043e\u0438\u0441\u043a\u043e\u043c, \u0444\u0438\u043b\u044c\u0442\u0440\u0430\u043c\u0438 \u0438 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0430\u043c\u0438 \u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0439: https://maestromikael.github.io/mgu-apps-catalog/\n\n\u041f\u043e\u0441\u0442\u0430\u0432\u0438\u0442\u044c \u0432 \u043c\u0430\u0448\u0438\u043d\u0443\n\n1. Store \u2192 Settings \u2192 Sources \u2192 Add source\n2. \u0412\u0441\u0442\u0430\u0432\u044c\u0442\u0435 \u043a\u0430\u0442\u0430\u043b\u043e\u0433:\n\n3. \u041b\u0438\u0431\u043e \u0434\u043e\u0431\u0430\u0432\u044c\u0442\u0435 \u0440\u0435\u043f\u043e\u0437\u0438\u0442\u043e\u0440\u0438\u0439 MaestroMikael/mgu-apps-catalog \u0446\u0435\u043b\u0438\u043a\u043e\u043c \u0438 \u0432\u044b\u0431\u0435\u0440\u0438\u0442\u0435 \u0440\u0435\u043b\u0438\u0437 catalog.\n\n\u0412 \u043a\u0430\u0442\u0430\u043b\u043e\u0433\u0435 \u0432\u0438\u0434\u043d\u044b \u0442\u043e\u043b\u044c\u043a\u043e \u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u044f \u0441 \u0433\u043e\u0442\u043e\u0432\u044b\u043c \u043f\u0430\u043a\u0435\u0442\u043e\u043c. \u041e\u0441\u0442\u0430\u043b\u044c\u043d\u044b\u0435 \u0441\u0442\u0430\u0432\u044f\u0442\u0441\u044f \u0438\u0437 \u0438\u0441\u0442\u043e\u0447\u043d\u0438\u043a\u0430 \u0430\u0432\u0442\u043e\u0440\u0430 \u2014 \u043e\u043d \u0443\u043a\u0430\u0437\u0430\u043d \u0432 \u043a\u0430\u0440\u0442\u043e\u0447\u043a\u0435 \u043a\u0430\u0436\u0434\u043e\u0433\u043e \u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u044f.\n\n\u0427\u0442\u043e \u0432\u043d\u0443\u0442\u0440\u0438\n\n\u041f\u043b\u044e\u0441 42 \u043a\u043e\u043f\u0438\u0438 \u0438 \u0441\u043b\u0443\u0436\u0435\u0431\u043d\u044b\u0445 \u043a\u043e\u043c\u043f\u043e\u043d\u0435\u043d\u0442\u0430 \u2014 \u0441\u0432\u0451\u0440\u043d\u0443\u0442\u044b \u0432 \u043a\u043e\u043d\u0446\u0435 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u044b.\n\n\u0420\u0435\u043a\u043e\u043c\u0435\u043d\u0434\u0443\u044e \u043d\u0430\u0447\u0430\u0442\u044c \u0441\n\nCluster Themes\n\n\u041f\u043e\u043b\u043d\u043e\u0441\u0442\u044c\u044e \u043f\u0435\u0440\u0435\u0440\u0438\u0441\u043e\u0432\u044b\u0432\u0430\u0435\u0442 \u043f\u0440\u0438\u0431\u043e\u0440\u043a\u0443: 13 \u0442\u0435\u043c \u2014 GT3, M, M view, Sport, Vector, Minimal, Track, Drag (0\u2013100), Rally (G-\u043c\u0435\u0442\u0440), Retro 80s, Cruise, Dyno, Ribbon. \u0422\u0435\u043c\u0430 \u043c\u043e\u0436\u0435\u0442 \u0441\u043b\u0435\u0434\u043e\u0432\u0430\u0442\u044c \u0437\u0430 \u043a\u043d\u043e\u043f\u043a\u0430\u043c\u0438 SPORT / COMFORT / ECO PRO.\n\n> \u0423\u043c\u0435\u0435\u0442 \u0432\u0441\u0442\u0430\u0432\u043b\u044f\u0442\u044c \u043a\u0430\u0440\u0442\u0443 Waze \u0432\u043d\u0443\u0442\u0440\u044c \u0442\u0435\u043c\u044b (hosting, cluster-render \u22650.8.2) \u0438 \u0440\u0430\u0431\u043e\u0442\u0430\u0442\u044c \u043e\u0434\u043d\u043e\u0432\u0440\u0435\u043c\u0435\u043d\u043d\u043e \u0441 HUD-\u0440\u0430\u0441\u043a\u043b\u0430\u0434\u043a\u043e\u0439 (\u22650.5.1).\n\nID7 \u00b7 \u043f\u0440\u043e\u0432\u0435\u0440\u0435\u043d\u043e \u043d\u0430 \u043c\u0430\u0448\u0438\u043d\u0435 \u00b7 MIT \u00b7 \u043d\u0443\u0436\u0435\u043d: cluster-render>=0.5.1 \u00b7 \u0440\u0435\u043f\u043e\u0437\u0438\u0442\u043e\u0440\u0438\u0439\n\nHUD Widgets\n\n\u0421\u0432\u043e\u0438 \u043f\u043e\u043a\u0430\u0437\u0430\u043d\u0438\u044f \u043d\u0430 \u043b\u043e\u0431\u043e\u0432\u043e\u043c \u0441\u0442\u0435\u043a\u043b\u0435: \u043f\u0435\u0440\u0435\u0434\u0430\u0447\u0430, \u043b\u0430\u043c\u043f\u044b \u043f\u0435\u0440\u0435\u043a\u043b\u044e\u0447\u0435\u043d\u0438\u044f, \u043d\u0430\u0434\u0434\u0443\u0432, \u0442\u0435\u043c\u043f\u0435\u0440\u0430\u0442\u0443\u0440\u044b \u043c\u0430\u0441\u043b\u0430, \u041e\u0416 \u0438 \u0432\u043f\u0443\u0441\u043a\u0430, G-\u043c\u0435\u0442\u0440 \u0438 \u043f\u043e\u0435\u0437\u0434\u043a\u0430 \u2014 \u0434\u0435\u0441\u044f\u0442\u044c \u0440\u0430\u0441\u043a\u043b\u0430\u0434\u043e\u043a \u0432 Classic, M \u0438 Night.\n\n> \u0420\u0430\u0431\u043e\u0442\u0430\u0435\u0442 \u0432\u043c\u0435\u0441\u0442\u0435 \u0441 \u0442\u0435\u043c\u043e\u0439 \u043f\u0440\u0438\u0431\u043e\u0440\u043a\u0438 (cluster-render \u2265 0.5.1), \u0430 \u043d\u0435 \u0432\u043c\u0435\u0441\u0442\u043e \u043d\u0435\u0451.\n\nID7 \u00b7 \u043f\u0440\u043e\u0432\u0435\u0440\u0435\u043d\u043e \u043d\u0430 \u043c\u0430\u0448\u0438\u043d\u0435 \u00b7 MIT \u00b7 \u0440\u0435\u043f\u043e\u0437\u0438\u0442\u043e\u0440\u2026",
+   "components": []
+  },
+  {
+   "repo": "nunovelasco-creator/M_STORE",
+   "desc": "MGU Apps Central Repository",
+   "stars": 1,
+   "licence": "none",
+   "pushed": "2026-12-17",
+   "created": "2026-12-15",
+   "new": false,
+   "declined": "",
+   "fork": false,
+   "query": "mgu-apps",
+   "readme": "MSTORE \u2014 Central BMW MGU application catalog\n\nCurrent status\n\n> Automatically generated from source, releases and catalog. This does not imply physical MGU validation. The descriptive sections below preserve project history.\n\n\u2022 Latest change on main: 6d45ec30 \u2014 2026-12-17\n\u2022 Code and history: Commits \u00b7 Releases \u00b7 Tests / Actions\n\nMSTORE catalog \u2014 published status\n\nJSON catalog \u00b7 Sync status \u00b7 Upstream policy \u00b7 Installation channel\n\nRecent changes\n\n\u2022 6d45ec30 \u00b7 2026-12-17 \u2014 Publish three owner-approved experimental app pins\n\u2022 09e54a3d \u00b7 2026-12-17 \u2014 Sync verified public application catalogs\n\u2022 259d8dc1 \u00b7 2026-12-17 \u2014 Refresh published source status and trigger verified central catalog sync\n\u2022 997739cb \u00b7 2026-12-17 \u2014 docs: enforce English-only documentation and accurate catalog status\n\u2022 f0d3985c \u00b7 2026-12-17 \u2014 docs: enforce English-only documentation and accurate catalog status\n\u2022 51090949 \u00b7 2026-12-17 \u2014 docs: enforce English-only documentation and accurate catalog status\n\u2022 ae97d0c6 \u00b7 2026-12-17 \u2014 Document M&#95;Dyno independent repository and qualification workflow\n\u2022 6f0b6dbb \u00b7 2026-12-17 \u2014 Include M&#95;LED in central upstream review\n\nInstallation\n\nAdd the following HTTPS catalog to the MGU Store:\n\nAlternatively use the GitHub Releases source nunovelasco-creator/MSTORE and its floating catalog release. See MGU Store publishing format. The live catalog and sync status are authoritative.\n\nApplication repositories\n\nThe distribution column is a snapshot as of 2026-12-17; consult the\u2026",
    "components": []
   },
   {
@@ -1565,7 +1751,7 @@
    "declined": "",
    "fork": false,
    "query": "\"bmw mgu\"",
-   "readme": "Beem-Net\n\nAn internet browser for BMW iDrive 7 and iDrive 8, installed from the\nMGU Store. A real Chromium runs on the head unit, out of sight; the\napp supports touch, the iDrive controller and a phone remote.\n\n> Beta 4, experimental. Unofficial and unaffiliated with BMW or Google.\n\nInstall from MGU Store \u00b7 Add waliworld/Beem-Net and select Releases for a complete install.\n\n1.2.33 restores 1.2.31 after a reported startup crash in 1.2.32.\nUpdate Beem-Net and its service together in MGU Store. The higher package\nnumber lets the Store update existing 1.2.32 installations without uninstalling.\n\n1.2.31 \u00b7 Preview a desktop tab on the\ncluster while parked. The optional computer helper\ncan share a browser tab such as an Android emulator. Android runs on the\ncomputer. Waze and vehicle GPS in the emulator remain unverified.\n\n1.2.30 \u00b7 Maps & traffic opens regional web maps\nand hands routes to Waze or Google Maps on a phone. Waze provides its own\npolice alerts where available. There is no separate police feed for the cluster.\nMedia & Streaming shows the renderer's latest timings on supported units.\nCovered pages and identical fullscreen pictures need less processing.\n\n1.2.29 \u00b7 Choose 50%, 75% or Fit next to Play on cluster.\nThe size is saved and adjusts live inside the MGU Maps window. On supported\nrenderers, Zoom crops the picture inside that area. Beem-Net now checks for\na new picture during each frame transfer to reduce delays on busy head units.\n\n1.2.28 \u00b7 Eligible fullscreen videos s\u2026",
+   "readme": "Beem-Net\n\nAn internet browser for BMW iDrive 7 and iDrive 8, installed from the\nMGU Store. A real Chromium runs on the head unit, out of sight; the\napp supports touch, the iDrive controller and a phone remote.\n\n> Beta 4, experimental. Unofficial and unaffiliated with BMW or Google.\n\nInstall from MGU Store \u00b7 Add waliworld/Beem-Net and select Releases for a complete install.\n\n1.6.11 \u00b7 Minimize and Exit \u00b7 Update Beem-Net and Beem-Net service together.\nThe two buttons are at the right end of the browser toolbar.\n\n\u2022 \u2212 Minimize hides the page, disconnects the phone remote and stops center-screen\nupdates. The tab, existing audio and downloads can keep running and use resources.\nAn active parked cluster video\ncan continue. Reopen Beem-Net to return to the page.\n\u2022 \u00d7 Exit stops playback on both displays, releases audio, interrupts active\ndownloads and closes Chromium. The service shuts down after saving the session.\nUse this option to stop background activity.\n\n1.6.10 \u00b7 Playback can recover from short gaps between buffered video segments.\nRepeated frame-rate messages and brief decoder stalls no longer interrupt a\nhealthy cluster feed. A covered center display does less work, and idle\nsessions skip unnecessary checks. See the playback test guide.\n\n1.2.33 restored 1.2.31 after a reported startup crash in 1.2.32.\n\n1.2.31 \u00b7 Preview a desktop tab on the\ncluster while parked. The optional computer helper\ncan share a browser tab such as an Android emulator. Android runs on the\ncomputer. Waze\u2026",
    "components": [
     {
      "id": "mgu_browser",
@@ -1604,7 +1790,7 @@
    "desc": "Private BMW iDrive 7 M340i M8 hardware test",
    "stars": 0,
    "licence": "MIT",
-   "pushed": "2026-12-16",
+   "pushed": "2026-12-17",
    "created": "2026-12-10",
    "new": false,
    "declined": "",
@@ -1614,17 +1800,42 @@
    "components": []
   },
   {
+   "repo": "ao960317li/hdp-idrive7-apps",
+   "desc": "HDP black and green dashboards for BMW iDrive 7, available through MGU Store",
+   "stars": 0,
+   "licence": "MIT",
+   "pushed": "2026-12-17",
+   "created": "2026-11-07",
+   "new": false,
+   "declined": "",
+   "fork": false,
+   "query": "idrive7",
+   "readme": "English | \u4e2d\u6587 (Chinese translation) | \u7e41\u9ad4\u4e2d\u6587 | \u0420\u0443\u0441\u0441\u043a\u0438\u0439 (Russian translation) | \ud55c\uad6d\uc5b4 \uc218\uc815\ubcf8 | Espa\u00f1ol\n\nHDP \u5b9a\u5236\u7248\n\n\u57fa\u4e8e idrive7-apps \u7684 iDrive 7 \u5b9a\u5236\u7248\u3002\u4eea\u8868\u548c\u6c1b\u56f4\u706f\u8bbe\u7f6e App \u4f7f\u7528\u9ed1\u7eff\u6e10\u53d8\u80cc\u666f\u548c HDP Logo\uff0c\u8f66\u673a\u7aef\u6784\u5efa\u9ed8\u8ba4\u4f7f\u7528\u7b80\u4f53\u4e2d\u6587\u3002\n\n\u5728\u5df2\u8054\u7f51\u7684\u8f66\u673a\u4e0a\u6253\u5f00 MGU Store \u2192 Settings \u2192 Add source\uff0c\u8f93\u5165\u672c GitHub \u4ed3\u5e93\u7684\u5730\u5740\u5e76\u9009\u62e9 Branch \u2192 main\u3002\u6dfb\u52a0\u540e\uff0c\u4ece\u8fd9\u4e2a\u6765\u6e90\u6253\u5f00\u8981\u5b89\u88c5\u7684 App\u3002Store \u4f7f\u7528\u8f66\u673a\u5df2\u6709\u7684 BMW SDK \u6784\u5efa\u3002\n\n\u4eea\u8868 App \u9ed8\u8ba4\u4f7f\u7528 GPU 60 \u5e27\uff0f\u79d2\uff0c\u6e32\u67d3\u5668\u4e0d\u53ef\u7528\u65f6\u4f7f\u7528\u8f6f\u4ef6\u6e32\u67d3\u3002\u4f60\u4e5f\u53ef\u4ee5\u5728\u5e94\u7528\u8bbe\u7f6e\u4e2d\u624b\u52a8\u9009\u62e9 \u8f6f\u4ef6\u6e32\u67d3\u3002\n\n\u67e5\u770b\u4eea\u8868 App \u7684\u79bb\u7ebf\u9884\u89c8 \u00b7 MGU Store \u4f7f\u7528\u8bf4\u660e\n\nIdrive Custom Apps\n\nCustom apps for the BMW MGU head unit (iDrive 7), drawn by their own GPU render engine at a true 60 fps.\nPlus a complete kit to build your own.\n\nRedline on the head-up display, set up on the centre screen. Watch in HD\n\nReal electric range, battery health and a charge log for plug-in hybrids, and live battery\npower, cell temperatures and climate power use. A sport cluster with\nboost, fuel pressures, ignition timing, misfires and tyre data. Shift lights and a full-screen\ntach, also on the windscreen head-up display, a virtual dyno, brake and drag timers, a G-meter, an oil warm-up guide, a fault-code\nscanner / cleaner, the car's service items, live data and a trip computer, ambient light colours by driving mode, exhaust\nflap control, a ZF 8HP gearbox monitor, and Doom for when you're parked. They run on the car's own app platform, use the HMI's real buttons and\nsettings menus, read live vehicle data and survive reboots. Everything can be removed again\nwith one command.\n\n> Disclaimer. This is an unofficial hobby project. It is not affiliated with, endorsed by\n> or su\u2026",
+   "components": [
+    {
+     "id": "idrive7-renderd",
+     "kind": "tool",
+     "title": "GPU renderer"
+    },
+    {
+     "id": "mgu-inputgate",
+     "kind": "tool",
+     "title": "Controller gate"
+    }
+   ]
+  },
+  {
    "repo": "DrStranger/idrive7-apps",
    "desc": "Cluster Themes (bimmer-lab/apps fork) for BMW iDrive 7 / MGU Store: Track with now playing and Cyrillic song titles",
    "stars": 0,
    "licence": "MIT",
-   "pushed": "2026-12-16",
+   "pushed": "2026-12-17",
    "created": "2026-12-11",
    "new": false,
    "declined": "",
    "fork": false,
    "query": "idrive7",
-   "readme": "Cat Clusters\n\nFork of bimmer-lab/apps (MIT) for the MGU Store: one app, Cat Clusters\n(apps/catclusters, id catclusters), that draws a theme on the instrument cluster and a layout on the windshield\nHUD. It replaces our two apps Cluster Themes RU and HUD Widgets RU: the same engine runs once per display in one\nprocess, and one simple page on the center screen shows both displays (in Russian on a Russian iDrive, since 0.26.0).\n\n\u2022 Track (\"Daily+\"): the speed big in the middle, the gear as a capsule (D4 / S3, blue with a\n\"COLD \u00b7 SHIFT\" note while the cold-engine guard holds the shift point down: a hint, the engine is not limited),\nshift lights, a shift bar whose red zone starts at the live shift point, six readout cells on the right (2 x 3\nsince 0.27.0: oil, coolant, boost, intake, gearbox oil, rear axle drive out of the box, each changeable) with solid\nbars zoned for the sensor shown, fuel, compact tyre boxes,\na NOW PLAYING panel (title, artist, progress) or THIS TRIP (km, time, average) when nothing plays, and the\nMaps on cluster map in the middle (\"Show Waze map inside the theme\"; the speed moves next to the gear; since 0.28.0\nthe phone's map scaled so its car shows whole, and the next turn in the window's top-left corner, from BMW's\nguidance or else Maps on cluster's own turn);\namber only on the speed and the music, grey headers elsewhere; at night headers and bars dim too;\n\u2022 BMW's Check Control messages and collision warnings as the theme's own notifications in every built-in\u2026",
+   "readme": "Cat Clusters\n\nFork of bimmer-lab/apps (MIT) for the MGU Store: one app, Cat Clusters\n(apps/catclusters, id catclusters), that draws a theme on the instrument cluster and a layout on the windshield\nHUD. It replaces our two apps Cluster Themes RU and HUD Widgets RU: the same engine runs once per display in one\nprocess, and one simple page on the center screen shows both displays (in Russian on a Russian iDrive, since 0.26.0).\n\n\u2022 Track (\"Daily+\"): the speed big in the middle, the gear as a capsule (D4 / S3, blue while the cold-engine\nguard holds the shift point down: a hint, the engine is not limited), shift lights, a shift bar whose red zone starts\nat the live shift point, six readout cells on the right (2 x 3 since 0.27.0: oil, coolant, boost, intake, gearbox\noil, rear axle drive out of the box, each changeable) with solid bars zoned for the sensor shown (a hot gearbox, rear\naxle drive or charge air red), fuel, compact tyre boxes (since 0.30.0 a pressure under BMW's own target amber, far\nunder red, and once a drive a \u00ab\u0428\u0418\u041d\u042b\u00bb card for a real loss), while the engine is cold a warm-up line in the bottom\nstrip (WARM-UP \u00b7 OIL 54\u00b0 \u00b7 GEARBOX 22\u00b0, then WARM once; since 0.30.0),\na NOW PLAYING panel (title, artist, progress) or THIS TRIP (km, time, average of this drive: from the car switched\non or driven to its switch-off, the head unit's sleep or 2 minutes standing, as the trip recorder counts one) when\nnothing plays, and the Maps on cluster map in the middle (\"Show Waze map inside the\u2026",
    "components": [
     {
      "id": "cat-clusters-mirror",
@@ -1638,7 +1849,7 @@
    "desc": "BMW MGU Store app: car expenses, fuel fill detection, CBS",
    "stars": 0,
    "licence": "MIT",
-   "pushed": "2026-12-16",
+   "pushed": "2026-12-17",
    "created": "2026-12-15",
    "new": false,
    "declined": "",
@@ -1678,6 +1889,20 @@
    "components": []
   },
   {
+   "repo": "nbte-online/nbte-browser",
+   "desc": "Web browser for the BMW NBT Evo head unit: knob, touch, iDrive speller. Alpha.",
+   "stars": 0,
+   "licence": "NOASSERTION",
+   "pushed": "2026-12-17",
+   "created": "2026-12-13",
+   "new": false,
+   "declined": "",
+   "fork": false,
+   "query": "\"nbt evo\"",
+   "readme": "Browser \u2014 a web browser on the head unit screen (T43)\n\nStatus: 0.2.0-alpha.2. Checked in the emulator only (2026-12-15): the WebKit engine shows the page full screen\nand the iDrive controller drives it; the touch pad cursor needs engine 0.2.0-alpha.2 or later. Not run on a car.\n\n\u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u043e\u044e: README.uk.md.\n\nWhat it does\n\n\u2022 A row \"Browser\" in My Vehicle > Apps opens the browser. With the WebKit engine the page covers the whole screen and\na header sits on top as on the unit's own screens (house, page title in the middle; the house closes the\nbrowser; no clock yet: the unit's own clock is not the car's time), and a toolbar at the bottom: Back, Reload, Home, the address (host and path) in the middle,\nKeyboard and Close. Engine 0.2.0-alpha.3 or later; older engines show a plain toolbar without the header.\n\u2022 Controller:\n\u2022 Turn: walks the page's links and fields one notch at a time, then the toolbar buttons. The page scrolls to\nkeep the selection in view.\n\u2022 Press: opens the selected link, works the selected button, or puts the cursor into the selected field.\n\u2022 Close on the toolbar or the HMI back key closes the browser screen (the toolbar's Back only goes\nback a page). The engine stays in memory, so the page is still there next time.\n\u2022 Typing: the browser's own on-screen keyboard (Latin, Ukrainian, symbols); the page stays visible.\n\u2022 Address: a tap on the address or the address button opens it with the current address selected (the first key\nreplaces it) and up to three visited pages\u2026",
+   "components": []
+  },
+  {
    "repo": "nbte-online/nbte-browser-engine",
    "desc": "QtWebKit page engine for the nbte.online Browser app on BMW NBT Evo (QNX 6.5 ARMv7). Alpha.",
    "stars": 0,
@@ -1696,27 +1921,13 @@
    "desc": "Universal BMW iDrive 7 & 8 Application manager",
    "stars": 0,
    "licence": "none",
-   "pushed": "2026-12-16",
+   "pushed": "2026-12-17",
    "created": "2026-12-07",
    "new": false,
    "declined": "",
    "fork": false,
    "query": "\"idrive 7\"",
-   "readme": "MHub Manager\n\nEstado atual / Current status\n\n> Sec\u00e7\u00e3o gerada automaticamente a partir do c\u00f3digo, releases e cat\u00e1logo. N\u00e3o implica valida\u00e7\u00e3o f\u00edsica no MGU. As sec\u00e7\u00f5es descritivas abaixo mant\u00eam o hist\u00f3rico do projeto.\n\n\u2022 \u00daltima altera\u00e7\u00e3o na main: b36cc03b \u2014 2026-12-16\n\u2022 C\u00f3digo e hist\u00f3rico: Commits \u00b7 Releases \u00b7 Testes / Actions\n\nVers\u00f5es no c\u00f3digo / Source versions\n\nPublica\u00e7\u00f5es recentes / Recent releases\n\nAinda n\u00e3o h\u00e1 releases versionadas publicadas neste reposit\u00f3rio.\n\u2022 Consultar vers\u00f5es efetivamente dispon\u00edveis na MSTORE\n\nHist\u00f3rico recente / Recent changes\n\n\u2022 b36cc03b \u00b7 2026-12-16 \u2014 Automate README status and project homepage after changes and releases\n\u2022 78cc79db \u00b7 2026-12-08 \u2014 docs: reference verified Windows preview build 21 and current artifact\n\u2022 befc3491 \u00b7 2026-12-07 \u2014 Document successful Windows installer smoke test and current preview artifact\n\u2022 a7682731 \u00b7 2026-12-07 \u2014 CI: smoke test actual preview installation and removal before packaging\n\u2022 6aa7304e \u00b7 2026-12-07 \u2014 Document successful preview installer build and checksum verification\n\u2022 6b5db3f7 \u00b7 2026-12-07 \u2014 Package preview installer and portable ZIP with SHA256 manifest\n\u2022 a6066519 \u00b7 2026-12-07 \u2014 Add per-user Windows x64 preview installer definition\n\u2022 656aaa05 \u00b7 2026-12-07 \u2014 Document Windows preview installation and validation boundaries\n\nGestor de aplica\u00e7\u00f5es BMW iDrive 7 e 8 em desenvolvimento. A compatibilidade f\u00edsica ainda n\u00e3o est\u00e1 validada.\n\nInstala\u00e7\u00e3o da vers\u00e3o de avalia\u00e7\u00e3o (Windows 10/11 x64)\n\n1. Inicie sess\u00e3o no Gi\u2026",
-   "components": []
-  },
-  {
-   "repo": "nunovelasco-creator/M_STORE",
-   "desc": "MGU Apps Central Repository",
-   "stars": 0,
-   "licence": "none",
-   "pushed": "2026-12-17",
-   "created": "2026-12-15",
-   "new": false,
-   "declined": "",
-   "fork": false,
-   "query": "mgu-apps",
-   "readme": "MSTORE \u2014 cat\u00e1logo central BMW MGU\n\nEstado atual / Current status\n\n> Sec\u00e7\u00e3o gerada automaticamente a partir do c\u00f3digo, releases e cat\u00e1logo. N\u00e3o implica valida\u00e7\u00e3o f\u00edsica no MGU. As sec\u00e7\u00f5es descritivas abaixo mant\u00eam o hist\u00f3rico do projeto.\n\n\u2022 \u00daltima altera\u00e7\u00e3o na main: 129af762 \u2014 2026-12-16\n\u2022 C\u00f3digo e hist\u00f3rico: Commits \u00b7 Releases \u00b7 Testes / Actions\n\nCat\u00e1logo MSTORE \u2014 estado publicado\n\nCat\u00e1logo JSON \u00b7 Estado da sincroniza\u00e7\u00e3o \u00b7 Pol\u00edtica upstream \u00b7 Canal de instala\u00e7\u00e3o\n\nHist\u00f3rico recente / Recent changes\n\n\u2022 129af762 \u00b7 2026-12-16 \u2014 Sync verified public application catalogs\n\u2022 98cb2cca \u00b7 2026-12-16 \u2014 Request central catalog synchronization for M&#95;Redline 2.1.28\n\u2022 9dc2ef02 \u00b7 2026-12-16 \u2014 Sync verified public application catalogs\n\u2022 6c75824b \u00b7 2026-12-16 \u2014 Fix verified catalog consistency and explicit app withdrawal\n\u2022 f31a3b3a \u00b7 2026-12-16 \u2014 Withdraw M&#95;Cockpit Plus from catalog sources pending V2.0 validation\n\u2022 c60ae7fb \u00b7 2026-12-16 \u2014 Sync verified public application catalogs\n\u2022 75f3ca11 \u00b7 2026-12-16 \u2014 Use CI authentication for experimental catalog verification\n\u2022 a056a587 \u00b7 2026-12-16 \u2014 Sync M&#95;Redline 2.1.27 launcher icon\n\nFonte HTTPS para a MGU Store:\n\nO endere\u00e7o s\u00f3 fica dispon\u00edvel depois da primeira sincroniza\u00e7\u00e3o bem-sucedida. Em Actions \u2192 Synchronize MSTORE \u2192 Run workflow, selecionar main. O workflow tamb\u00e9m est\u00e1 configurado para correr a cada seis horas e ap\u00f3s altera\u00e7\u00f5es \u00e0s fontes/scripts.\n\nFontes\n\n\u2022 MTube: cat\u00e1logo p\u00fablico de releases (obrigat\u00f3rio).\n\u2022 MVision AI: inclu\u00edda qu\u2026",
+   "readme": "MHub Manager\n\nMSTORE distribution\n\nStatus checked on 2026-12-17: Windows application manager, not an MGU catalog app. See the preview artifacts and limitations below.\n\nCurrent catalog \u00b7 Sync status \u00b7 Integration policy\n\nThe live catalog takes precedence over this dated snapshot. Catalog inclusion does not establish physical MGU validation.\n\nCurrent status\n\n> Automatically generated from source, releases and catalog. This does not imply physical MGU validation. The descriptive sections below preserve project history.\n\n\u2022 Latest change on main: 0ff0ff1a \u2014 2026-12-17\n\u2022 Code and history: Commits \u00b7 Releases \u00b7 Tests / Actions\n\nSource versions\n\nRecent releases\n\nNo versioned releases have been published in this repository yet.\n\u2022 See versions actually available in MSTORE\n\nRecent changes\n\n\u2022 0ff0ff1a \u00b7 2026-12-17 \u2014 docs: complete English-only README translation\n\u2022 a19b3ae5 \u00b7 2026-12-17 \u2014 docs: use English-only README content and templates\n\u2022 8778c11d \u00b7 2026-12-17 \u2014 docs: record verified M&#95;STORE distribution status\n\u2022 b36cc03b \u00b7 2026-12-16 \u2014 Automate README status and project homepage after changes and releases\n\u2022 78cc79db \u00b7 2026-12-08 \u2014 docs: reference verified Windows preview build 21 and current artifact\n\u2022 befc3491 \u00b7 2026-12-07 \u2014 Document successful Windows installer smoke test and current preview artifact\n\u2022 a7682731 \u00b7 2026-12-07 \u2014 CI: smoke test actual preview installation and removal before packaging\n\u2022 6aa7304e \u00b7 2026-12-07 \u2014 Document successful preview installer build and checksum v\u2026",
    "components": []
   },
   {
@@ -1724,7 +1935,7 @@
    "desc": "LiveCockpit f\u00fcr BMW iDrive 7: gro\u00dfe CarPlay-Karte im Kombiinstrument, Geschwindigkeit, Trip-Karte. Fork von Cockpit+ (Hyperionism), GPL-3.0.",
    "stars": 0,
    "licence": "GPL-3.0",
-   "pushed": "2026-12-16",
+   "pushed": "2026-12-17",
    "created": "2026-12-07",
    "new": false,
    "declined": "",
@@ -1830,8 +2041,13 @@
    "sha": "2716535a2424531475725910a3a689c71895e034",
    "auto": true,
    "gone": false,
-   "ahead": 735,
+   "ahead": 740,
    "commits": [
+    "release: cluster-render@0.9.8",
+    "Merge pull request #396 from robertnisipeanu/fix/395-kombi-link-loss-ceiling",
+    "cluster-render: governor comment on the restart window",
+    "cluster-render: a head unit that sleeps ends the wait for a link loss; 2 min window (#395)",
+    "cluster-render: a KOMBI link lost mid-drive counts as a removal (#395)",
     "release: waze-on-cluster@0.16.8",
     "waze-on-cluster: Save logs adds the car's Wi-Fi and P2P power lines (#392)",
     "release: robertn_waze_cluster@0.7.2, waze-on-cluster@0.16.7",
@@ -1846,12 +2062,7 @@
     "release: waze-on-cluster@0.16.4",
     "waze-on-cluster: keep TCP receive autotuning on Android Auto's phone connection (iDrive 7) (#375)",
     "release: waze-on-cluster@0.16.3",
-    "Bound the Maps on Cluster shutdown wait by checking both services in parallel (#382)",
-    "release: waze-on-cluster@0.16.2",
-    "waze-on-cluster: a patch report of each CarPlay and Android Auto build, for the Store's usage statistics (#380",
-    "waze-on-cluster: CarPlay and Android Auto send the cluster map at most 30 frames a second (#379)",
-    "release: waze-on-cluster@0.16.1",
-    "waze-on-cluster: CarPlay's guidance hook checks what it finds and reads without faulting (#374)"
+    "Bound the Maps on Cluster shutdown wait by checking both services in parallel (#382)"
    ]
   },
   {
@@ -2068,8 +2279,13 @@
    "sha": "84e14d6898994bddcdd190d579a4b78dc3b69320",
    "auto": true,
    "gone": false,
-   "ahead": 351,
+   "ahead": 356,
    "commits": [
+    "release: cluster-render@0.9.8",
+    "Merge pull request #396 from robertnisipeanu/fix/395-kombi-link-loss-ceiling",
+    "cluster-render: governor comment on the restart window",
+    "cluster-render: a head unit that sleeps ends the wait for a link loss; 2 min window (#395)",
+    "cluster-render: a KOMBI link lost mid-drive counts as a removal (#395)",
     "release: waze-on-cluster@0.16.8",
     "waze-on-cluster: Save logs adds the car's Wi-Fi and P2P power lines (#392)",
     "release: robertn_waze_cluster@0.7.2, waze-on-cluster@0.16.7",
@@ -2084,12 +2300,7 @@
     "release: waze-on-cluster@0.16.4",
     "waze-on-cluster: keep TCP receive autotuning on Android Auto's phone connection (iDrive 7) (#375)",
     "release: waze-on-cluster@0.16.3",
-    "Bound the Maps on Cluster shutdown wait by checking both services in parallel (#382)",
-    "release: waze-on-cluster@0.16.2",
-    "waze-on-cluster: a patch report of each CarPlay and Android Auto build, for the Store's usage statistics (#380",
-    "waze-on-cluster: CarPlay and Android Auto send the cluster map at most 30 frames a second (#379)",
-    "release: waze-on-cluster@0.16.1",
-    "waze-on-cluster: CarPlay's guidance hook checks what it finds and reads without faulting (#374)"
+    "Bound the Maps on Cluster shutdown wait by checking both services in parallel (#382)"
    ]
   }
  ]
