@@ -344,11 +344,16 @@ mark{background:color-mix(in srgb,var(--app) 50%,transparent);color:#fff;border-
 .copy:hover{color:#fff;background:rgba(255,255,255,.06)}
 .copy svg{width:16px;height:16px}
 .copy.ok{color:var(--good)}
+.who{margin:38px 0 -14px;font-size:20px;font-weight:800;letter-spacing:-.01em}
+.safe{display:grid;grid-template-columns:1fr;gap:14px;margin-top:30px}
+.safe>div{padding:24px 22px;border-radius:26px;border:1px solid var(--line);background:var(--card)}
+.safe h3{margin:14px 0 6px;font-size:20px;font-weight:800;letter-spacing:-.01em}.safe p{margin:0;color:var(--muted);font-size:15px}
 .only{max-width:460px;margin-top:30px}
 .only .dlc h3{font-size:28px}
 .dlc .btn.soon{background:rgba(255,255,255,.05);color:var(--muted);border:1px solid var(--line);cursor:default}
 .agent-vpn .btn.app{background:#17806d}.agent-vpn .you{background:#17806d}
 @media (min-width:640px){ .dls{grid-template-columns:repeat(2,minmax(0,1fr))} .pick{grid-template-columns:1fr 1fr} .dls.one{grid-template-columns:minmax(0,420px)} }
+@media (min-width:760px){ .safe{grid-template-columns:repeat(3,minmax(0,1fr))} }
 @media (min-width:960px){ .dls.four{grid-template-columns:repeat(4,minmax(0,1fr))} .dlc{padding:26px 24px}
   .hero.dl{padding:calc(var(--top) + 40px) 0 60px}
   .side{display:grid;grid-template-columns:1fr 420px;gap:60px;align-items:center} .side .lead{margin-bottom:0} }
@@ -381,7 +386,7 @@ const I18N = {
        sub: "Baixe no computador ligado ao carro pelo cabo ENET. O técnico faz o resto pelo Launcher dele.",
        nav: ["Agente Code", "Agente VPN", "Como usar", "FAQ"],
        codeName: "Agente Code", vpnName: "Agente VPN", codePick: "Windows, Mac e Linux. Só um código.", vpnPick: "Só para Windows, com Radmin ou ZeroTier.",
-       codeEy: "Agente Code", codeH: "Sem VPN. Só um código.", codeLead: "Abra, passe o código que aparece e permita o acesso. No Launcher, o técnico usa AGENT (CODE).",
+       codeEy: "Chegou o Agente Code", codeH: "“Só roda no Windows”? Isso acabou.", codeLead: "Agora o computador ligado ao carro pode ser Windows, Mac ou Linux, sem VPN e sem configurar rede. Passe o código de 10 dígitos e o técnico atende o carro de onde estiver.",
        vpnEy: "Agente VPN · só para Windows", vpnH: "Já usa Radmin ou ZeroTier?", vpnLead: "Os dois computadores entram na mesma VPN. Passe ao técnico o IP da VPN que o agente mostra; no Launcher, ele usa AGENT (VPN).",
        get: "Baixar para", soon: "Em breve", you: "Seu sistema", version: "Versão",
        copy: "Copiar link", copied: "Link copiado", all: "Ver todas as opções", onlyH: n => `Baixe o ${n}`,
@@ -393,13 +398,22 @@ const I18N = {
        steps: [["Ligue o cabo", "Do OBD do carro ao computador, com a ignição ligada."],
                ["Abra o Agente Tools", "Baixe a versão do seu sistema, extraia o arquivo e abra o programa."],
                ["Passe o código", "São 10 números. Envie só para o técnico que vai atender você."],
-               ["Permita o acesso", "Digite Y e aperte ENTER. Para encerrar, aperte ENTER de novo."]],
+               ["Permita o acesso", "Confira o e-mail do técnico na tela, digite Y e aperte ENTER. Para encerrar, aperte ENTER de novo."]],
+       clientH: "No computador ligado ao carro", techH: "No Launcher do técnico, no Windows",
+       techSteps: [["Atualize o Launcher", "MGU, EVO ou NBT Launcher, pela BMW Tools Store."],
+                   ["Digite o código", "Marque AGENT (CODE) e digite os 10 números do cliente."],
+                   ["Conecte ao agente", "Clique em CONNECT AGENT e espere o cliente permitir."],
+                   ["Conecte ao carro", "Clique em CONNECT e trabalhe como se o cabo estivesse aí."]],
+       safeEy: "Segurança", safeH: "Um cabo. Um código. Carro atendido.",
+       safe: [["Só com a sua permissão", "Ninguém chega ao carro antes de você autorizar na tela."],
+              ["Um código por atendimento", "Usou, acabou. O próximo atendimento ganha um código novo."],
+              ["Criptografia de ponta a ponta", "Só você e o técnico têm a chave da conexão."]],
        faqEy: "FAQ", faqH: "Perguntas, respondidas.", home: "Início"},
   en: {eyebrow: "Agente Tools", h1: "The car there. The technician anywhere.",
        sub: "Download it on the computer connected to the car by the ENET cable. The technician does the rest from the Launcher.",
        nav: ["Agent Code", "Agent VPN", "How to use", "FAQ"],
        codeName: "Agent Code", vpnName: "Agent VPN", codePick: "Windows, Mac and Linux. Just a code.", vpnPick: "Windows only, with Radmin or ZeroTier.",
-       codeEy: "Agent Code", codeH: "No VPN. Just a code.", codeLead: "Open it, share the code it shows and allow the access. In the Launcher, the technician uses AGENT (CODE).",
+       codeEy: "Agent Code is here", codeH: "“Windows only”? Not anymore.", codeLead: "The computer connected to the car can now be Windows, Mac or Linux, with no VPN and no network setup. Share the 10-digit code and the technician works on the car from anywhere.",
        vpnEy: "Agent VPN · Windows only", vpnH: "Already on Radmin or ZeroTier?", vpnLead: "Both computers join the same VPN. Give the technician the VPN IP the agent shows; in the Launcher, they use AGENT (VPN).",
        get: "Download for", soon: "Coming soon", you: "Your system", version: "Version",
        copy: "Copy link", copied: "Link copied", all: "See all options", onlyH: n => `Download ${n}`,
@@ -411,7 +425,16 @@ const I18N = {
        steps: [["Plug in the cable", "From the car's OBD port to the computer, with the ignition on."],
                ["Open Agente Tools", "Download the version for your system, extract the file and open the program."],
                ["Share the code", "It is 10 digits. Send it only to the technician helping you."],
-               ["Allow the access", "Type Y and press ENTER. To end the session, press ENTER again."]],
+               ["Allow the access", "Check the technician's e-mail on the screen, type Y and press ENTER. To end the session, press ENTER again."]],
+       clientH: "On the computer connected to the car", techH: "In the technician's Launcher, on Windows",
+       techSteps: [["Update the Launcher", "MGU, EVO or NBT Launcher, from BMW Tools Store."],
+                   ["Type the code", "Tick AGENT (CODE) and type the customer's 10 digits."],
+                   ["Connect to the agent", "Click CONNECT AGENT and wait for the customer to allow it."],
+                   ["Connect to the car", "Click CONNECT and work as if the cable were right there."]],
+       safeEy: "Security", safeH: "One cable. One code. Car done.",
+       safe: [["Only with your permission", "Nobody reaches the car before you allow it on the screen."],
+              ["One code per session", "Used once and gone. The next session gets a new code."],
+              ["End-to-end encryption", "Only you and the technician hold the key to the connection."]],
        faqEy: "FAQ", faqH: "Questions, answered.", home: "Home"}};
 // BMW Tools sales pages - shared by index.html and app.html (tools/guides_page.py inlines it after CFG).
 const FLAG = {
@@ -769,9 +792,14 @@ function renderAll(){
     </div><div class="dls one">${of("vpn")}</div></div></section>
   <section class="sec" id="how"><div class="wrap">
     <span class="eyebrow">${esc(t("howEy"))}</span><h2>${esc(t("howH"))}</h2>
-    ${stepsHtml(t("steps"))}
+    <h3 class="who">${esc(t("clientH"))}</h3>${stepsHtml(t("steps"))}
+    <h3 class="who">${esc(t("techH"))}</h3>${stepsHtml(t("techSteps"))}
   </div></section>
-  <section class="sec alt" id="faq"><div class="wrap">
+  <section class="sec alt" id="safe"><div class="wrap">
+    <span class="eyebrow">${esc(t("safeEy"))}</span><h2>${esc(t("safeH"))}</h2>
+    <div class="safe">${t("safe").map(x => `<div><span class="os">${ICON.shield}</span><h3>${esc(x[0])}</h3><p>${esc(x[1])}</p></div>`).join("")}</div>
+  </div></section>
+  <section class="sec" id="faq"><div class="wrap">
     <span class="eyebrow">${esc(t("faqEy"))}</span><h2>${esc(t("faqH"))}</h2><div style="margin-top:20px">${faqHtml(FAQ)}</div>
   </div></section>`;
 }
