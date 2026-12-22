@@ -380,7 +380,7 @@ mark{background:color-mix(in srgb,var(--app) 50%,transparent);color:#fff;border-
 </footer>
 
 <script>
-const CFG = {"agent":{"cards":[{"id":"code-windows","kind":"code","os":"windows","name":"Windows","needs":"Windows 10 ou 11","needs_en":"Windows 10 or 11","version":"0.2.0","size":13893513,"url":"https://github.com/wesleyredhat/bmw-tools-updates/releases/download/agente-tools/Agente-Tools-0.2.0.zip"},{"id":"code-mac-m","kind":"code","os":"mac","name":"Mac Apple Silicon","needs":"Chip M1 ou mais novo","needs_en":"M1 chip or newer","version":"0.2.0","size":13821813,"url":"https://github.com/wesleyredhat/bmw-tools-updates/releases/download/agente-tools/Agente-Tools-0.2.0-Mac-Apple-Silicon.zip"},{"id":"code-mac-intel","kind":"code","os":"mac","name":"Mac Intel","needs":"Mac com processador Intel","needs_en":"Mac with an Intel processor","version":"0.2.0","size":14241439,"url":"https://github.com/wesleyredhat/bmw-tools-updates/releases/download/agente-tools/Agente-Tools-0.2.0-Mac-Intel.zip"},{"id":"code-linux","kind":"code","os":"linux","name":"Linux","needs":"64 bits, Ubuntu 22.04 ou mais novo","needs_en":"64-bit, Ubuntu 22.04 or newer","version":"0.2.0","size":29313995,"url":"https://github.com/wesleyredhat/bmw-tools-updates/releases/download/agente-tools/Agente-Tools-0.2.0-Linux.tar.gz"},{"id":"vpn-windows","kind":"vpn","os":"windows","name":"Windows","needs":"Windows 10 ou 11 e uma VPN (Radmin ou ZeroTier)","needs_en":"Windows 10 or 11 and a VPN (Radmin or ZeroTier)","version":"0.1.2","size":9076801,"url":"https://github.com/wesleyredhat/bmw-tools-updates/releases/download/agente-tools/Agente-Tools-0.1.2.zip"}]}};
+const CFG = {"agent":{"cards":[{"id":"code-windows","kind":"code","os":"windows","name":"Windows","needs":"Windows 10 ou 11","needs_en":"Windows 10 or 11","version":"0.2.0","size":13891192,"url":"https://github.com/wesleyredhat/bmw-tools-updates/releases/download/agente-tools/Agente-Tools-0.2.0.zip"},{"id":"code-mac-m","kind":"code","os":"mac","name":"Mac Apple Silicon","needs":"Chip M1 ou mais novo","needs_en":"M1 chip or newer","version":"0.2.0","size":13821942,"url":"https://github.com/wesleyredhat/bmw-tools-updates/releases/download/agente-tools/Agente-Tools-0.2.0-Mac-Apple-Silicon.zip"},{"id":"code-mac-intel","kind":"code","os":"mac","name":"Mac Intel","needs":"Mac com processador Intel","needs_en":"Mac with an Intel processor","version":"0.2.0","size":14239697,"url":"https://github.com/wesleyredhat/bmw-tools-updates/releases/download/agente-tools/Agente-Tools-0.2.0-Mac-Intel.zip"},{"id":"code-linux","kind":"code","os":"linux","name":"Linux","needs":"64 bits, Ubuntu 22.04 ou mais novo","needs_en":"64-bit, Ubuntu 22.04 or newer","version":"0.2.0","size":29314065,"url":"https://github.com/wesleyredhat/bmw-tools-updates/releases/download/agente-tools/Agente-Tools-0.2.0-Linux.tar.gz"},{"id":"vpn-windows","kind":"vpn","os":"windows","name":"Windows","needs":"Windows 10 ou 11 e uma VPN (Radmin ou ZeroTier)","needs_en":"Windows 10 or 11 and a VPN (Radmin or ZeroTier)","version":"0.1.2","size":9076801,"url":"https://github.com/wesleyredhat/bmw-tools-updates/releases/download/agente-tools/Agente-Tools-0.1.2.zip"}]}};
 const I18N = {
   pt: {eyebrow: "Agente Tools", h1: "O carro aí. O técnico em qualquer lugar.",
        sub: "Baixe no computador ligado ao carro pelo cabo ENET. O técnico faz o resto pelo Launcher dele.",
@@ -398,14 +398,14 @@ const I18N = {
        steps: [["Ligue o cabo", "Do OBD do carro ao computador, com a ignição ligada."],
                ["Abra o Agente Tools", "Baixe a versão do seu sistema, extraia o arquivo e abra o programa."],
                ["Passe o código", "São 10 números. Envie só para o técnico que vai atender você."],
-               ["Permita o acesso", "Confira o e-mail do técnico na tela, digite Y e aperte ENTER. Para encerrar, aperte ENTER de novo."]],
+               ["Pronto", "O técnico conecta direto, e a janela mostra quem entrou. Para encerrar, aperte ENTER."]],
        clientH: "No computador ligado ao carro", techH: "No Launcher do técnico, no Windows",
        techSteps: [["Atualize o Launcher", "MGU, EVO ou NBT Launcher, pela BMW Tools Store."],
                    ["Digite o código", "Marque AGENT (CODE) e digite os 10 números do cliente."],
-                   ["Conecte ao agente", "Clique em CONNECT AGENT e espere o cliente permitir."],
+                   ["Conecte ao agente", "Clique em CONNECT AGENT. Entra direto."],
                    ["Conecte ao carro", "Clique em CONNECT e trabalhe como se o cabo estivesse aí."]],
        safeEy: "Segurança", safeH: "Um cabo. Um código. Carro atendido.",
-       safe: [["Só com a sua permissão", "Ninguém chega ao carro antes de você autorizar na tela."],
+       safe: [["Só entra quem tem o código", "Sem ele, ninguém chega ao carro. Três erros e o código é trocado."],
               ["Um código por atendimento", "Usou, acabou. O próximo atendimento ganha um código novo."],
               ["Criptografia de ponta a ponta", "Só você e o técnico têm a chave da conexão."]],
        faqEy: "FAQ", faqH: "Perguntas, respondidas.", home: "Início"},
@@ -425,14 +425,14 @@ const I18N = {
        steps: [["Plug in the cable", "From the car's OBD port to the computer, with the ignition on."],
                ["Open Agente Tools", "Download the version for your system, extract the file and open the program."],
                ["Share the code", "It is 10 digits. Send it only to the technician helping you."],
-               ["Allow the access", "Check the technician's e-mail on the screen, type Y and press ENTER. To end the session, press ENTER again."]],
+               ["Done", "The technician connects straight away, and the window shows who it is. To end the session, press ENTER."]],
        clientH: "On the computer connected to the car", techH: "In the technician's Launcher, on Windows",
        techSteps: [["Update the Launcher", "MGU, EVO or NBT Launcher, from BMW Tools Store."],
                    ["Type the code", "Tick AGENT (CODE) and type the customer's 10 digits."],
-                   ["Connect to the agent", "Click CONNECT AGENT and wait for the customer to allow it."],
+                   ["Connect to the agent", "Click CONNECT AGENT. You are in."],
                    ["Connect to the car", "Click CONNECT and work as if the cable were right there."]],
        safeEy: "Security", safeH: "One cable. One code. Car done.",
-       safe: [["Only with your permission", "Nobody reaches the car before you allow it on the screen."],
+       safe: [["Only with the code", "Without it nobody reaches the car. Three wrong tries and the code changes."],
               ["One code per session", "Used once and gone. The next session gets a new code."],
               ["End-to-end encryption", "Only you and the technician hold the key to the connection."]],
        faqEy: "FAQ", faqH: "Questions, answered.", home: "Home"}};
@@ -719,8 +719,8 @@ const FAQ = [
    a: "Na primeira vez, abra Ajustes do Sistema > Privacidade e Segurança e clique em Abrir Mesmo Assim.",
    a_en: "The first time, open System Settings > Privacy & Security and click Open Anyway."},
   {q: "O técnico vê os meus arquivos?", q_en: "Can the technician see my files?",
-   a: "Não. O agente só dá acesso ao carro. No Agente Code, a sua rede também fica fechada e nada acontece antes de você permitir.",
-   a_en: "No. The agent only gives access to the car. With Agent Code your own network stays closed too, and nothing happens before you allow it."},
+   a: "Não. O agente só dá acesso ao carro. No Agente Code, a sua rede também fica fechada, e só entra quem recebeu o seu código.",
+   a_en: "No. The agent only gives access to the car. With Agent Code your own network stays closed too, and only someone with your code gets in."},
   {q: "Preciso instalar a BMW Tools Store neste computador?", q_en: "Do I need BMW Tools Store on this computer?",
    a: "Não. No computador ligado ao carro basta o Agente Tools. A Store e o Launcher ficam no computador do técnico.",
    a_en: "No. The computer connected to the car only needs Agente Tools. The Store and the Launcher stay on the technician's computer."}];
